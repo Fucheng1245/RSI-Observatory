@@ -1,6 +1,6 @@
-# RSI Radar — 2026-W48
+# RSI Radar — 2026-W49
 
-> Generated 2026-11-23 · Recursive Self-Improvement, self-improving agents, AI4AI and evaluation signals.
+> Generated 2026-11-30 · Recursive Self-Improvement, self-improving agents, AI4AI and evaluation signals.
 
 [← Observatory](../README.md) · [Scorecard](../SCORECARD.md) · [Trends](../TRENDS.md)
 
@@ -8,34 +8,34 @@
 
 | Project | Track | Stars | 7d Δ | Last push |
 |---|---|---:|---:|---|
-| [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) | Self-improving agent | 22,887 | +151 | 2026-11-23 |
-| [lobehub/awesome-rsi](https://github.com/lobehub/awesome-rsi) | Research map | 1,087 | +60 | 2026-11-23 |
-| [SakanaAI/AI-Scientist](https://github.com/SakanaAI/AI-Scientist) | Automated AI R&D | 15,034 | +34 | 2025-12-19 |
-| [jennyzzt/dgm](https://github.com/jennyzzt/dgm) | Open-ended agent evolution | 2,539 | +26 | 2025-08-13 |
-| [selfimproving-agent/Awesome-Self-Improving-Agents](https://github.com/selfimproving-agent/Awesome-Self-Improving-Agents) | Research map | 652 | +22 | 2026-11-21 |
-| [FrontisAI/OpenRSI](https://github.com/FrontisAI/OpenRSI) | Core / AI4AI | 922 | +18 | 2026-09-17 |
-| [aiming-lab/RSI-Exam](https://github.com/aiming-lab/RSI-Exam) | Benchmark | 206 | +8 | 2026-11-06 |
-| [scaleapi/rsi-benchmark](https://github.com/scaleapi/rsi-benchmark) | Benchmark | 131 | +7 | 2026-11-20 |
+| [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) | Self-improving agent | 22,960 | +73 | 2026-11-30 |
+| [lobehub/awesome-rsi](https://github.com/lobehub/awesome-rsi) | Research map | 1,136 | +49 | 2026-11-26 |
+| [SakanaAI/AI-Scientist](https://github.com/SakanaAI/AI-Scientist) | Automated AI R&D | 15,060 | +26 | 2025-12-19 |
+| [jennyzzt/dgm](https://github.com/jennyzzt/dgm) | Open-ended agent evolution | 2,556 | +17 | 2025-08-13 |
+| [FrontisAI/OpenRSI](https://github.com/FrontisAI/OpenRSI) | Core / AI4AI | 932 | +10 | 2026-09-17 |
+| [selfimproving-agent/Awesome-Self-Improving-Agents](https://github.com/selfimproving-agent/Awesome-Self-Improving-Agents) | Research map | 659 | +7 | 2026-11-21 |
+| [CosmosMind-ai/RSI-Harness](https://github.com/CosmosMind-ai/RSI-Harness) | Harness evolution | 293 | +6 | 2026-10-10 |
+| [D2I-ai/awesome-recursive-self-improving-agents](https://github.com/D2I-ai/awesome-recursive-self-improving-agents) | Research map | 69 | +3 | 2026-10-22 |
 
 ## Recently active
 
-- **[PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent)** — Self-improving agent · last push 2026-11-23
-- **[lobehub/awesome-rsi](https://github.com/lobehub/awesome-rsi)** — Research map · last push 2026-11-23
+- **[PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent)** — Self-improving agent · last push 2026-11-30
+- **[lobehub/awesome-rsi](https://github.com/lobehub/awesome-rsi)** — Research map · last push 2026-11-26
+- **[scaleapi/rsi-benchmark](https://github.com/scaleapi/rsi-benchmark)** — Benchmark · last push 2026-11-25
 - **[selfimproving-agent/Awesome-Self-Improving-Agents](https://github.com/selfimproving-agent/Awesome-Self-Improving-Agents)** — Research map · last push 2026-11-21
-- **[scaleapi/rsi-benchmark](https://github.com/scaleapi/rsi-benchmark)** — Benchmark · last push 2026-11-20
 - **[aiming-lab/RSI-Exam](https://github.com/aiming-lab/RSI-Exam)** — Benchmark · last push 2026-11-06
 - **[Tencent/VideoHarness-RSI](https://github.com/Tencent/VideoHarness-RSI)** — Harness evolution · last push 2026-10-28
 
 ## Fresh research
 
-- **[Sage-Evolve-Preview:Adaptive Observation for Post-Training Self-Improvement](http://arxiv.org/abs/2611.26132v1)** — Yinhao Tang, Youqing Fang, Yanan Sun · 2026-11-19
-- **[System-One RSI: Building Muscle Memory for Interactive Agents through Guided Practice](http://arxiv.org/abs/2611.26007v1)** — Qingxu Fu, Xuanfa Jin, Ziqian Chen · 2026-11-19
-- **[Cyber-Physical RSI for AI-RAN: A Case Study](http://arxiv.org/abs/2611.25619v1)** — Binghan Wu, Kai Zeng, Zhiqi Li · 2026-11-19
-- **[Evolve Where It Matters: Coverage-Guided Self-Evolution of Agent Skills](http://arxiv.org/abs/2611.25429v1)** — Boyin Tan, Jiadong Zhang, Xiaosong Ma · 2026-11-19
-- **[Piccolo: Co-Evolving Decision Models and Data through Recursive Self-Improvement](http://arxiv.org/abs/2611.24651v1)** — Zhenqing Ling, Qirui Jiao, Daoyuan Chen · 2026-11-18
-- **[BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization](http://arxiv.org/abs/2611.24578v1)** — Mingda Zhang, Yuanhao Dong, Qiang Huang · 2026-11-18
-- **[RSIBench-Infra: Can Agents Optimize Their Own Training and Inference Infrastructure at Production Scale?](http://arxiv.org/abs/2611.24395v1)** — Hanlin Wu, Yifei Wang, Zhicheng Cai · 2026-11-18
-- **[AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation](http://arxiv.org/abs/2611.24077v1)** — Shiwei Wu, Yuwen Pan, Zhi Li · 2026-11-18
+- **[CytoCoScientist: Within-Task Recursive Self-Improvement for Autonomous Biological Research](http://arxiv.org/abs/2611.37495v1)** — Jun Huo, Junjie Pang, Kai Liao · 2026-11-27
+- **[What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement](http://arxiv.org/abs/2611.37168v1)** — Zhaoxu Liu, Yuyuan Feng, Sihan Huang · 2026-11-27
+- **[Proactive Monitoring and Mitigation of Reward Hacking in Recursively Improving AI via Representational Effective Theory](http://arxiv.org/abs/2611.37159v1)** — Muhammed Ustaomeroglu, Guannan Qu · 2026-11-27
+- **[Gated Recursive Self-Improvement for Robot Policies: From Self-Practice to Program Adaptation](http://arxiv.org/abs/2611.36868v1)** — Zeyu Wang, Xian Wang, Yuxuan Li · 2026-11-27
+- **[Self-Regression-Test: Persistent Behavioral Contracts for Skill-Evolving Agents](http://arxiv.org/abs/2611.36802v1)** — Xinjian Yi, Rui Qian, Xutao Mao · 2026-11-27
+- **[MeshAxiom: An Agent-Native 3D Foundation Stack for Programmable Worlds](http://arxiv.org/abs/2611.36484v1)** — Yonghao Yu, Ruihan Yu, Sho Kuno · 2026-11-26
+- **[PlayCompass: Recursive Self-Improvement for Game Generation with Visually Grounded Evolving Rubrics](http://arxiv.org/abs/2611.36378v1)** — Fuxiang Zhai, Sixiang Chen, Tengjun Huang · 2026-11-26
+- **[ProxyVerse-15K: Scaling Editable 3D Proxies for Real Video through Harness Distillation](http://arxiv.org/abs/2611.36315v1)** — Kehong Gong, Guanli Hou, Xiaoxu Zheng · 2026-11-26
 
 ## Questions worth watching
 
