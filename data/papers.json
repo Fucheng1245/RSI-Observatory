@@ -1,6 +1,426 @@
 {
-  "generated_at": "2026-11-30T13:41:13.924126+00:00",
+  "generated_at": "2026-12-01T21:04:44.237950+00:00",
   "papers": [
+    {
+      "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+      "url": "http://arxiv.org/abs/2611.41901v1",
+      "published": "2026-11-30T18:59:23Z",
+      "authors": [
+        "Zisu Huang",
+        "Zicong Zhang",
+        "Jingwen Xu",
+        "Rui Wang",
+        "Yifan Yang",
+        "Muzhao Tian",
+        "Xuemei Gao",
+        "Qi Dai",
+        "Bei Liu",
+        "Kai Qiu",
+        "Dongdong Chen",
+        "Xiaoqing Zheng",
+        "Chong Luo"
+      ],
+      "summary": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data are executable environments: each round must preserve a coherent and tight connection from observed behavior to training intent, executable realization, and realized learning outcomes. Our analysis finds that even a capable agent frequently loses this connection, showing an incomplete understanding of model behavior, unfaithful implementation of intended environments, and ineffective use of feedback across iterations. To address these challenges, we introduce \\method{}, a framework that organizes environment evolution around traceable training targets. It combines a traceable behavioral map to expose recurring patterns, iterative environment construction to faithfully realize training targets as executable environments, and target-conditioned context refinement to facilitate accumulated feedback utilization. This turns environment generation from a sequence of isolated attempts into a closed-loop data improvement process that adapts as the target model changes. Extensive experiments on $\u03c4^2$-Bench, BFCL-v4, and AppWorld show that \\method{} yields substantial improvements in the target model's performance, while the vanilla agent baseline shows no consistent improvement trend."
+    },
+    {
+      "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
+      "url": "http://arxiv.org/abs/2611.41879v1",
+      "published": "2026-11-30T18:51:01Z",
+      "authors": [
+        "Dong Chen",
+        "Shuai Ge",
+        "Yu Fu",
+        "Xiangyu Ren",
+        "Zhihao Zhang",
+        "Hao Wang",
+        "Changshuo Wang",
+        "Jiayi Ji",
+        "Henghui Ding",
+        "Shuting He"
+      ],
+      "summary": "Large language model (LLM) agents have emerged as a paradigm for goal-directed problem solving, leveraging reasoning, planning, and tool use to accomplish complex tasks. Beyond text-based applications, these capabilities are increasingly being extended to visual domains, where visual agents ground their decisions and actions in images, videos, and interactive feedback. This paper provides a systematic overview of recent advances in these visual agents. We first conceptualize visual agents as systems in which one or more models operate within an associated agent harness. We then categorize mechanisms for improving agent capabilities by the depth of experience-driven change in these systems, distinguishing within-task adaptation, self-evolution, and recursive self-improvement (RSI). For each level, we review representative methods across visual understanding, generation, computer use, and embodied interaction, examining their sources of experience, targets of change, and underlying mechanisms. Relevant benchmarks and evaluation protocols are also summarized, providing a reference for evaluating visual agents across diverse tasks and settings. To support further research, resources are available at http://visual-agent-survey.github.io"
+    },
+    {
+      "title": "WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation",
+      "url": "http://arxiv.org/abs/2611.41757v1",
+      "published": "2026-11-30T17:59:09Z",
+      "authors": [
+        "Chengzhi Wang",
+        "Yuke Zhao",
+        "Zanyang Huang",
+        "Zeyu Zhang",
+        "Shiyuan Zhang",
+        "Weijie Wang",
+        "Akide Liu",
+        "Jiasheng Tang",
+        "Yinghao Yu",
+        "Bohan Zhuang"
+      ],
+      "summary": "Evaluating embodied world models requires assessing physical plausibility, 3D geometry, and instruction-aligned behavior across diverse simulators, embodiments, and rollout modes. Existing benchmarks rely on fixed task sets or passive-video judges, which cannot generate new physics-verified tasks or reliably adapt them across incompatible model interfaces--where subtle setup or conversion errors can bias evaluation scores. Meanwhile, prior motion metrics discretize rollouts: action-chunk metrics require explicit action heads and matched control rates, whereas frame judges and 2D tracks cannot recover continuous action trajectories or separate path errors from timing errors. We present WorldOlympiad 2.0, pairing a self-evolving evaluation harness with Continuous Action Evaluation (CAE) on WorldOlympiad's three-track framework. Unlike policy agents that optimize task execution, our harness runs and safeguards the evaluation itself: it synthesizes physics-checked canonical references, adapts them to native rollout interfaces, scores the resulting rollouts, and evolves by turning diagnosed failures into regression-tested updates to its tools, skills, and persistent records under frozen scoring rules. CAE recovers continuous action trajectories directly from RGB videos without action heads or aligned frame rates to score speed-invariant path fidelity and time-aligned velocity-vector fidelity. We evaluate five models on 500 cases each from a pool of 1,100, for 2,500 rollouts in total. LingBot-VA leads the shared dual-arm set, whereas GR00T's simulator-executed rollouts score highly overall yet lowest on CAE--showing that visual ratings can mask severe trajectory errors. Newly collected real-robot demonstrations and rollout videos are included in the supplementary material."
+    },
+    {
+      "title": "WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception",
+      "url": "http://arxiv.org/abs/2611.41697v1",
+      "published": "2026-11-30T17:32:10Z",
+      "authors": [
+        "Yutian Zhang",
+        "Siyuan Ma",
+        "Runhan Huang",
+        "Hanyu Zhu",
+        "Yudong Gao",
+        "Boshi Zhang",
+        "Fenghua Zhang",
+        "Yuhang Ming",
+        "Haozhen Chi",
+        "Dibo Hou",
+        "Xiaojin Huang",
+        "Qiaojun Yu"
+      ],
+      "summary": "Humanoid robots deployed for whole-body manipulation should improve from their own experience rather than wait for offline retraining. Achieving such recursive self-improvement (RSI) on humanoids requires accumulating and reusing verified experience across deployments, anticipating the physical consequences of whole-body actions before committing to them, and actively acquiring missing observations before contact. We present \\textbf{WB-RSI}, an agentic self-evolving framework for humanoid loco-manipulation built around an evolving agentic harness that unifies experience memory, reusable skills, world-model planning, and active perception. During execution, an agentic orchestrator schedules skill reuse, predictive planning, active observation, and failure recovery over a shared whole-body command interface; between deployment rounds, verified successes, recoveries, and failure guards consolidate into memory and skills without updating model weights. World-model planning forecasts visual outcomes to select effective actions locally and offload routine foundation-model queries, while active perception coordinates body motions to bring initially unseen targets into view and verify task geometry before acting. In simulation, WB-RSI continually improves across deployment rounds, substantially boosting task completion while cutting foundation-model calls and token costs. On a physical Unitree G1 humanoid, WB-RSI achieves 90\\% mean success across five whole-body loco-manipulation tasks, outperforming leading VLA, WAM, and agentic baselines."
+    },
+    {
+      "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+      "url": "http://arxiv.org/abs/2611.41434v1",
+      "published": "2026-11-30T15:43:10Z",
+      "authors": [
+        "Dongrui Liu",
+        "Qingyu Liu",
+        "Tianyi Zhou",
+        "Donghang Duan",
+        "Yilian Shi",
+        "Qinghua Mao",
+        "Yu Li",
+        "Xinhao Li",
+        "Haoyu Wang",
+        "Dadi Guo",
+        "Zhonghao Yang",
+        "Jiachen Ma",
+        "Peng Huang",
+        "Xingbang He",
+        "Ruiyang Qin",
+        "Peng Wang",
+        "Leitao Yuan",
+        "Yuejin Xie",
+        "Jinchen He",
+        "Ning Wu",
+        "Junfeng Fang",
+        "Yueming Lyu",
+        "Wen Shen",
+        "Wenjie Wang",
+        "Le Yang",
+        "Qiaosheng Zhang",
+        "Xiang Wang",
+        "Bo Zhang",
+        "Mingjie Li",
+        "Yinpeng Dong",
+        "Zhuosheng Zhang",
+        "Zhongjie Ba",
+        "Shangding Gu",
+        "Jie Zhang",
+        "Na Zou",
+        "Tianhang Zheng",
+        "Quanshi Zhang",
+        "Xingjun Ma",
+        "Hui Xue",
+        "Xiangnan He",
+        "Xia Hu"
+      ],
+      "summary": "Recent large language model (LLM) agents exhibit promising capabilities on complex long-horizon tasks yet introduce more challenging and covert safety risks. In this work, we propose an efficient framework for characterizing, evaluating, and mitigating these risks in long-horizon agent tasks. Specifically, we update the agentic safety taxonomy to accommodate emergent risks from long-horizon execution scenarios with ATBench-Pro. We further develop ManipulationArena and introduce goal manipulation attack methods, which frequently occur in long-horizon agent tasks. To identify these risks more efficiently, we train AgentDoG2, AgentDoG-Jev, and AgentDoG-Step (0.8B, 2B, 4B, 8B, and 9B parameters) for trajectory- and step-level safety evaluation, outperforming closed-source models (\\emph{e.g.,} GPT-6.1-Sol) with almost 100x speedup compared to AgentDoG1.5. Finally, we explore a preliminary safe agentic recursive self-improvement method with AgentDoG for auto-alignment. Extensive experimental results indicate that the AgentDoG2 family and the proposed attack method achieve state-of-the-art performance in diverse and complex long-horizon agentic scenarios. All models and datasets are openly released."
+    },
+    {
+      "title": "BioMed Harness: A Traceable, Self-Improving Agentic Platform for Liquid-Biopsy Biomarker Discovery and Patient Data Analytics",
+      "url": "http://arxiv.org/abs/2611.41288v1",
+      "published": "2026-11-30T14:34:29Z",
+      "authors": [
+        "Sophia Y. Liu",
+        "Xiang Li"
+      ],
+      "summary": "Objective: To build a traceable multi-agent platform for breast-cancer liquid-biopsy research that supports biomarker discovery, evidence-grounded interpretation, controlled execution, and measured self-improvement of its own workflow. Methods: Biomarker-discovery agents coordinate modality-specific preprocessing, candidate screening, sparse modeling and evidence-based interpretation. A knowledge system combines a large-language-model wiki with keyword, vector and graph retrieval. A harness manages tools, execution state and provenance, and a regularized recursive self-improvement procedure revises the harness through bounded edits and measured retention. Patient-analysis agents link matched molecular and clinical records into research reports for physician review. Results: Three public cohorts comprising 821 samples or individual records were analyzed. Semantic-understanding accuracy of the knowledge system was 92.5%, compared with approximately 66.5% for a conventional knowledge base. In an expanded evaluation, self-improvement raised execution scores by approximately 23%, 41% and 47% on development, held-out and out-of-distribution tasks. The patient-analysis agents produced 78 research reports from three matched-patient cohorts. Conclusions: The platform combines biomarker investigation, source-linked interpretation, traceable execution and measured workflow improvement, and establishes methodological feasibility. Clinical validity is not claimed. Significance: The work shows how agent workflows for biomedical discovery can be made inspectable and improvable without changing the analytical tools or the underlying model."
+    },
+    {
+      "title": "AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly",
+      "url": "http://arxiv.org/abs/2611.40798v1",
+      "published": "2026-11-30T09:46:01Z",
+      "authors": [
+        "Lian Fu",
+        "Fengbi Lan",
+        "Ruihan Yu",
+        "Kaipeng Zhang",
+        "Zhixiang Wang"
+      ],
+      "summary": "Articulated 3D assets, doors, drawers, faucets, appliances, are essential ingredients for physical simulation, embodied AI training, and interactive content, yet authoring them remains expensive, because every part must be placed at the right pose and scale and every joint must be given the right pivot and axis. Feed-forward models are trained on a fixed set of categories and struggle with out-of-distribution objects, and procedural scripts must be written by hand for every new category. LLM agents that operate 3D tools generalize further, but they follow a procedure that a human writes once, so the same mistakes recur on every object. We instead let this procedure, the agent's Skill, improve from its own experience. An LLM-driven agent is given separate part meshes, a reference image, and a kinematic template, and must produce a valid description file. We present AgentAssemble, a self-improvement framework with two nested loops. In the inner Runtime Assembly Loop, an Executor agent assembles the parts under the current Skill, while a Runtime Validator script checks intermediate results without ground truth. In the outer Self-Improvement Loop, a GT-based Evaluator script scores each predicted URDF kinematically, invariant to naming, axis sign, and offset placement, and a Skill Evolver agent rewrites the Skill, including its checks and helper tools, from the resulting diagnostics. Both loops run on a lightweight, agent-native simulation and rendering engine on which many agents assemble in parallel. We also introduce ArtiAssembly, a benchmark of 300 articulated objects with ground-truth URDFs and sanitized part meshes. Experiments show that, through self-improvement alone and without any human edit, AgentAssemble raises the fitness on objects of held-out categories from 0.474 to 0.681, and that the improved Skill transfers to other Executor models."
+    },
+    {
+      "title": "Code2RSI: Towards Recursive Self-Improvement for Real-to-Sim Code World Models",
+      "url": "http://arxiv.org/abs/2611.40749v1",
+      "published": "2026-11-30T09:19:33Z",
+      "authors": [
+        "Jingyu Hu",
+        "Haoxuan Cao",
+        "Zeyu Zhang",
+        "Mingju Gao",
+        "Hao Tang"
+      ],
+      "summary": "Generative models have shown promise in constructing interactive world. However, these worlds can appear visually plausible and exhibit desired outcomes without faithfully modeling the underlying physical interactions that produce them. This gap between visual plausibility and satisfaction of task requirements remains a challenge for reliable Real-to-Sim. We present Code2RSI, an agentic framework that structures world construction around task-specific agent harnesses, each connecting world programs with domain-specific tools, observations and feedback. Code2RSI enables recursive self-improvement by distinguishing immediate repairs to individual worlds from persistent updates to reusable construction skills and harness routines. We evaluate the framework on dynamic scene reconstruction and robotic interaction. Code2RSI improves reconstruction quality and task performance in these settings. Additional experiments on text-conditioned scene generation and task-driven game construction demonstrate its applicability beyond Real-to-Sim. These findings highlight the potential of execution-driven recursive self-improvement for reliable world construction."
+    },
+    {
+      "title": "Palimpsest: Spatial Belief Improvement through Self-Evolving Agents",
+      "url": "http://arxiv.org/abs/2611.40627v1",
+      "published": "2026-11-30T07:55:22Z",
+      "authors": [
+        "Tianjun Gu",
+        "Shao Zeng",
+        "Ruixin Zhang",
+        "Chenghua Gong",
+        "Haoran Li",
+        "Haonan Wang",
+        "Yuan Xie",
+        "Jingyu Gong",
+        "Jingyun Zhang",
+        "Jun Wang",
+        "Rizen Guo",
+        "Lizhuang Ma",
+        "Shouhong Ding",
+        "Xin Tan"
+      ],
+      "summary": "Spatial reasoning from video requires integrating partial observations across time and viewpoints. Missing objects and incorrect labels in the initial world can affect multiple answers about the same scene. We introduce Palimpsest, an agent that builds an executable spatial world before receiving any questions. The world links entity names and geometry to their supporting video observations. When an entity has weak support or a question exposes an unresolved reference, the agent revisits relevant views and writes accepted revisions back to the world. Spatial programs then compute answers from the revised records. Across 380 ReVSI scenes, Palimpsest scores 67.2, a gain of 19.9 points over direct video answering with the same model backbone. In a separate test of missing-object recovery, revisions triggered only by other questions improve the score by 7.21 points over the world before recovery. This amounts to 87% of the gain obtained when all questions are allowed to trigger recovery."
+    },
+    {
+      "title": "LabApprentice: Towards Harness-Level Recursive Self-Improvement for Wetlab Robotics",
+      "url": "http://arxiv.org/abs/2611.40568v1",
+      "published": "2026-11-30T06:49:21Z",
+      "authors": [
+        "Guoyue Xu",
+        "Mengzhao Jia",
+        "Yu Zhou",
+        "Qiang Jiang",
+        "Yangyu Huang",
+        "Renzheng Zhang",
+        "Bryan D. Paulsen",
+        "Yanliang Zhang",
+        "Brett Savoie",
+        "Mengxue Hou",
+        "Meng Jiang",
+        "Tengfei Luo"
+      ],
+      "summary": "Wetlab robotics is a demanding setting for self-improving agents. Physical experiments take time and consume materials, leaving limited opportunities for trial and error. A wetlab measurement can tell the agent whether a procedure met its target, but not necessarily where it went wrong. We introduce LabApprentice, a wetlab robotics harness in which a coding agent recursively improves at the harness level. Without robot demonstrations, and without changing the model weights, the agent accumulates executable tools, written skills and bench measurements in a skill store that each run extends for the next. Our key insight is to use the laboratory's own instruments, unmodified, as step-level verifiers that confirm or refute a claim the agent records after each experimental step. On a Kinova Gen3 arm, we evaluate five tasks spanning common laboratory operations, including liquid handling, heating, vessel manipulation, and electrical measurement. We rerun each repeated task under a changed target, position or vessel orientation and compare against controls that start from an empty store. The agent measured the liquid that still arrived after a pour had stopped, stored a rule to stop that much earlier, and wrote a potentiostat program during execution. Agent-and-robot time fell by 22-59% from the first to the last run of each repeated task, and single empty-store controls of pouring and splitting took 1.6-3.5x as long as the runs they repeated. The last task, a four-hour hydrogel workflow, combined the programs developed in the earlier tasks. The two resulting gels had conductivities of 0.71 and 1.12 S/m, within the range reported for similar hydrogels, and a gel prepared by hand from the same recipe measured 0.71 S/m. These results show that programs developed through separate physical experiments can be reused and composed to execute a complete wetlab workflow."
+    },
+    {
+      "title": "Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation",
+      "url": "http://arxiv.org/abs/2611.40408v1",
+      "published": "2026-11-30T04:23:32Z",
+      "authors": [
+        "Yuyang Hu",
+        "Yashu Liu",
+        "Tong Zhao",
+        "Xuanyu Zhou",
+        "Hongjin Qian",
+        "Jiajie Jin",
+        "Ling Huang",
+        "Zhicheng Dou"
+      ],
+      "summary": "LLM-based agents can now handle longer tasks, such as web shopping and browser navigation. They often do well in the early steps but get stuck later. Outcome-based training such as group relative policy optimization (GRPO) offers little feedback about where these bottlenecks lie or how to overcome them. Another recent approach, on-policy distillation (OPD), provides dense feedback, but dense feedback alone does not specify where teaching should begin or when a rule should stop supervising. We argue that teaching should focus on the current bottleneck and advance as the agent learns. We introduce the error frontier: the position separating a mastered prefix, which the agent executes reliably, from an unmastered suffix, where progress becomes less reliable and success less likely. Our insight is to turn hindsight at this position into supervision for overcoming the bottleneck. We propose FRONTIERSD to combine frontier localization with local self-distillation. Entropy recall and action-support comparison select the teaching position, where the agent extracts a hindsight rule and distills rule-guided predictions in the original decision context. Rule influence controls teaching strength and scope, alongside full-trajectory GRPO. After initialization with externally labeled examples, the same agent generates fresh trajectories and rules for successive updates, forming a recursive self-improvement loop. We evaluate Qwen3-1.7B and Qwen3-4B in four environments without guidance at test time. FrontierSD improves success on WebShop, ALFWorld seen, and MiniHack at both scales. The 4B gains over the strongest reported baselines are 4.3 and 10.8 percentage points on WebShop and ALFWorld seen, respectively; success on ALFWorld unseen reaches 91.8%. During training, teaching generally moves to later positions and guidance is triggered less often, consistent with an expanding mastered prefix."
+    },
+    {
+      "title": "RECAST: Training-Based Recursive Self-Improvement in VideoLLM",
+      "url": "http://arxiv.org/abs/2611.40290v1",
+      "published": "2026-11-30T02:33:49Z",
+      "authors": [
+        "Weijie Zhu",
+        "Yuzhe Zhang",
+        "Siyi Guo",
+        "Anzhi Lv",
+        "Hanyu Fu",
+        "Tianyi Ding",
+        "Feiran Liu",
+        "Rongpeng Zhu",
+        "Xin Wei",
+        "Zhiyu Lin",
+        "Hongbo Sun",
+        "Ye Yuan",
+        "Han Fang",
+        "Hao Sun"
+      ],
+      "summary": "Reliable video reasoning requires fine-grained feedback beyond sparse task rewards and local teacher preferences. We propose RECAST (Recursive Evolution through Chunk-Aware Student Training), a training-based recursive self-improvement framework alternating reward learning and teacher-guided optimization to renew an evidence-conditioned self-teacher from reward-induced policy changes. Future-Aware Semantic Credit (FASC) reweights sampled-token advantages using feedback from current and later semantic chunks, while Outcome-Grounded Decision Refinement (ODR) refines alternatives through reward-scored student continuations. We construct RECAST-100k, a 100,000-example dataset enriched with spatiotemporal evidence to support this training. Across nine benchmarks in video reasoning, temporal grounding, and general video understanding, RECAST-7B leads all compared open-source models, averaging 50.8 in reasoning-and-grounding and 65.0 in general-video understanding; ablations confirm complementary benefits and sustained teacher-renewal gains, while improvements across tasks and model scales highlight RECAST as a broadly applicable training path for recursive self-improvement in VideoLLMs."
+    },
+    {
+      "title": "Why Stop at Software? Recursive Self-Improvement Reaches Robot Hardware",
+      "url": "http://arxiv.org/abs/2611.39816v1",
+      "published": "2026-11-29T16:08:40Z",
+      "authors": [
+        "Yida Yang",
+        "Ao Zhou",
+        "Wei He",
+        "Guang Chen"
+      ],
+      "summary": "Agentic robots can improve their control programs and manipulation skills through experience, yet the hardware through which they act and sense typically remains fixed. We introduce HardwareRSI, to our knowledge the first framework for recursive self-improvement (RSI) of robot hardware in which a closed-loop manipulation agent can redesign its own hardware, including its mechanisms and sensors. The agent identifies limitations of its current hardware from execution feedback and uses observations from each modified design to guide the next hardware change. We further develop HardwareRSI-Bench to evaluate RSI of robot hardware across eight classes of simulated manipulation tasks drawn from real jobs. Within a budget of 30 attempts per task, the agent completes 33 of 36 tasks. It completes 3 with its original hardware and 30 after redesign, with multiple hardware changes on 21 of those 30 tasks. To test whether one hardware design can serve a family of related tasks, we evaluate four families of three tasks each. In three of these families, the agent solves all three tasks with the same design. A single design also completes a four-stage assembly task spanning multiple classes. The agent keeps improving after its first success: more efficient designs and practice cut the control steps a task takes by a median of 22%. On a physical robot, the agent uses feedback from a failed box lift to design gripper sleeves and successfully lifts the box with them."
+    },
+    {
+      "title": "Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds",
+      "url": "http://arxiv.org/abs/2611.39809v1",
+      "published": "2026-11-29T16:03:25Z",
+      "authors": [
+        "Chang Dong",
+        "Jiatong Xia",
+        "Wenxuan Song",
+        "Lishan Yang",
+        "Jiajun Liu",
+        "King Hang Wong",
+        "Fuhao Li",
+        "Yikai Qin",
+        "Wenze Wang",
+        "Mingjian Liang",
+        "Junlin Hao",
+        "Yue Chen",
+        "Yutao Ouyang",
+        "Wenbo Zhang",
+        "Huazhe Xu",
+        "Chao Yu",
+        "Hao Dong",
+        "Flood Sung",
+        "Xionghui Chen",
+        "Haoang Li",
+        "Shiyu Huang",
+        "Feras Dayoub",
+        "Minh Hoai",
+        "Lingqiao Liu",
+        "Mengdi Xu"
+      ],
+      "summary": "Embodied intelligence has long posed a formidable challenge and has often been regarded as distinct from the intelligence exhibited by language models. Yet frontier models' growing competence as virtual agents and their emerging ability to interact with physical environments suggest a closer connection between these forms of intelligence. We introduce Embodied Virtual-to-Real Agents (EVA), a conceptual framework for a progressive transition from virtual agency to physical intelligence. Environments and embodied agents are the basic elements of EVA, and recursive self-improvement is the route by which it would be realised: an embodied agent first improves through repeated interaction in an initial environment; the environment is then made more complex and closer to reality, and the agent continues to improve within it. This cycle repeats until the agent is capable enough to enter the real world, where the same process continues. As EVA is an early-stage concept, we gather recent research across language models, agents, and robotics into possible technical solutions for each step of this pathway, examining which components and connections existing approaches establish and which remain unsolved. The survey outlines a potential pathway toward general-purpose physical intelligence and identifies open challenges in sustaining self-improvement across simulated and real environments."
+    },
+    {
+      "title": "How Far Can a Robot Agent Recursively Improve Its Own Harness?",
+      "url": "http://arxiv.org/abs/2611.39595v1",
+      "published": "2026-11-29T12:03:53Z",
+      "authors": [
+        "Zhanjiang Yang",
+        "Xinan Xu"
+      ],
+      "summary": "Robots increasingly carry out tasks on their own, yet making them better is still largely driven by people. Recursive self-improvement would let a robot improve both how it acts and how it improves, without giving up safety. We ask how far a robot agent can go toward this when the only thing it may change is its own harness, the text its frozen language model reads. We grade the answer on a recent six-level scale of physical recursive self-improvement. Our agent drives a simulated six-axis arm through nine low-level tools. A proposer rewrites the rules and evidence-cited facts in its harness, a static gate and a paired validation decide which rewrites are kept, and every gain is measured on task families the procedure never sees. The answer is: across tasks, yes (L3); improving how it improves, one promoted step whose advantage is not resolved over runs (L4); verified and safe recursive gain, not shown (L5). Kept harnesses pass 18 to 42 more of 99 held-out episodes than the starting harness, and under a fixed request budget what they learn is request economy, not the body. At the meta level the procedure first drifted toward the body; a rewrite was promoted only after we added a gate that keeps the method robot-agnostic. Every held-out table contact came from an improved harness and from one finger part that no tool reports, so such hazards must be protected constraints."
+    },
+    {
+      "title": "RecurNav: A Vision-Language Navigation Harness with Recursively Evolving Spatio-temporal Memory",
+      "url": "http://arxiv.org/abs/2611.39306v1",
+      "published": "2026-11-29T04:05:55Z",
+      "authors": [
+        "Zhikai Wang",
+        "Yuhang Peng",
+        "Jingzhi Huang",
+        "Yuhao Wu",
+        "Yutong Du",
+        "Xiaoji Zheng",
+        "Jiaru Zhong",
+        "Yi Wang",
+        "Jiangtao Gong"
+      ],
+      "summary": "Reliable vision-language navigation requires tracking instruction progress during execution and using past failures to improve subsequent decisions. We present RecurNav, a training-free navigation harness that combines spatio-temporal route memory with recursively evolving experience memory for a frozen vision-language model (VLM). Within an attempt, route memory organizes task progress, visual history, and local geometry around the active subgoal. Together with measured motion, this memory enables the navigator to assess progress and correct its course during waypoint execution. Across attempts, recursive self-improvement (RSI) distills failed trajectories into conditional lessons and reviews them against the same trajectory observations and event records used for distillation. The harness retrieves relevant cases and lessons to guide verification of subgoal completion and stopping. Unresolved routes are retried with the updated memory, and their latest failures inform the next round of distillation and review. With GPT-6.1-sol, RecurNav achieves 76% success on OpenNav-100 and 67% on a 100-route RxR-CE subset, using 37% fewer tokens than MIP Minimal on RxR-CE. With Qwen3.8-27B, experience-guided retries increase cumulative success on OpenNav-100 about 15%."
+    },
+    {
+      "title": "Recursively Self-Improving LLM Agents with Causality-Driven Exploration",
+      "url": "http://arxiv.org/abs/2611.39123v1",
+      "published": "2026-11-28T22:05:34Z",
+      "authors": [
+        "Langzhou He",
+        "Qitian Wu",
+        "Junhua Liu",
+        "Linjie Xu",
+        "Philip S. Yu",
+        "David Wipf"
+      ],
+      "summary": "Recursively self-improving LLM agents propose candidates, verify them against a reward, and build on what works. Existing agents assume this reward can be queried repeatedly without consequence. In this paper, we show that this assumption fails in randomized experiments, where the outcomes that verify an agent's proposals are also the evidence it reports: reusing them invalidates the reported confidence intervals, and false positives reach 11% where 5% is expected. To address this, we propose Lock Before Reveal (LBR), a simple rule that fixes the analysis of each batch before its outcomes are revealed. The treatment-effect estimate then provably stays unbiased under any search policy, and in our tests false positives return to the level of an analysis with no search. Building on LBR, we develop a self-improving agent that searches for programs that sharpen the estimate, with exploration driven by a causal reward. Across ten experiments built from real-world databases and twelve LLMs, it preserves valid coverage while using 100% of the observations, reducing confidence interval widths by up to 44% compared to unadjusted estimation."
+    },
+    {
+      "title": "Do Self-Improving Vision-Language Agents Really Learn to See? Diagnosing and Mitigating Evidence Drift",
+      "url": "http://arxiv.org/abs/2611.39061v1",
+      "published": "2026-11-28T19:42:47Z",
+      "authors": [
+        "Ruinan Jin",
+        "Gexin Huang",
+        "Jiaqi Liu",
+        "Qiong Zhang",
+        "Xiaoxiao Li"
+      ],
+      "summary": "Self-improvement (SI) and recursive self-improvement (RSI) enable vision-language agents to evolve their harnesses, including prompts, workflows, and reusable skills, without updating model weights. But do these agents learn to see better, or merely to answer better? We identify evidence drift: answer-only harness optimization can improve answer accuracy while degrading the localization of reported visual evidence. Across three vision-language models (VLMs), 3.8 percentage points of GEPA's 7.3 point accuracy gain persist under whole-image blurring, suggesting that answer-only optimization can reward textual shortcuts rather than improved visual observation. To mitigate evidence drift, we introduce VisionSI, which integrates reliability-aware visual credit assignment into existing SI and RSI methods without bounding-box supervision. Whole-image and region-specific visual interventions estimate the reliability of model-generated visual references, determining how much credit is assigned to reference agreement during harness selection. An auxiliary Visual-Coherent Batch Sampler facilitates the learning of reusable visual instructions. Across four VLMs, five visual domains, and ten SI and RSI baselines, integrating VisionSI into GEPA and Hyperagents improves average answer accuracy by 8.3 and 12.3 percentage points, respectively, with corresponding gains of 10.8 and 8.3 points in mean evidence IoU. These findings highlight the importance of visual grounding beyond answer accuracy in self-improving multimodal agents."
+    },
+    {
+      "title": "How to Learn from Videos through Recursive Self-Improvement for Socially Proactive Intelligence?",
+      "url": "http://arxiv.org/abs/2611.38691v1",
+      "published": "2026-11-28T09:32:58Z",
+      "authors": [
+        "Xinyi Che",
+        "Kuofei Fang",
+        "Zheng Lian"
+      ],
+      "summary": "Social proactive intelligence (SPI) requires models to understand visual contexts and infer socially appropriate next actions. In video-grounded settings, SPI requires reasoning not only about visual cues, such as human activities, objects, and events, but also about implicit social factors, including interpersonal relationships and social norms. Prior studies have explored extracting experiences from historical examples and retrieving relevant ones to enhance SPI judgments on subsequent tasks. However, such approaches rely on maintaining experience repositories and accurately retrieving experiences relevant to the current social context. To address these limitations, we propose ReMVP, which generates video-specific skills under the guidance of a skill generation policy. Specifically, ReMVP employs a recursive self-improvement framework that dynamically updates the skill generation policy using feedback from trajectories. Extensive experiments demonstrate that ReMVP enhances the ability of models to understand diverse contextual factors in videos and improve task performance."
+    },
+    {
+      "title": "TeachRSI$^2$: Learning Structured Visual Relations for Multimodal Agent Self-Improvement",
+      "url": "http://arxiv.org/abs/2611.38690v1",
+      "published": "2026-11-28T09:32:49Z",
+      "authors": [
+        "Ke He",
+        "Yonghan Peng",
+        "Chenxu Zhang",
+        "Xiang Zhang",
+        "ZePing Tian",
+        "Yuejia Li",
+        "Zihan Tan",
+        "Qishun Yang",
+        "Bin Yang"
+      ],
+      "summary": "Recursive self-improvement (RSI) of multimodal agents requires turning visual interaction experience into reusable capabilities. Existing RSI methods reuse interaction experience by refining external instructions, programs, and triggering rules while keeping model parameters fixed. Two challenges in this process motivate our approach: 1) Continued accumulation of external guidance can increase execution overhead and dependence on specialized rules, motivating the internalization of reusable capabilities into model parameters. 2) Small targets, cluttered backgrounds, and unclear evidence can make raw visual experience difficult to learn from directly, motivating more learnable training examples. We propose Teacher-guided dual-loop Recursive Self-Improvement (TeachRSI$^2$), which couples harness evolution with curriculum-based model learning. Harness-RSI uses teacher feedback to refine execution strategies and identify model weaknesses. Model-RSI constructs multiple views of the same task through image augmentation while preserving necessary evidence, and organizes the resulting examples into an easy-to-hard curriculum, progressing from clearer views to more challenging visual conditions. Alongside verified answer and action supervision, a visual relation loss encourages consistent predictions under answer-preserving transformations and correct answer mappings under reference-frame changes. Harness and model updates alternate, with the refined harness supplying training experience and the updated model enabling further harness refinement and the removal of redundant guidance when performance is preserved. Experiments on TIR-Bench, MME-RealWorld-Lite, and BLINK demonstrate consistent improvements over harness, model, and joint optimization baselines across student backbones, supporting the effectiveness of learning from structured visual experience."
+    },
+    {
+      "title": "EvoSkill3D: Benchmarking Skill-Centric Recursive Self-Improvement in 3D Coding Agents",
+      "url": "http://arxiv.org/abs/2611.38648v1",
+      "published": "2026-11-28T08:43:29Z",
+      "authors": [
+        "Bolong Feng",
+        "Tianyu He",
+        "Pengfei Zhou",
+        "Zeyu Liang",
+        "Wenbo Yuan",
+        "Yihan Ma",
+        "Guanfei Duan",
+        "Kaixing Li",
+        "Ruizhi Qiu",
+        "Dakai Wang",
+        "Yuanfan Yang",
+        "Wei Wang",
+        "Wangbo Zhao"
+      ],
+      "summary": "Recent advances in LLM-based agents have enabled code-driven 3D modeling. Existing benchmarks evaluate diverse modeling tasks using geometric, structural, and visual metrics. However, they primarily focus on individual task outcomes, leaving skill acquisition from feedback, cross-task transfer, and multi-skill composition largely unexplored. We introduce \\textbf{EvoSkill3D}, a unified benchmark and recursive self-improvement framework for studying skill evolution in 3D coding agents. EvoSkill3D-Bench comprises 1,000 reconstruction tasks organized around five foundational modeling skills, including challenging multi-skill scenarios. By integrating skill-oriented task organization with ground-truth-based evaluation, it provides fine-grained geometric feedback to diagnose modeling deficiencies and guide skill refinement. Building on this design, we develop EvoSkill3D-RSI, an Actor--Evaluator--Evolver framework that enables agents to learn from experience and accumulate reusable skills across tasks. These skills are maintained in a hierarchical Library--Tree--Graph structure to support skill organization, reuse, and cross-skill interaction. To assess these capabilities, EvoSkill3D-Bench further establishes evaluation protocols for skill acquisition, cross-task transfer, and multi-skill composition. Together, EvoSkill3D provides a unified testbed for evaluating and advancing self-improving 3D coding agents."
+    },
+    {
+      "title": "From Software Factory to Solution Factory: Bounded, Human-Gated Recursive Self-Improvement of an LLM Agent Pipeline Across Projects",
+      "url": "http://arxiv.org/abs/2611.38501v1",
+      "published": "2026-11-28T04:21:04Z",
+      "authors": [
+        "Qiyu Zhang"
+      ],
+      "summary": "Recursive self-improvement of AI agents is usually studied as open-ended self-rewriting scored by a benchmark. We study a bounded form in production: an LLM software factory that turns its failures into written rules, carries them across projects, and changes its own scripts only through proposals a human approves. Across 6 repositories it accumulated 104 rules, ported 123 copies between repositories and received 96 improvement proposals. We tested four claims against tests fixed in advance. No ported rule recorded a recurrence in its new repository, while 5 of 104 rules recorded one where they were written: weak, self-reported support for transfer. Rules that named a mechanical check recurred at least as often as prose rules; a short Poisson model shows how this comparison can be confounded by how often the guarded failure occurs. The deterministic gates guarding the loop had defects their own harness missed: of 10 gate defects, the harness found 0 and an independent second agent found 8. Proposals per delivered task, our proxy for human load, did not fall: they went from 0.40 to 1.50 across 4 project-to-project steps. The same loop built a non-software pipeline, the one that wrote this paper, which we present as a step from a software factory to a solution factory."
+    },
+    {
+      "title": "RSI-Atlas: From Paper Chains to Verified Research Steps",
+      "url": "http://arxiv.org/abs/2611.38294v1",
+      "published": "2026-11-27T21:26:54Z",
+      "authors": [
+        "Jie Xiao",
+        "Pengbin Feng",
+        "Xinge Liu",
+        "Jingwei Shi",
+        " SimonT",
+        "Jingwei Song",
+        "Wanyi Chen",
+        "Haixin Wang",
+        "Qingnan Ren",
+        "Eric Yang",
+        "Jingsong Yang",
+        "Huan Zhang",
+        "Tianyu Shi"
+      ],
+      "summary": "Recursive self-improvement asks AI systems to make research progress that later rounds can build on. We call the unit of such progress a verified research step: an improvement over a specific prior method, made under a frozen protocol and confirmed by an evaluator that runs the submitted code. This report asks whether the literature can supply tasks for such steps in quantity, whether current agents can take them, and what confirming a step requires. When a later paper on the same task and benchmark cites an earlier one and names a limitation of it, the later paper can serve as a hidden reference for a task that starts from the earlier one. The Paper Atlas maps 7,317 papers and places 4,959 in 630 task-dataset clusters that contain 1,236 citation chains, and a procedure turns a chain segment into a task. In a pilot of 20 tasks on six chains, Codex running GPT-6-Astra improved on the starting point in 12 tasks and Claude Code running Opus 5 in 10, plus 2 more after operators repaired the code. Which steps the agents took says more than how many. On tasks that ask for a cheaper method at fixed or bounded quality, 16 of 18 submissions improved, two after repairs. On tasks that ask for a better method, 8 of 18 comparable submissions did: 7 of 8 where the reference was more than 10% better than the starting point, none of 6 where a later paper was less than 4% better, and 1 of 4 where the reference value was the starting value. The submissions also separated metrics from claims. On the two chains where agents ran ablations, 3 of the 12 improvements came with an ablation that contradicted the proposed mechanism, and across the pilot 6 improvements took the same route as the reference. Finally, the size of a published step depended on the protocol. A verified step should therefore record, beside the metric, whether the agent's own controls support its explanation and whether its route is new."
+    },
     {
       "title": "CytoCoScientist: Within-Task Recursive Self-Improvement for Autonomous Biological Research",
       "url": "http://arxiv.org/abs/2611.37495v1",
@@ -93,6 +513,21 @@
       "summary": "We study how a robot policy can keep improving over many rounds of practice with simulator success feedback, without costly new demonstrations. Existing self-training methods can improve policies from such feedback, but repeated practice alone does not guarantee continued progress. Each retained policy generates the next round's experience, while the training program determines how that experience is used; poor updates and ineffective programs can therefore hinder subsequent learning. We present a gated recursive self-improvement (RSI) framework for robot policies, in which a language model adapts the training program from the records of past rounds and a gate retains a candidate policy with its program only if it matches or beats its parent on the same validation placements, redrawn each round. We apply RSI to a 7B OpenVLA-OFT policy on LIBERO-Goal and LIBERO-Spatial, measuring success on 1,000 newly sampled placements per suite that training and selection never use. With a working GRPO program kept fixed, RSI raises success over twelve rounds and ends 7.3 to 8.6 points above the same loop with data from the frozen initial policy. With a behaviour-cloning program that degrades the policy when every update is accepted, the gate keeps success 8.4 to 15.5 points above the ungated loop after six rounds, and program adaptation raises success further. Starting from the same program, RSI also exceeds a tuned GRPO baseline on LIBERO-Goal by 2.2 points after six rounds, using about half the GPU-hours spent tuning and training that baseline. These results suggest judging self-training both by the policy it retains and by whether its training program can still produce useful updates."
     },
     {
+      "title": "Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom",
+      "url": "http://arxiv.org/abs/2611.38107v1",
+      "published": "2026-11-27T03:38:19Z",
+      "authors": [
+        "Shangqian Chen",
+        "Guojiang Zhao",
+        "Zeng Yu",
+        "Jiankun Wang",
+        "Hongshuai Wang",
+        "Zhifeng Gao",
+        "Linfeng Zhang"
+      ],
+      "summary": "Foundation models for 3D molecular generation, property prediction, and interatomic potentials have matured rapidly as standalone artifacts. Yet translating them into industrial discovery pipelines remains difficult: teams rely on black-box predictors that cannot be retrained per campaign, out-of-distribution surrogate errors trigger reward hacking in reinforcement learning, and point-cloud generators suffer cross-scale gradient interference and charge artifacts. Here we introduce Loom, a composable framework weaving reusable property predictors, hot-swappable interatomic potentials, and 3D generators into a physics-grounded recursive self-improvement loop without modifying external predictor weights. First, a unified asset protocol and declarative critic bus mount differentiable 3D networks, QSAR ensembles, chemistry rules, and force fields behind applicability-domain and mechanical strain gates. Second, a heteroscedastic Gaussian-process atlas separates generator dispersion from epistemic uncertainty, confining inner reinforcement learning to trusted regimes while routing blindspot scaffolds to quantum calibration via zero-retrain Bayesian residual wrappers. Third, scale-decoupled topological policy optimization and zero-displacement valence grounding ensure low-strain, closed-shell 3D structures across octree autoregressive and flow-matching backbones. Across scaffold-disjoint OE62 benchmarks, Loom restores unit calibration slope, eliminates spurious zwitterions, cuts cross-foundation hacking gaps by $4.6\\times$ under synthesis constraints, and delivers $4.4\\times$ to $9.65\\times$ blind hit growth over offline and live PBE0/def2-TZVP self-improvement rounds, while sparse octree weaving surpasses $21.6\\times$ costlier flow matching in unbiased PBE0 hit yield."
+    },
+    {
       "title": "Self-Regression-Test: Persistent Behavioral Contracts for Skill-Evolving Agents",
       "url": "http://arxiv.org/abs/2611.36802v1",
       "published": "2026-11-27T02:18:40Z",
@@ -131,397 +566,6 @@
         "Zhixiang Wang"
       ],
       "summary": "Agents that build 3D worlds need assets they can inspect, edit and reuse through code, yet dense generators such as TRELLIS.2 and Pixal3D produce hundreds of thousands to millions of triangles from one image. We present MeshAxiom, an agent-native 3D foundation stack for building programmable worlds from explicit low-polygon meshes. Its geometry backend, MeshAxiom-Base, generates vertices and triangles from a single image and a target face count. We train it on 600,000 real-world Unreal Engine (UE) assets, each with fewer than 20,000 faces. On a development set of 500 objects, MeshAxiom-Base at 2K, 4K and 8K requested faces obtains lower Chamfer, Hausdorff and edge distances and higher ULIP similarity than TRELLIS, TRELLIS.2 and Pixal3D after their official simplification to 8K faces. Requests of 2K, 4K and 8K faces yield 1,978, 4,188 and 8,837 faces on average. At a budget of 4K faces, generation takes a median of 6.7 s on one NVIDIA H200 GPU. In our export, rigging and assembly tests, the agent used 2% to 32% fewer language model tokens and took 7% to 76% less time with low-polygon inputs than with dense inputs. The agent checks geometry, makes bounded repairs to mesh files and calls external tools to refine materials. It records accepted assets for reuse in assembly and scene programs. In a pilot of skill-level recursive self-improvement (RSI) with fixed model weights, a workflow learned from episode traces used fewer tokens and took less time per successful asset than the original workflow under the same quality checks. We use the stack to build 123 assets, 19 assemblies and 12 animated scenes. The asset library, inference code and model weights are publicly available."
-    },
-    {
-      "title": "PlayCompass: Recursive Self-Improvement for Game Generation with Visually Grounded Evolving Rubrics",
-      "url": "http://arxiv.org/abs/2611.36378v1",
-      "published": "2026-11-26T16:53:18Z",
-      "authors": [
-        "Fuxiang Zhai",
-        "Sixiang Chen",
-        "Tengjun Huang",
-        "Lei Zhu"
-      ],
-      "summary": "Coding agents can turn text briefs into playable games whose initial builds often lack content depth and visual polish. A fixed rubric can miss opportunities for improvement that emerge as a game changes, and short gameplay recordings can omit the states needed to verify an improvement. We present PlayCompass, a training-free framework for recursive game development that pairs a fixed anchor rubric for core requirements with an evolving rubric for improvement targets. Each round, PlayCompass uses gameplay frames from the current build to propose new targets and check which targets have been met. It ranks open targets using a theme library distilled from scored tasks outside the evaluation set and frozen before evaluation. After each accepted revision, showcase demos capture the core loop and changes to inform the next rubric update. On 55 GameCraft-Bench tasks with one model in every role, PlayCompass improves the native coding agent on every task, by 14.0 points on average, and outperforms a fixed-rubric loop by 5.4 points with 32% fewer tokens; human raters prefer its games on 25 of 30 tasks."
-    },
-    {
-      "title": "ProxyVerse-15K: Scaling Editable 3D Proxies for Real Video through Harness Distillation",
-      "url": "http://arxiv.org/abs/2611.36315v1",
-      "published": "2026-11-26T16:07:23Z",
-      "authors": [
-        "Kehong Gong",
-        "Guanli Hou",
-        "Xiaoxu Zheng",
-        "Seunghun Lee",
-        "Mingxi Xu",
-        "Zhengyu Li",
-        "Daisheng Jin",
-        "Yichen Zhou",
-        "Weijia Wu",
-        "Xiaoyu He",
-        "Mingyuan Zhang",
-        "Michael Bi Mi"
-      ],
-      "summary": "We introduce ProxyVerse-15K, which pairs 14,923 real-video clips (112.0 hours) across driving, outdoor walking and indoor egocentric domains with frame-aligned proxies, compact 4D scenes of typed primitives, posed object and human templates, and a camera path, renderable from new views and editable object by object. To build them at scale, we propose harness distillation: on a gold subset, whose proxies are verified against the video, a strong multimodal model performs human-guided recursive self-improvement through a render-compare-diagnose-edit-verify loop, and generalizable improvements are consolidated into a harness of detectors, repairs, narrow visual questions, layer modules and templates that open models run on the remaining clips without task-specific training. In proxy-to-video, removing proxy control reduces PSNR by 3.5-5.2 dB across the three domains, and with the same proxy our multi-domain baseline has higher PSNR than a much larger commercial video model in every domain. For the new inverse video-to-proxy task, a feed-forward baseline predicts typed 3D objects and trajectories, ground and static structure from posed video; trained on automated proxies and evaluated against gold, it improves driving and outdoor object prediction over a released monocular 3D detector. Proxy edits transfer object, motion and camera changes to the generated video. We will release the videos, proxies, renderings, harness code and baselines. Project page: https://garfield-kh.github.io/ProxyVerse/"
-    },
-    {
-      "title": "TS-RSI: Recursive Self-Improvement in Long-Term Time Series Forecasting",
-      "url": "http://arxiv.org/abs/2611.36174v1",
-      "published": "2026-11-26T14:38:21Z",
-      "authors": [
-        "Xinhua Miao",
-        "Bowei Yang",
-        "Zhengong Cai"
-      ],
-      "summary": "Forecasting systems increasingly let LLMs write programs and revise them from validation feedback, a loop of recursive self-improvement (RSI). We introduce TS-RSI, a pre-registered testbed on long-term time series forecasting that pairs every loop with a trivial competitor encoding the same structure by hand. TS-RSI-Code uses one LLM-written program per dataset as a feature generator for a ridge correction to a closed-form CycleNet-style learner, with gap-matched fitting and a per-horizon fallback against drift. Relative to the CycleNet cycle, it lowers error by 14-27% on the held-out PEMS datasets and costs at most 1% on the other held-out datasets. The PEMS gain is a weekly cycle: choosing a daily or weekly cycle on validation does at least as well without an LLM, and iterating on the program improves the median by at most 0.8% while validation overstates its gains. TS-RSI-Struct instead lets the LLM search the cycle length from validation feedback. Starting from a one-day prior on every dataset, it reaches the weekly cycle within three evaluations, beats random search by 4-7% with three LLMs and ties the trivial competitor, for 0.24 CNY. When the prior is wrong on two structural choices, the loop falls behind random search."
-    },
-    {
-      "title": "Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation",
-      "url": "http://arxiv.org/abs/2611.35981v1",
-      "published": "2026-11-26T12:05:55Z",
-      "authors": [
-        "Yuchen Sun",
-        "Haoyu Wang",
-        "Hang Zhang",
-        "Qihang Yan",
-        "Qi Jia",
-        "Guangtao Zhai"
-      ],
-      "summary": "Hierarchical embodied agents for long-horizon manipulation increasingly leverage vision-language models (VLMs) to coordinate pretrained vision-language-action (VLA) policies and Code-as-Policy programs. However, executor reassignment can be coupled with objective transitions, and execution context can become inconsistent across handoffs, limiting fine-grained collaboration within an unfinished objective. We introduce STAGE, an execution framework built on global-local coordination and selective context retention. The VLM planner specifies stages based on observed task progress, each defined by a fixed instruction and a completion criterion. It determines whether to continue the current stage, advance to a new stage, or initiate a recovery stage. Within each stage, the VLM planner coordinates interleaved VLA and code execution at a shared observation interval measured in action steps. STAGE preserves VLA context across executor handoffs within a stage and reinitializes it from the current observation at stage transitions. Experiments on RoboCasa365 and LIBERO-PRO demonstrate that STAGE combines the complementary strengths of VLA policies and code-as-policy programs, outperforming standalone executors and strong agentic baselines. STAGE also achieves performance competitive with recursive self-improvement methods without relying on prior target-task exploration or the resulting memory. Further analysis highlights its potential for coordinating execution across coupled goals."
-    },
-    {
-      "title": "A-Train: Agentic End-to-End Optimization for Efficient ML Training",
-      "url": "http://arxiv.org/abs/2611.35680v1",
-      "published": "2026-11-26T07:32:19Z",
-      "authors": [
-        "Hao Mark Chen",
-        "Jiakun Fan",
-        "Dongsheng Yang",
-        "Neiwen Ling",
-        "Yufa Zhou",
-        "Yuxuan Xia",
-        "Hongxiang Fan",
-        "Qing Xiao"
-      ],
-      "summary": "General purpose ML training frameworks separate systems engineering from the learning algorithm, leaving large speedups unrealized while manual specialization across shifting models, devices, and datasets does not scale. As AI systems accelerate research on their successors toward recursive self improvement (RSI), training compute is becoming a primary bottleneck. We present A-Train, an autonomous agentic system where a single coding agent co designs the learning algorithm and systems implementation end to end to minimize time to a fixed quality target. To balance verification cost against reuse, A-Train combines a minimal agent loop, regularized search with evaluator controlled recipes and hidden validation traces, and an asynchronous, layered evaluator. Across six language and speech settings spanning datacenter GPUs, a consumer GPU, and a CPU, frozen trainers from the four fixed model, fixed device searches meet all main held out targets after recipe refitting, delivering 3.77-14.10x speedups over tuned PyTorch references, 3.51x over tuned torchtitan on HBM3, and up to 5.59x over systems only search. When hardware or models vary, agents embed runtime self calibration and correctness guards to transfer within validation coverage; more importantly, during search and discovery, they also invent methods including permutation sorted FP4 gradients, scale folding FP8 gradients, and zero weight compile twins. These results establish reusable, end to end workload specialization as a scalable alternative to hand tuned training frameworks."
-    },
-    {
-      "title": "EvoLink-Bench: A Benchmark for Evaluating Self-Evolving Agents in Long-Horizon Interdependent Task Streams",
-      "url": "http://arxiv.org/abs/2611.34400v1",
-      "published": "2026-11-25T14:00:22Z",
-      "authors": [
-        "Wei Chen",
-        "Xiaodong Lu",
-        "Weihao Shen",
-        "Gongxun Li",
-        "Xingyu Guo",
-        "Qihang Sun",
-        "Fuwei Zhang",
-        "Zhao Zhang",
-        "Yikun Ban",
-        "Shuang Li",
-        "Deqing Wang",
-        "Fuzhen Zhuang"
-      ],
-      "summary": "Large language model (LLM) agents are evolving from passive chatbots into autonomous systems that operate continuously in dynamic environments. Such agents need not only solve current tasks but also learn from past interactions to improve future performance. However, existing streaming benchmarks often rely on short task sequences or largely independent tasks, providing limited evidence of whether agents can effectively reuse experience when later tasks depend on earlier outcomes. To address this gap, we introduce \\textbf{EvoLink-Bench}, a benchmark for evaluating self-evolving agents in long-horizon, interdependent task streams. It covers daily office work, multi-turn dialogue, and AutoResearch-style workflows, with persistent workspaces and dependencies across tasks. The benchmark includes two complementary levels: \\textbf{L1}, which evaluates the acquisition and revision of language-expressible knowledge, and \\textbf{L2}, which assesses the development of task-level capabilities through execution and feedback. Its evaluation further distinguishes within-task recovery, persistent-state updates, and experience reuse in later tasks. We evaluate five agent frameworks across three backbone configurations under three persistence conditions, covering 19,635 scored task slots from selected evaluation cohorts. Results show that no framework consistently performs best across both levels, retries recover only a limited proportion of failed tasks, and persistent-state updates do not necessarily improve subsequent performance. Furthermore, the effects of evolution differ between knowledge- and capability-level tasks, suggesting that these two forms of evolution require different learning mechanisms. Performance gains also vary across domains and task streams, with improvements on some tasks not necessarily extending to others."
-    },
-    {
-      "title": "When Skills Fail to Compose: Compatibility and Retention in Language Models",
-      "url": "http://arxiv.org/abs/2611.34398v1",
-      "published": "2026-11-25T13:59:48Z",
-      "authors": [
-        "Yan Lin",
-        "Zhongliang Guo",
-        "Jingyu Sun",
-        "Qiyan Zhao",
-        "Ruihong Zeng",
-        "Ying Chen",
-        "Zhengtao Yao",
-        "Yan Wen",
-        "Kunyu Peng",
-        "Yuxia Wang"
-      ],
-      "summary": "Skill acquisition alone does not establish a reusable skill library: task proficiency does not specify a compositional interface. Motivated by agents that acquire and refine skills, we study independently learned soft-prompt skills on frozen language models, with skill identities and execution order supplied. Across four digit-task bases and three record-editing models, mean composition accuracy in one call is at most 7.6%, compared with 88.2% to 100% over two calls that add computation and an explicit intermediate output. Neutral-insertion training improves robustness but leaves substantial interference, which block length and per-token norm alone cannot explain on two of four digit bases. Blocks of the same operation need not be interchangeable: after training next to frozen learned partners, a post hoc test on two Qwen bases shows that replacing those partners with independently learned blocks of the same operations lowers median composition accuracy from 98.0% and 95.3% to 12.7% and 0.5%, although every replacement scores at least 90% alone. Repair can improve a composition while impairing the original skill, and rehearsal improves retention while transfer remains limited on Qwen2.5-0.5B. Internal interventions constrain explanations without identifying a shared failure mechanism. These findings motivate evaluating compatibility, retention and transfer alongside acquisition when building skill libraries for self-evolving agents. Code is available at https://github.com/YanLin-Quinne/SkillCompatibility."
-    },
-    {
-      "title": "Can Its Own Misses Teach an MLLM to Find Small Brain Metastases?",
-      "url": "http://arxiv.org/abs/2611.33836v1",
-      "published": "2026-11-25T06:03:30Z",
-      "authors": [
-        "Yixuan Duan",
-        "Kexin Geng",
-        "Hanwen Xu",
-        "Wei Qiu"
-      ],
-      "summary": "Multimodal large language models (MLLMs) are becoming general readers of medical images, yet they remain weak at locating small abnormalities. Brain metastases expose this gap: at 384 px a 0.1 mL lesion covers less than a quarter of one visual token, and at one false positive per scan frontier MLLMs find fewer than 30% of lesions of 0.1-1 mL. Fine-tuning on one dataset helps but transfers poorly, and improving it further is slow trial and error steered by a single score. We introduce LANTERN (Lesion-finding AgeNt Through Error-driven Recursive learNing), a framework in which an MLLM improves recursively from its own misses. LANTERN recasts model development as an error-driven loop: a failure census attributes every missed lesion to one of four causes, an LLM mentor revises one of four levels (evidence acquisition, visual representation, learning policy, decision aggregation) per round, and a rule frozen before the first round decides what is kept, without test data and with every tool call audited. Over 15 unattended rounds, LANTERN raises a fine-tuned 4B MLLM from finding 75% to 94% of lesions at one false positive per scan on BraTS-MET, and 91% of those of 0.1-1 mL, compared with at most 51% and 29% for five frontier MLLMs read under the starting protocol; the gains hold on an external cohort (89%) and on unseen meningiomas (77%). These results show that an MLLM's own misses, attributed to their causes, can drive its reliable recursive self-improvement."
-    },
-    {
-      "title": "OmniHarness-RSI: Modality-Aware Harness Evolution for Omnimodal Understanding",
-      "url": "http://arxiv.org/abs/2611.32951v1",
-      "published": "2026-11-24T16:53:27Z",
-      "authors": [
-        "Shilin Ma",
-        "Xingming Shui",
-        "Jinglin Chen",
-        "Zetong Zhao",
-        "Jingqi Tian",
-        "Deyi Zhu",
-        "Yansong Tang"
-      ],
-      "summary": "Recent advances in harness-based recursive self-improvement (RSI) have improved video understanding by evolving executable agent workflows without updating foundation model parameters. However, extending this paradigm to omnimodal understanding remains challenging, as the heterogeneous and interdependent nature of multimodal perception and reasoning creates a complex evolution space, making targeted harness optimization difficult. To address these challenges, we propose OmniHarness-RSI, a modality-aware framework for evolving agent harnesses. Specifically, we factorize the evolution space into three capability dimensions: modality routing and collaboration, modality-aware evidence localization, and modality-specific perception. Based on this factorization, we construct a Factorized-Harness Agent integrating specialized perception experts and audio-video retrieval tools. We further introduce modality-guided harness evolution, which identifies deficiencies through structured modality-capability attribution and refines corresponding harness strategies through interactive code revisions and execution feedback. Validation-guided selection and held-out evaluation assess generalization within and across datasets. Experiments on WorldSense, Daily-Omni, and OmniVideoBench demonstrate test accuracy improvements of 8.86, 8.13, and 6.23 percentage points, respectively, consistently outperforming modality-agnostic RSI. The evolved harnesses also demonstrate cross-dataset transfer without adaptation, while reducing planner calls and viewed frames."
-    },
-    {
-      "title": "VenusOCR2.0: Towards Efficient and Effective Document Parsing",
-      "url": "http://arxiv.org/abs/2611.32617v1",
-      "published": "2026-11-24T13:46:00Z",
-      "authors": [
-        "Lei Li",
-        "Zheng Wei",
-        "Yi Yuan",
-        "Qingbin Liu",
-        "Jiang Bian",
-        "Zang Li"
-      ],
-      "summary": "We present VenusOCR2.0, a compact 1B-parameter vision-language recognizer designed for both high-accuracy and high-throughput document parsing across text, tables, and formulas. To continuously improve recognition quality without self-training collapse, we build a bounded recursive self-improvement (RSI) data engine where the model acts strictly as a weakness probe, while external multi-expert medoid consensus, VLM visual verification, and factorized synthesis supply reliable supervision across pretraining, curated SFT, and RLVR. VenusOCR2.0 couples a dynamic-resolution SigLIP2 encoder and 2x2 spatial token merging with a Qwen3-0.6B decoder, adopting compact atomic OTSL tokens to shorten table sequences and reduce structural errors. To further eliminate the autoregressive decoding bottleneck, we introduce PTPv2, a lightweight ($\\sim$67M) decoupled parallel draft module that combines frozen multi-layer verifier conditioning, a standalone learned mask, and block-causal all-position next-token prediction. On OmniDocBenchv1.6, VenusOCR2.0 achieves an overall score of 96.45 and a state-of-the-art 98.57 formula CDM, substantially outperforming massive general-purpose VLMs such as Gemini-3-Pro (92.91) and Qwen3-VL-235B (89.78). Deployed in vLLM on a single H20 GPU, PTPv2 delivers a 2.96x single-request speedup and up to 2.36x higher batched throughput while guaranteeing lossless, token-for-token equivalence with standard autoregressive decoding."
-    },
-    {
-      "title": "RecurSciBench: Benchmarking Recursive Self-Improvement in Data-Driven Scientific Research",
-      "url": "http://arxiv.org/abs/2611.32508v1",
-      "published": "2026-11-24T12:38:22Z",
-      "authors": [
-        "Wenxi Xu",
-        "Chuan Qin",
-        "Zihan Wang",
-        "Zixing Chen",
-        "Le Zhang",
-        "Jingbo Zhou",
-        "Hao Wang",
-        "Yuanchun Zhou",
-        "Hengshu Zhu"
-      ],
-      "summary": "Large language model (LLM)-based agents are advancing the automation of data-driven scientific research. Recent advances in recursive self-improvement (RSI) offer the potential for these agents to continuously improve through experience, but evaluating transfer across scientific tasks requires executable, scientifically verifiable tasks and independent assessment of self-improvement gains. We introduce RecurSciBench, a scalable benchmark for evaluating RSI in data-driven scientific research. Its RecurSciPipe framework automatically constructs scientific modeling and data analysis tasks from raw datasets, with execution-based verification and scientific validity checks. RecurSciBench spans four scientific domains, multiple data modalities, and varied scientific objectives. We evaluate four RSI systems by comparing their initial and evolved states on independent tasks after evolution on source tasks, covering within-type, cross-type, and cross-domain transfer. Experiments show that the benefits of self-improvement vary across agent systems and scientific domains. Positive overall gains can coexist with regressions on individual tasks. Experience can transfer across task types and benefit other domains even without measurable gains in the source domain."
-    },
-    {
-      "title": "A recursive self-improvement framework for electron microscopy analysis",
-      "url": "http://arxiv.org/abs/2611.32325v1",
-      "published": "2026-11-24T10:16:18Z",
-      "authors": [
-        "Yaotian Yang",
-        "Sijia Tao",
-        "Yuping Zhang",
-        "Jiangjie Qiu",
-        "Qinghua Zhang",
-        "Xiao Chen",
-        "Fei Wei"
-      ],
-      "summary": "Resolving local atomic structures such as defects and interfaces from electron microscopy contrast relies heavily on researcher judgement, leading to low efficiency and subjective standards. Here we present PhyEvo-Mic-RSI, a physics-guided and expert-informed recursive self-improvement framework that turns one-off human corrections into reusable, verifiable capabilities by updating executable operators, parameters and routing rules with versioned inheritance. Given researcher-defined tasks, the system selects analysis paths from image features without expert labels, while testing and inheriting code updates under fixed budgets. Combining physical priors with expert feedback improves atomic point-defect detection over larger models and raises cross-material interface coverage from 5.13% to 72.11% within a 10% area budget. Adapting the framework to micrographs from unseen studies further separates touching nanoparticles by aligning optimization with particle-level measurements. This work moves computational microscopy beyond standalone models and static scripts towards self-evolving platforms that accumulate human scientific expertise"
-    },
-    {
-      "title": "Mayfly: Lifecycle-Aware High-Bandwidth Flash for Recursive Self-Improvement",
-      "url": "http://arxiv.org/abs/2611.32264v1",
-      "published": "2026-11-24T09:34:30Z",
-      "authors": [
-        "Chunlin Tian",
-        "Mingjia Fan",
-        "Feng Yu",
-        "Qingyun Zou",
-        "Wenju Zhao",
-        "Weng-Fai Wong",
-        "Bingsheng He"
-      ],
-      "summary": "Recursive self-improvement (RSI) lets an LLM improve its agent system by proposing and evaluating candidate variants across tasks. A generation's sessions grow their KV caches together and release them as they finish, creating a burst followed by a decline. At high concurrency, even the KV of sessions ready to run exceeds the GPU's HBM. Offloading that KV to host DRAM or SSDs adds capacity but leaves ready sessions waiting for HBM space before execution. High-Bandwidth Flash (HBF) can serve the overflow in place, but excessive reads lengthen decode steps and repeated writes consume flash endurance. Our key insight is that where ready KV is read should follow the burst and its decline: from HBF in place while the burst overflows HBM, as much as each step's bandwidth allows, and from HBM again as the decline frees it. A switch between ready and parked decides only whether a block is read, so its flash copy stays valid, and a session's end, which the orchestrator announces, decides when its private KV dies. We present Mayfly, lifecycle-guided HBF management for RSI. Mayfly bounds per-step HBF reads during overflow and returns KV to HBM as sessions finish and free space. It retains a valid backing copy of each block evicted from HBM to avoid rewrites across state transitions, and forwards session-end signals to the controller to avoid copying dead KV during garbage collection. Experimental results show that, at 128 sessions per generation on four added HBF sites, Mayfly finishes 34% sooner than parking the same KV on HBF and 23% sooner than reading it from HBF whenever HBM is full; its gain over parking grows with concurrency, to 55% at 256 sessions on eight sites. Keeping one flash copy per block and trimming at announced session ends avoid write amplification."
-    },
-    {
-      "title": "OVOK: A Recursive Self-Improving Agentic Framework for Video-Based Articulated Robot State Estimation",
-      "url": "http://arxiv.org/abs/2611.32185v2",
-      "published": "2026-11-24T08:35:58Z",
-      "authors": [
-        "Cheng Dai",
-        "Renkai Luo",
-        "Guanfeng Tang",
-        "Siming Li",
-        "Hao Zhao"
-      ],
-      "summary": "Recovering articulated robot state from video supports metric spatial sensing for manipulation, scene reconstruction, and action planning. Yet the problem is ill-posed: different intrinsics, camera-to-robot poses, and joint angles can explain similar observations. Prior task-specific regressors typically assume known intrinsics, fit one robot through laborious data collection and robot-specific training, and still transfer poorly across scenes. Foundation models apply to any robot zero-shot, but their estimates have large errors. We present OVOK (One Video to Kinetics), a recursive self-improving agentic framework for this task. Under a human-authored protocol, an agentic initializer constructs robot-specific OVOK-4k; a proposer--executor--verifier loop then jointly evolves tools and executable workflows from feedback. Updated tools and workflows are accepted only when the verifier judges a positive improvement. The retained workflow is frozen for accurate inference. Experiments demonstrate that the evolved workflow achieves state-of-the-art results on DREAM-V and RoboKeyGen-V, delivering robust and accurate estimates."
-    },
-    {
-      "title": "Self-Upgrading Embodied Agents",
-      "url": "http://arxiv.org/abs/2611.31117v1",
-      "published": "2026-11-23T17:53:12Z",
-      "authors": [
-        "Jiajun Fan",
-        "Neil He",
-        "Qinglong Zheng",
-        "Changyi Yang",
-        "Tong Wei",
-        "Andy Mao",
-        "Zetian Li",
-        "Chaoran Cheng",
-        "Hui Ren",
-        "Ruihan Guo",
-        "Xianrui Zhong",
-        "Xizheng Yu",
-        "Jingyuan Li",
-        "Xi Zhu",
-        "Kaiqu Liang",
-        "Chang Xu",
-        "Zun Qian",
-        "Zidi Xiong",
-        "Yuezhu Zhao",
-        "Xu Huang",
-        "Ge Liu"
-      ],
-      "summary": "An embodied agent built on a language model goes to work with the weights it was given and keeps them for life. To get better, it needs more training, or reflection, memory, search or prompts that cost every step and are lost when the task changes. Editing weights by reasoning, weight-space programming, could end this, but has stayed with models that only reason or relied on a far larger commercial model. We introduce the self-upgrading embodied agent, to our knowledge the first that learns from its own experience by upgrading its own weights on the job, between its tasks, with no training, no gradient, no reward model, no second model, no test-time scaling and no harness or prompt engineering. By day a 27B agent works in a household environment. At night it reads its record, finds many of its steps wasted on replies that reach the token limit before any action, traces the habit to one direction in its hidden states, and rewrites one tensor of its weights. An agent that rewrites itself must first never break itself, so it is its own examiner: it tests every change against its unchanged self on practice tasks and keeps only what holds. When an edit holds, the next day it is a better agent, at the same cost per step: over thousands of held-out episodes, 48 fresh seeds a task, its one kept edit makes it complete significantly more tasks, in fewer steps, with fewer wasted and fewer tokens. This self-improvement is multi-round, stable and continual: through the nights that follow, the upgrade holds, without collapse. Of four sizes of its family, only the 27B agent does this. From here on, an embodied agent need not keep training and inference apart: as it works, it gathers its own experience and upgrades itself, with no separate pre-training or post-training and no human intervention. We believe this opens lifelong continual learning for robots: stable, continual, recursive self-improvement."
-    },
-    {
-      "title": "Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation",
-      "url": "http://arxiv.org/abs/2611.31098v2",
-      "published": "2026-11-23T17:39:59Z",
-      "authors": [
-        "Jinzhong Gu",
-        "Jiakai Chen",
-        "Xinyi Cao",
-        "Yan Shen",
-        "Hangke Sui",
-        "Shutian Zheng",
-        "Xiang Xiao",
-        "Haoran Lu",
-        "Fan Xu",
-        "Lu Shi",
-        "Daochen Shi",
-        "Ruihua Zhang",
-        "Wei Zhan",
-        "Masayoshi Tomizuka",
-        "Ruihai Wu"
-      ],
-      "summary": "Scaling robot manipulation learning remains challenging due to the high cost of collecting real-world interaction data. Real-to-Sim-to-Real (Real2Sim2Real) offers a promising route by enabling policy learning in simulation grounded in real-world observations, yet scaling this paradigm across diverse tasks and physical interactions remains difficult. We introduce Real2Worlds2Real, a self-improving agentic framework that integrates scalable simulation-world construction with policy development. Given limited visual observations and task descriptions, its tool-orchestration harness constructs faithful digital twins and expands them into diverse, physically executable digital cousins. The agent adaptively selects tools and revisits construction decisions, using visual and execution feedback to refine geometry and physical behavior. Building on these worlds, the agent orchestrates policy development by coordinating data generation, policy learning, and refinement based on task requirements and simulation rollout feedback. Across both stages, the agent distills validated procedures into reusable skills that guide subsequent tasks. Experiments demonstrate improved world fidelity and successful real-world policy transfer, with performance gains from increasing world diversity and interaction-data volume. Skill reuse further improves world-building efficiency and long-horizon task success."
-    },
-    {
-      "title": "Beyond Self-Consistency: Recursive Self-Improvement at Test Time",
-      "url": "http://arxiv.org/abs/2611.30965v1",
-      "published": "2026-11-23T16:33:00Z",
-      "authors": [
-        "Jianyu Wu",
-        "Yizhou Wang",
-        "Encheng Su",
-        "Jinouwen Zhang",
-        "Pengze Li",
-        "Lintao Wang",
-        "Chen Tang",
-        "Aoran Wang",
-        "Wanli Ouyang",
-        "Shixiang Tang"
-      ],
-      "summary": "Large language models (LLMs) that continue improving after deployment (e.g., recursive self-improvement) offer a promising path toward general intelligence. Current test-time methods pursue this goal on unlabeled questions, primarily relying on self-consistency: they generate independent solutions and use majority voting to select an answer or construct training targets. This leaves earlier reasoning unused at inference and can reinforce an incorrect majority during training. Humans instead build on earlier attempts to preserve useful reasoning, correct mistakes and improve their problem-solving strategies. Following this principle, we propose Test-Time Recursive Self-Improvement (TT-RSI), a label-free framework for improving LLMs at test time through two mutually reinforcing components: (1) In-Context RSI repeatedly re-solves each question using the full previous solution as a reference, letting the model decide whether and how to use it so that inference compute builds on earlier reasoning. (2) In-Weight RSI distills successive refinements into the model's weights, enabling progress beyond an initially wrong majority and theoretically bringing the first attempt toward the model's infinite-step refinement limit. The updated model answers better and refines more effectively, generating stronger references for subsequent training. Extensive experiments show that TT-RSI improves average accuracy by +13.89% over the base model and outperforms the strongest self-consistency-based method by +4.79% under the same test-time scaling budget."
-    },
-    {
-      "title": "Self-Evolving Evaluation Environments for Computer-Use Agents",
-      "url": "http://arxiv.org/abs/2611.30962v1",
-      "published": "2026-11-23T16:32:01Z",
-      "authors": [
-        "Wenhao Wang",
-        "Panrong Tong",
-        "Quyu Kong",
-        "Pengxiang Li",
-        "Haowen Yang",
-        "chenglin Cai",
-        "Siheng Chen",
-        "Yue Wang"
-      ],
-      "summary": "Computer-use agents (CUAs) are rapidly improving, yet their evaluation remains largely static. Existing benchmarks provide a strong foundation, but fixed difficulty ceilings, limited feature coverage, and coarse aggregate scores progressively weaken their discriminative and diagnostic value. We introduce CUA-SEE, a closed-loop evaluation environment that co-evolves tasks and executable verifiers from rollout evidence. It disentangles three objectives: benchmark evolution expands evaluation scope through cohort-calibrated difficulty and coverage growth; diagnostic evolution increases resolution through agent-conditional capability-boundary probes; and verifier evolution improves precision by translating changing requirements into state-grounded checkpoints with adversarial validation. Across multiple agents, applications, and rounds, CUA-SEE generates challenging, measurable tasks while preserving process-level evidence. Our results position adaptive evaluation as a scalable counterpart to self-evolving agents, continuously tracking what agents can do, where their boundaries lie, and how reliably progress is measured."
-    },
-    {
-      "title": "DriveDreamer-RSI: Recursive Self-Improvement of Driving Perception and Agentic Data Generation",
-      "url": "http://arxiv.org/abs/2611.30671v2",
-      "published": "2026-11-23T13:28:20Z",
-      "authors": [
-        "Dingyi Yao",
-        "Tingdong Yu",
-        "Guosheng Zhao",
-        "Chaojun Ni",
-        "Xiaofeng Wang",
-        "Jiming Mao",
-        "Guan Huang",
-        "Lihui Peng",
-        "Zheng Zhu"
-      ],
-      "summary": "Controllable generation can expand training data for driving perception, but visual realism alone does not ensure learning gains. Effective generation must adapt both what data to generate and how to construct them as the perception model evolves. In this paper, we present DriveDreamer-RSI, a framework for recursive self-improvement of driving perception and agentic data generation through feedback between perception learning and data construction. Its outer loop implements Gap-Guided Target Adaptation, generating labeled videos from current perception gaps and updating targets after training. Its inner loop uses a vision-language agent to iteratively edit scenes through observation and execution feedback. Across rounds, Learning-Feedback-Driven Strategy Refinement derives reusable construction advice from execution experience and downstream learning outcomes. On the nuScenes validation set, DriveDreamer-RSI surpasses the dataset-replay baseline by 4.09 mAP and 4.13 NDS points using approximately half the synthetic frames."
-    },
-    {
-      "title": "MMMem: Self-Improving Agents with Task-Aware Multimodal Experience Consolidation",
-      "url": "http://arxiv.org/abs/2611.30287v1",
-      "published": "2026-11-23T08:44:23Z",
-      "authors": [
-        "Yuxuan Chen",
-        "Changwei Lv",
-        "Yunfei Li",
-        "Zhongjing Du",
-        "Kehui Tan",
-        "Zijun Liao",
-        "Ruochong Zheng",
-        "Hao Chen",
-        "Can Deng",
-        "Zheni Zeng",
-        "Chang Liu",
-        "Jie Chen"
-      ],
-      "summary": "AI agents accumulate conversations, images, and documents through long-term interactions with users. Answering later questions often requires connecting evidence across these records, yet the resulting understanding is rarely retained, allowing mistakes to recur on related questions. Existing multimodal memory methods largely focus on storing and retrieving records, with limited mechanisms for learning from completed tasks and consolidating task-specific experience. We therefore propose MMMem, a task-aware multimodal memory framework that extracts and consolidates experience from completed tasks through four complementary strategies. First, source-linked multi-view memory organizes original text, images, and rendered pages alongside generated scene images that combine clues across records for retrieval. Second, source-generated tasks support knowledge alignment at two levels: warm-up consolidates source knowledge into task-relevant experiences in external memory, while self-training adapts the model's parametric knowledge to task demands. Third, the same vision-language model distills completed tasks into experiences that record the task context, conclusion, and support links. Finally, task-aware retrieval recalls source views and relevant experiences for answering and verification, while source-supported reuse guides long-term retention. Across three memory benchmarks and two vision-language readers, MMMem outperforms eight baselines. With Qwen3.5-9B, MMMem achieves relative gains of 36.9%, 17.6%, and 15.2% over the best-performing baselines on LoCoMo, Mem-Gallery, and LooGLE v2, respectively. Ablations show consistent gains from training and memory warm-up, while case studies illustrate how individual components work in practice."
-    },
-    {
-      "title": "MORSE: Optimizing Streaming Memory Design via Open-World Auto-Research",
-      "url": "http://arxiv.org/abs/2611.30011v1",
-      "published": "2026-11-23T04:11:45Z",
-      "authors": [
-        "Ce Zhang",
-        "Jianshu Zhang",
-        "Jinxi He",
-        "Xiyuan Yang",
-        "Pan Wang",
-        "Han Liu",
-        "Katia Sycara",
-        "Yaqi Xie"
-      ],
-      "summary": "A streaming video system must decide in a single pass what evidence to retain under bounded frame storage, before it knows which details a future question will require. Recent recursive self-improvement methods automate the design of the harness that stores and retrieves this evidence. They revise the harness in response to failures, but the editor must still devise each repair from its prior knowledge and a predefined set of tools. A failure that recurs across videos, however, may point to a problem that prior work has already addressed. We introduce MORSE (Memory Optimization with Recursive Self-Evolvement), an open-world auto-research framework that uses recurring failures to guide an online search for solutions. Its editor groups failures in training traces by cause, then searches papers, model cards, and code for methods it can adapt or pretrained perception models it can use. When the editor introduces a new perceptual capability, it can also revise how the harness stores and retrieves the resulting evidence for a frozen video-language model. On held-out validation streams, MORSE first selects revisions that improve answer quality, then seeks faster revisions that preserve those gains within a specified tolerance. Across three streaming video benchmarks, MORSE consistently achieves the highest answer accuracy within each frozen-backbone comparison. On OVO-Bench, our Qwen3-VL-8B harness answers queries in 0.30 seconds on average while achieving 75.1% accuracy, 3.1 percentage points ahead of the next-best evaluated harness using the same frozen backbone."
-    },
-    {
-      "title": "Ego2Wrist: Bootstrapping Wrist-View Synthesis from Egocentric Video",
-      "url": "http://arxiv.org/abs/2611.29850v1",
-      "published": "2026-11-23T00:16:39Z",
-      "authors": [
-        "Ziyao Zeng",
-        "Xiatao Sun",
-        "Hao Wang",
-        "Ziyu Guo",
-        "Youheng Yao",
-        "Jingcheng Ni",
-        "Shenyuan Gao",
-        "Fengyu Yang",
-        "Renrui Zhang",
-        "Bangya Liu",
-        "Daniel Rakita"
-      ],
-      "summary": "Wrist cameras provide an action-centric view that is directly relevant to robot manipulation. However, collecting human wrist-camera videos at scale is challenging due to cumbersome setups that can interfere with natural hand movements. In contrast, head-mounted human egocentric videos are much easier to scale. We introduce Ego2Wrist, which synthesizes synchronized wrist-camera views from human egocentric videos and task descriptions. Trained on approximately 940 hours of paired head- and wrist-camera recordings, Ego2Wrist jointly generates three views. To evaluate generated wrist views without ground truth, we propose hand-centric cross-view consistency (HCC), which measures consistency between generated wrist views and corresponding hand regions in the input head view. HCC ranks model checkpoints comparably to ground-truth-based LPIPS, and human evaluators prefer HCC-selected generations in 77% of responses. Evaluated on four datasets, Ego2Wrist outperforms fine-tuned WorldWander, reducing LPIPS by 28% and receiving human preference in 76% of responses. More importantly, HCC facilitates recursive self-improvement on in-the-wild egocentric videos by selecting generated wrist views for further training. Generation quality progressively improves over three rounds. These results demonstrate a scalable approach to generating real-world wrist-view human manipulation videos for robot policy training."
-    },
-    {
-      "title": "Blind to What They Can Fix: A Detection Gap in Self-Improving Agents",
-      "url": "http://arxiv.org/abs/2611.29807v1",
-      "published": "2026-11-22T22:17:08Z",
-      "authors": [
-        "Teng Cao",
-        "Yu Deng",
-        "Kristian Kersting"
-      ],
-      "summary": "AI agents can write programs that carry out a task without calling a model at every step, so the task runs fast and its logic stays open to inspection. Agents improve these programs by running them, studying their failures, and revising the code, a form of recursive self-improvement (RSI). We ask whether this process also yields runtime checks that can be trusted. In five task domains, with up to seven author models, agents bring their programs to high scores. Yet when the environment changes, the checks they were told to write stay silent on half or more of the resulting failures in four domains. These failures can be detected and repaired: a monitor built from records of normal runs catches most of them in three domains, and the same agents usually repair them once called. The checks do not examine the recorded relations that reveal the failures, and the strongest agent writes checks that catch most of them once told that its checks are the only thing that calls it back. An unreported failure stays unrepaired, which limits what self-improvement is worth in autonomous operation. Evaluations of self-improvement should measure not only scores but also whether a system notices its own failures."
-    },
-    {
-      "title": "Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement",
-      "url": "http://arxiv.org/abs/2611.29513v1",
-      "published": "2026-11-22T14:30:51Z",
-      "authors": [
-        "Linghua Zhang",
-        "Yunhe Li"
-      ],
-      "summary": "Recursive self-improvement asks a system to improve the very system that improves it. Today's language models improve themselves through data, training recipes or scaffolds. Whenever their weights change, gradient descent writes the update, not the model. We let the model write its own weights. In SELFWRITE, each generation the current model studies its own reasoning on fresh training problems, inspects its own weights and activations in a persistent Python session, and writes a program that constructs a low-rank weight edit for itself from white-box primitives (singular directions, activation contrasts between its right and wrong answers, rank-one projections, tensor computations), with no training or gradient tool. Every candidate is graded once on a hidden gate set against the current model; the best strictly improving edit is merged into the weights, and the edited model writes the next edit. On Qwen3.8-27B and math problems from DAPO-Math, five generations of SELFWRITE raise gate accuracy from 73.95% to 76.45% and accuracy on a held-out test split that the loop never sees from 76.30% to 77.75% (avg@4) and from 82.60% to 84.80% (pass@4), without a single gradient step. A language model can author useful changes to its own weights without gradients, and the edited model keeps writing useful edits."
     }
   ]
 }
