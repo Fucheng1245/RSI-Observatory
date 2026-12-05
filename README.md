@@ -136,17 +136,17 @@ Seven-day changes require a snapshot from exactly seven days earlier. A dash mea
 <!-- TRENDING_START -->
 | Repository | Category | Stars | 7d Δ | Forks | Last push |
 |---|---|---:|---:|---:|---|
-| [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) | Self-improving agent | 23011 | +73 | 2540 | 2026-12-04 |
-| [lobehub/awesome-rsi](https://github.com/lobehub/awesome-rsi) | Research map | 1185 | +71 | 101 | 2026-11-26 |
-| [scaleapi/rsi-benchmark](https://github.com/scaleapi/rsi-benchmark) | Benchmark | 157 | +26 | 68 | 2026-12-01 |
-| [SakanaAI/AI-Scientist](https://github.com/SakanaAI/AI-Scientist) | Automated AI R&D | 15073 | +21 | 2095 | 2025-12-19 |
-| [jennyzzt/dgm](https://github.com/jennyzzt/dgm) | Open-ended agent evolution | 2571 | +21 | 472 | 2025-08-13 |
-| [FrontisAI/OpenRSI](https://github.com/FrontisAI/OpenRSI) | Core / AI4AI | 938 | +9 | 86 | 2026-09-17 |
-| [selfimproving-agent/Awesome-Self-Improving-Agents](https://github.com/selfimproving-agent/Awesome-Self-Improving-Agents) | Research map | 665 | +8 | 76 | 2026-11-21 |
+| [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) | Self-improving agent | 23020 | +74 | 2540 | 2026-12-05 |
+| [lobehub/awesome-rsi](https://github.com/lobehub/awesome-rsi) | Research map | 1189 | +71 | 103 | 2026-11-26 |
+| [scaleapi/rsi-benchmark](https://github.com/scaleapi/rsi-benchmark) | Benchmark | 159 | +27 | 68 | 2026-12-01 |
+| [SakanaAI/AI-Scientist](https://github.com/SakanaAI/AI-Scientist) | Automated AI R&D | 15080 | +25 | 2096 | 2025-12-19 |
+| [jennyzzt/dgm](https://github.com/jennyzzt/dgm) | Open-ended agent evolution | 2574 | +24 | 473 | 2025-08-13 |
+| [FrontisAI/OpenRSI](https://github.com/FrontisAI/OpenRSI) | Core / AI4AI | 939 | +9 | 86 | 2026-09-17 |
+| [selfimproving-agent/Awesome-Self-Improving-Agents](https://github.com/selfimproving-agent/Awesome-Self-Improving-Agents) | Research map | 667 | +9 | 76 | 2026-11-21 |
 | [D2I-ai/awesome-recursive-self-improving-agents](https://github.com/D2I-ai/awesome-recursive-self-improving-agents) | Research map | 72 | +4 | 7 | 2026-10-22 |
-| [CosmosMind-ai/RSI-Harness](https://github.com/CosmosMind-ai/RSI-Harness) | Harness evolution | 295 | +3 | 34 | 2026-10-10 |
+| [CosmosMind-ai/RSI-Harness](https://github.com/CosmosMind-ai/RSI-Harness) | Harness evolution | 296 | +3 | 34 | 2026-10-10 |
 | [Gen-Verse/Recuris](https://github.com/Gen-Verse/Recuris) | Memory evolution | 282 | +3 | 34 | 2026-08-30 |
-| [aiming-lab/RSI-Exam](https://github.com/aiming-lab/RSI-Exam) | Benchmark | 210 | +2 | 9 | 2026-11-06 |
+| [aiming-lab/RSI-Exam](https://github.com/aiming-lab/RSI-Exam) | Benchmark | 211 | +3 | 9 | 2026-11-06 |
 | [Tencent/VideoHarness-RSI](https://github.com/Tencent/VideoHarness-RSI) | Harness evolution | 17 | +2 | 1 | 2026-10-28 |
 | [HITsz-TMG/KnowAct](https://github.com/HITsz-TMG/KnowAct) | Personal agent | 481 | +1 | 41 | 2026-08-26 |
 | [zjunlp/LightRSI](https://github.com/zjunlp/LightRSI) | Runtime | 88 | +1 | 16 | 2026-10-03 |
@@ -158,6 +158,7 @@ Seven-day changes require a snapshot from exactly seven days earlier. A dash mea
 Automatically discovered papers are candidates for review, not curated endorsements.
 
 <!-- PAPERS_START -->
+- **[Waiting for Gödel: Do Self-Improving Agents Improve at Improving?](http://arxiv.org/abs/2612.06167v1)** — Anja Surina, Thomas Foster, Louis Kirsch et al. (2026-12-03)
 - **[LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts](http://arxiv.org/abs/2612.06147v1)** — Bofang Jia, Runxu He, Xinyang Song et al. (2026-12-03)
 - **[StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery](http://arxiv.org/abs/2612.06134v1)** — Jingyang Lu, Jingwei Zhang, Jialin Yu et al. (2026-12-03)
 - **[ABot-World-0.5: Reliable Physical Intelligence via Scaling](http://arxiv.org/abs/2612.05986v1)** — Fan Jiang, Zhaoxu Sun, Mengchao Wang et al. (2026-12-03)
@@ -169,7 +170,6 @@ Automatically discovered papers are candidates for review, not curated endorseme
 - **[Intelligence as a Resource](http://arxiv.org/abs/2612.04545v1)** — Sebastien Krier (2026-12-02)
 - **[Cog-WM LHMM: Long-Horizon Mobile Manipulation with Explicit Memory and Predictive Supervision](http://arxiv.org/abs/2612.04008v1)** — Scout Shan, Ding Li, Zhaoyang Lu et al. (2026-12-02)
 - **[DexUnison: A Benchmark and Automated Data Engine for Dexterous Manipulation](http://arxiv.org/abs/2612.03165v1)** — Zhongjin Luo, Haiyang Sun, Naiyu Fang et al. (2026-12-02)
-- **[From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning](http://arxiv.org/abs/2612.03069v1)** — Rui Zou, Yutao Zhu, Mengqi Wei et al. (2026-12-02)
 <!-- PAPERS_END -->
 
 The automated layer tracks GitHub metadata, daily snapshots and a fresh paper feed. Human curation stays separate from automation.
