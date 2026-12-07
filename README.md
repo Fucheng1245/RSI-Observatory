@@ -136,21 +136,21 @@ Seven-day changes require a snapshot from exactly seven days earlier. A dash mea
 <!-- TRENDING_START -->
 | Repository | Category | Stars | 7d Δ | Forks | Last push |
 |---|---|---:|---:|---:|---|
-| [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) | Self-improving agent | 23028 | +71 | 2540 | 2026-12-05 |
-| [lobehub/awesome-rsi](https://github.com/lobehub/awesome-rsi) | Research map | 1192 | +69 | 103 | 2026-11-26 |
-| [scaleapi/rsi-benchmark](https://github.com/scaleapi/rsi-benchmark) | Benchmark | 161 | +29 | 69 | 2026-12-01 |
-| [SakanaAI/AI-Scientist](https://github.com/SakanaAI/AI-Scientist) | Automated AI R&D | 15083 | +25 | 2097 | 2025-12-19 |
-| [jennyzzt/dgm](https://github.com/jennyzzt/dgm) | Open-ended agent evolution | 2577 | +24 | 473 | 2025-08-13 |
-| [FrontisAI/OpenRSI](https://github.com/FrontisAI/OpenRSI) | Core / AI4AI | 941 | +10 | 86 | 2026-09-17 |
-| [selfimproving-agent/Awesome-Self-Improving-Agents](https://github.com/selfimproving-agent/Awesome-Self-Improving-Agents) | Research map | 667 | +8 | 76 | 2026-11-21 |
-| [aiming-lab/RSI-Exam](https://github.com/aiming-lab/RSI-Exam) | Benchmark | 212 | +4 | 9 | 2026-11-06 |
-| [D2I-ai/awesome-recursive-self-improving-agents](https://github.com/D2I-ai/awesome-recursive-self-improving-agents) | Research map | 72 | +4 | 7 | 2026-10-22 |
+| [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) | Self-improving agent | 23040 | +80 | 2541 | 2026-12-07 |
+| [lobehub/awesome-rsi](https://github.com/lobehub/awesome-rsi) | Research map | 1199 | +63 | 103 | 2026-11-26 |
+| [scaleapi/rsi-benchmark](https://github.com/scaleapi/rsi-benchmark) | Benchmark | 163 | +31 | 69 | 2026-12-01 |
+| [SakanaAI/AI-Scientist](https://github.com/SakanaAI/AI-Scientist) | Automated AI R&D | 15088 | +28 | 2096 | 2025-12-19 |
+| [jennyzzt/dgm](https://github.com/jennyzzt/dgm) | Open-ended agent evolution | 2577 | +21 | 473 | 2025-08-13 |
+| [selfimproving-agent/Awesome-Self-Improving-Agents](https://github.com/selfimproving-agent/Awesome-Self-Improving-Agents) | Research map | 669 | +10 | 76 | 2026-11-21 |
+| [FrontisAI/OpenRSI](https://github.com/FrontisAI/OpenRSI) | Core / AI4AI | 941 | +9 | 86 | 2026-09-17 |
+| [aiming-lab/RSI-Exam](https://github.com/aiming-lab/RSI-Exam) | Benchmark | 214 | +6 | 9 | 2026-11-06 |
 | [CosmosMind-ai/RSI-Harness](https://github.com/CosmosMind-ai/RSI-Harness) | Harness evolution | 296 | +3 | 34 | 2026-10-10 |
 | [Gen-Verse/Recuris](https://github.com/Gen-Verse/Recuris) | Memory evolution | 282 | +3 | 34 | 2026-08-30 |
+| [D2I-ai/awesome-recursive-self-improving-agents](https://github.com/D2I-ai/awesome-recursive-self-improving-agents) | Research map | 72 | +3 | 7 | 2026-10-22 |
 | [HITsz-TMG/KnowAct](https://github.com/HITsz-TMG/KnowAct) | Personal agent | 481 | +1 | 41 | 2026-08-26 |
 | [zjunlp/LightRSI](https://github.com/zjunlp/LightRSI) | Runtime | 88 | +1 | 16 | 2026-10-03 |
-| [Tencent/VideoHarness-RSI](https://github.com/Tencent/VideoHarness-RSI) | Harness evolution | 17 | +1 | 1 | 2026-10-28 |
-| [Arvid-pku/Godel_Agent](https://github.com/Arvid-pku/Godel_Agent) | Self-modifying agent | 244 | 0 | 56 | 2025-09-17 |
+| [Arvid-pku/Godel_Agent](https://github.com/Arvid-pku/Godel_Agent) | Self-modifying agent | 244 | 0 | 57 | 2025-09-17 |
+| [Gen-Verse/PAST-Bench](https://github.com/Gen-Verse/PAST-Bench) | Benchmark | 40 | 0 | 9 | 2026-08-05 |
 <!-- TRENDING_END -->
 
 ### Recent paper feed
@@ -158,18 +158,18 @@ Seven-day changes require a snapshot from exactly seven days earlier. A dash mea
 Automatically discovered papers are candidates for review, not curated endorsements.
 
 <!-- PAPERS_START -->
+- **[Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits](http://arxiv.org/abs/2612.07676v1)** — Yuxiang Lu, Dongjie Wang, Yanjie Fu et al. (2026-12-04)
+- **[Rethinking Agent Skill Orchestration: Do we Need to Compile Skills Before Each Execution?](http://arxiv.org/abs/2612.07398v1)** — Jiayang Yu, Jialun Zhong, Lei Zou (2026-12-04)
+- **[NovaHarness: Recursive Self-Improvement of Financial Agent Harnesses](http://arxiv.org/abs/2612.07186v1)** — Ziyang He, Yong Hu (2026-12-04)
+- **[Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show](http://arxiv.org/abs/2612.06775v1)** — Zhaoqing He, Hang Li, Xian Pu et al. (2026-12-04)
+- **[CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution](http://arxiv.org/abs/2612.06756v1)** — Junde Wu, Jiayuan Zhu, Minhao Hu et al. (2026-12-04)
 - **[Waiting for Gödel: Do Self-Improving Agents Improve at Improving?](http://arxiv.org/abs/2612.06167v1)** — Anja Surina, Thomas Foster, Louis Kirsch et al. (2026-12-03)
 - **[LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts](http://arxiv.org/abs/2612.06147v1)** — Bofang Jia, Runxu He, Xinyang Song et al. (2026-12-03)
 - **[StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery](http://arxiv.org/abs/2612.06134v1)** — Jingyang Lu, Jingwei Zhang, Jialin Yu et al. (2026-12-03)
-- **[ABot-World-0.5: Reliable Physical Intelligence via Scaling](http://arxiv.org/abs/2612.05986v1)** — Fan Jiang, Zhaoxu Sun, Mengchao Wang et al. (2026-12-03)
+- **[HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift](http://arxiv.org/abs/2612.06385v1)** — Muralidhar Kurni, Ramesh Krishnamaneni (2026-12-03)
+- **[ABot-World-0.5: Reliable Physical Intelligence via Scaling](http://arxiv.org/abs/2612.05986v2)** — Fan Jiang, Zhaoxu Sun, Mengchao Wang et al. (2026-12-03)
 - **[HyperInfraRSI: Evidence-Guided Optimization of Distributed Model Training](http://arxiv.org/abs/2612.05885v1)** — Weicheng Xue, Xiansong Huang, Renjie Lv et al. (2026-12-03)
 - **[RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement](http://arxiv.org/abs/2612.05815v1)** — Tianyuan Wu, Wei Gao, Ruibo Fan et al. (2026-12-03)
-- **[Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement](http://arxiv.org/abs/2612.05648v1)** — Sida He, Lingxi Xie, Yunning Cao et al. (2026-12-03)
-- **[SpikeRSI: Recursive Self-Improvement for Spiking Neural Network Design](http://arxiv.org/abs/2612.05516v1)** — Wangcheng Tao, Zhanglu Yan, Kaiwen Tang et al. (2026-12-03)
-- **[Generalized Residual Closure: A Unified Theory of Continual Learning and Recursive Self-Improvement](http://arxiv.org/abs/2612.04596v1)** — DongXu Li (2026-12-02)
-- **[Intelligence as a Resource](http://arxiv.org/abs/2612.04545v1)** — Sebastien Krier (2026-12-02)
-- **[Cog-WM LHMM: Long-Horizon Mobile Manipulation with Explicit Memory and Predictive Supervision](http://arxiv.org/abs/2612.04008v1)** — Scout Shan, Ding Li, Zhaoyang Lu et al. (2026-12-02)
-- **[DexUnison: A Benchmark and Automated Data Engine for Dexterous Manipulation](http://arxiv.org/abs/2612.03165v1)** — Zhongjin Luo, Haiyang Sun, Naiyu Fang et al. (2026-12-02)
 <!-- PAPERS_END -->
 
 The automated layer tracks GitHub metadata, daily snapshots and a fresh paper feed. Human curation stays separate from automation.
