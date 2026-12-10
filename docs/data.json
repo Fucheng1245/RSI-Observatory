@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T16:44:54.711224+00:00",
+  "generated_at": "2026-12-10T18:11:33.053431+00:00",
   "failures": [],
-  "papers_generated_at": "2026-12-09T16:44:54.711224+00:00",
+  "papers_generated_at": "2026-12-10T18:11:33.053431+00:00",
   "repositories": [
     {
       "full_name": "PrimeIntellect-ai/prime-agent",
@@ -9,15 +9,15 @@
       "description": "A self-improving RLM agent for coding workflows and long-running autonomous tasks.",
       "category": "Self-improving agent",
       "note": "Self-improving RLM agent for coding workflows and long-running autonomous tasks; strong adjacent/direct-candidate signal.",
-      "stars": 23074,
+      "stars": 23076,
       "forks": 2545,
-      "open_issues": 129,
+      "open_issues": 128,
       "language": "Rust",
       "created_at": "2026-05-08T01:42:41Z",
-      "updated_at": "2026-12-09T14:22:41Z",
-      "pushed_at": "2026-12-09T16:33:49Z",
+      "updated_at": "2026-12-10T17:48:54Z",
+      "pushed_at": "2026-12-10T18:08:44Z",
       "topics": [],
-      "delta_7d": null
+      "delta_7d": 79
     },
     {
       "full_name": "SakanaAI/AI-Scientist",
@@ -25,15 +25,15 @@
       "description": "The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery \ud83e\uddd1\u200d\ud83d\udd2c",
       "category": "Automated AI R&D",
       "note": "Major open automated research system; adjacent to closed-loop AI R&D rather than strict RSI.",
-      "stars": 15102,
+      "stars": 15109,
       "forks": 2099,
       "open_issues": 123,
       "language": "Jupyter Notebook",
       "created_at": "2024-08-12T09:32:55Z",
-      "updated_at": "2026-12-09T14:36:33Z",
+      "updated_at": "2026-12-10T17:00:14Z",
       "pushed_at": "2026-12-09T09:56:06Z",
       "topics": [],
-      "delta_7d": null
+      "delta_7d": 41
     },
     {
       "full_name": "jennyzzt/dgm",
@@ -41,15 +41,15 @@
       "description": "Darwin G\u00f6del Machine: Open-Ended Evolution of Self-Improving Agents",
       "category": "Open-ended agent evolution",
       "note": "Darwin G\u00f6del Machine: open-ended evolution of self-improving agents via source-code modification and empirical selection.",
-      "stars": 2598,
+      "stars": 2600,
       "forks": 475,
       "open_issues": 29,
       "language": "Python",
       "created_at": "2025-05-23T14:25:57Z",
-      "updated_at": "2026-12-09T15:46:50Z",
+      "updated_at": "2026-12-10T07:56:38Z",
       "pushed_at": "2025-08-13T10:40:14Z",
       "topics": [],
-      "delta_7d": null
+      "delta_7d": 32
     },
     {
       "full_name": "FrontisAI/OpenRSI",
@@ -57,15 +57,15 @@
       "description": "Executable, measurable, and reproducible AI4AI toward recursive self-improvement. Home of OpenMLE and Frontis-MA1.",
       "category": "Core / AI4AI",
       "note": "Open full-stack AI4AI work toward recursive self-improvement, including OpenMLE and Frontis-MA1.",
-      "stars": 942,
+      "stars": 944,
       "forks": 88,
       "open_issues": 16,
       "language": "Python",
       "created_at": "2026-07-30T17:19:53Z",
-      "updated_at": "2026-12-09T15:36:31Z",
+      "updated_at": "2026-12-10T12:38:44Z",
       "pushed_at": "2026-12-09T06:43:26Z",
       "topics": [],
-      "delta_7d": null
+      "delta_7d": 9
     },
     {
       "full_name": "HITsz-TMG/KnowAct",
@@ -81,7 +81,7 @@
       "updated_at": "2026-12-07T14:20:16Z",
       "pushed_at": "2026-08-26T07:45:59Z",
       "topics": [],
-      "delta_7d": null
+      "delta_7d": 1
     },
     {
       "full_name": "Arvid-pku/Godel_Agent",
@@ -97,7 +97,7 @@
       "updated_at": "2026-11-18T17:31:30Z",
       "pushed_at": "2025-09-17T22:21:44Z",
       "topics": [],
-      "delta_7d": null
+      "delta_7d": 0
     },
     {
       "full_name": "Gen-Verse/Recuris",
@@ -105,12 +105,12 @@
       "description": "Recursive Experiential\u2013Working Memory Evolution for Long-Horizon Agent Harnesses",
       "category": "Memory evolution",
       "note": "Recursive experiential-working memory evolution for long-horizon agent harnesses.",
-      "stars": 282,
+      "stars": 283,
       "forks": 34,
       "open_issues": 3,
       "language": "Python",
       "created_at": "2026-08-25T05:33:44Z",
-      "updated_at": "2026-12-03T04:53:21Z",
+      "updated_at": "2026-12-10T03:26:37Z",
       "pushed_at": "2026-08-30T11:55:00Z",
       "topics": [
         "agent-harnesses",
@@ -121,7 +121,7 @@
         "memory-system",
         "rsi"
       ],
-      "delta_7d": null
+      "delta_7d": 2
     },
     {
       "full_name": "zjunlp/LightRSI",
@@ -154,7 +154,7 @@
         "rsi",
         "skills"
       ],
-      "delta_7d": null
+      "delta_7d": 1
     },
     {
       "full_name": "aiming-lab/RSI-Exam",
@@ -162,18 +162,18 @@
       "description": "RSI-Exam: Measuring Recursive Self-Improvement on Long-Horizon, Executable Research Tasks \u00b7 Discord https://discord.gg/EfZHARpT7Z",
       "category": "Benchmark",
       "note": "Measures recursive self-improvement through long-horizon executable research.",
-      "stars": 239,
-      "forks": 11,
+      "stars": 260,
+      "forks": 12,
       "open_issues": 4,
       "language": "Python",
       "created_at": "2026-08-26T06:58:55Z",
-      "updated_at": "2026-12-09T16:37:22Z",
+      "updated_at": "2026-12-10T15:54:55Z",
       "pushed_at": "2026-12-09T04:29:52Z",
       "topics": [
         "benchmark",
         "recursive-self-improvement"
       ],
-      "delta_7d": null
+      "delta_7d": 51
     },
     {
       "full_name": "scaleapi/rsi-benchmark",
@@ -182,14 +182,14 @@
       "category": "Benchmark",
       "note": "Evaluates whether agents can develop capabilities required to advance AI R&D.",
       "stars": 165,
-      "forks": 69,
+      "forks": 70,
       "open_issues": 30,
       "language": "Python",
       "created_at": "2026-07-30T14:53:49Z",
       "updated_at": "2026-12-09T12:10:10Z",
       "pushed_at": "2026-12-01T21:48:53Z",
       "topics": [],
-      "delta_7d": null
+      "delta_7d": 26
     },
     {
       "full_name": "Gen-Verse/PAST-Bench",
@@ -197,12 +197,12 @@
       "description": "PAST-Bench: Benchmarking the Foundations of Recursive Self-Improvement in Personal Agents",
       "category": "Benchmark",
       "note": "Benchmarks whether retained experience creates measurable future gains in personal agents.",
-      "stars": 40,
+      "stars": 41,
       "forks": 9,
       "open_issues": 4,
       "language": "Python",
       "created_at": "2026-08-02T03:51:01Z",
-      "updated_at": "2026-11-24T04:41:09Z",
+      "updated_at": "2026-12-10T03:49:41Z",
       "pushed_at": "2026-08-05T01:16:45Z",
       "topics": [
         "agent",
@@ -216,7 +216,7 @@
         "recursive-algorithms",
         "recursive-self-improvement"
       ],
-      "delta_7d": null
+      "delta_7d": 1
     },
     {
       "full_name": "CosmosMind-ai/RSI-Harness",
@@ -224,15 +224,15 @@
       "description": "RSIH \u2014 versionable, shareable agent harness: Pi coding agent + Genome config layer",
       "category": "Harness evolution",
       "note": "Harness-level recursive self-improvement experiments.",
-      "stars": 298,
+      "stars": 299,
       "forks": 35,
       "open_issues": 6,
       "language": "TypeScript",
       "created_at": "2026-09-03T08:45:37Z",
-      "updated_at": "2026-12-08T09:44:24Z",
+      "updated_at": "2026-12-10T12:38:19Z",
       "pushed_at": "2026-10-10T12:02:25Z",
       "topics": [],
-      "delta_7d": null
+      "delta_7d": 4
     },
     {
       "full_name": "Tencent/VideoHarness-RSI",
@@ -248,7 +248,7 @@
       "updated_at": "2026-11-30T07:30:29Z",
       "pushed_at": "2026-10-28T03:01:29Z",
       "topics": [],
-      "delta_7d": null
+      "delta_7d": 0
     },
     {
       "full_name": "lobehub/awesome-rsi",
@@ -256,12 +256,12 @@
       "description": "A curated research map of Recursive Self-Improvement (RSI): models, agents, harnesses, embodied systems, automated AI R&D, benchmarks, and safety.",
       "category": "Research map",
       "note": "Curated research map spanning RSI models, agents, harnesses, benchmarks and safety.",
-      "stars": 1213,
-      "forks": 108,
-      "open_issues": 6,
+      "stars": 1222,
+      "forks": 110,
+      "open_issues": 7,
       "language": null,
       "created_at": "2026-08-11T03:59:57Z",
-      "updated_at": "2026-12-09T07:56:57Z",
+      "updated_at": "2026-12-10T17:28:44Z",
       "pushed_at": "2026-12-09T09:17:46Z",
       "topics": [
         "agi",
@@ -284,7 +284,7 @@
         "self-improving-ai",
         "self-improving-systems"
       ],
-      "delta_7d": null
+      "delta_7d": 47
     },
     {
       "full_name": "selfimproving-agent/Awesome-Self-Improving-Agents",
@@ -292,12 +292,12 @@
       "description": "A curated list for Self-Improvement in Foundation Model Based Agentic Systems.",
       "category": "Research map",
       "note": "Broad survey-oriented collection of self-improving agent research.",
-      "stars": 674,
+      "stars": 678,
       "forks": 78,
       "open_issues": 6,
       "language": "TeX",
       "created_at": "2025-12-28T05:29:23Z",
-      "updated_at": "2026-12-09T14:16:15Z",
+      "updated_at": "2026-12-10T16:04:33Z",
       "pushed_at": "2026-12-08T09:26:31Z",
       "topics": [
         "agent",
@@ -309,7 +309,7 @@
         "self-evolving",
         "self-improving-agents"
       ],
-      "delta_7d": null
+      "delta_7d": 15
     },
     {
       "full_name": "D2I-ai/awesome-recursive-self-improving-agents",
@@ -325,10 +325,70 @@
       "updated_at": "2026-12-08T15:05:11Z",
       "pushed_at": "2026-10-22T07:41:59Z",
       "topics": [],
-      "delta_7d": null
+      "delta_7d": 4
     }
   ],
   "papers": [
+    {
+      "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+      "url": "http://arxiv.org/abs/2612.15369v1",
+      "published": "2026-12-09T17:46:54Z",
+      "authors": [
+        "Di Zhu",
+        "Zihan Chen",
+        "Lei Nico Zheng"
+      ],
+      "summary": "Recursive collective intelligence (RCI) is the collective counterpart of recursive self-improvement: a group of large language model (LLM) agents is trained on its own verified discussions, generation after generation, and its accuracy on tasks with distributed information rises without answer labels. We ask what such a multi-agent system learns. We rebuild the RCI chain of He et al. (2026) with a 4B model and low-rank adapters on one consumer GPU, run four generations in two independent lineages, and write group accuracy as a sum over the number of private facts available to an agent. The distribution of available facts measures sharing, accuracy at a given number of facts measures reasoning, and 7,326 runs let us measure both. (1) Sharing improves in every generation: the share of runs with every private fact stated rises from 0 to about 0.86, while accuracy reaches 0.80 after one generation and gains only 0.03 in the next three. (2) Reasoning does not move: on HiddenBench an agent with every fact available is right 0.84 to 0.89 of the time in every generation, and one curve per lineage reproduces the accuracy of all eight trained models within 0.03. With that curve fixed, accuracy under RCI is bounded by 0.86 to 0.87, below the 0.92 of one agent given every fact. (3) One generation of RCI is worth two extra copies of every fact, and a model of transmission and integration predicts accuracy at each level of redundancy: training makes facts arrive, and an arrived fact is used about four times in five. (4) Recursion needs the group's latest output: continuing on the untrained model's output loses sharing and costs 0.10 to 0.14 in accuracy at the third generation. On hidden-profile tasks, RCI removes a communication failure and leaves the reasoning of the members where it was: the recursion compounds the behaviour that its check rewards, and the base model's reasoning caps accuracy."
+    },
+    {
+      "title": "HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses",
+      "url": "http://arxiv.org/abs/2612.15249v1",
+      "published": "2026-12-09T16:27:07Z",
+      "authors": [
+        "Jiakang Yu",
+        "Yun Chen",
+        "Jian Yang",
+        "Pinyan Lu",
+        "Guanhua Chen"
+      ],
+      "summary": "Recursive self-improvement allows agents to automate part of harness design by revising the software that governs how they act. Testing candidate edits across tasks requires repeated model calls and environment interactions. A world model could reduce this cost by predicting edit effects before execution. Yet one-step scores can undervalue edits that enable later gains, and a fixed model may lose accuracy as state and edit distributions shift. We introduce HarnessWorld, which models harness edits as state transitions and jointly predicts agent behavior and task performance. During multi-step lookahead, HarnessWorld proposes follow-up edits from predicted successor states and ranks paths by a weighted average of predicted task scores. It evaluates only the first edit of the highest-scoring path on real tasks and updates its World Model online using observed transitions from accepted and rejected edits. Compared with exhaustive evaluation, HarnessWorld achieves higher overall Task Goal Completion on AppWorld and a higher overall Mean Final Score on ScienceWorld. It reduces scored task executions by over 60% on each benchmark and end-to-end GPU hours by 44.2% on AppWorld and 42.9% on ScienceWorld."
+    },
+    {
+      "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+      "url": "http://arxiv.org/abs/2612.15230v1",
+      "published": "2026-12-09T16:17:22Z",
+      "authors": [
+        "Xikai Liu",
+        "Chunyang Li",
+        "Yingxin Li",
+        "Kaiyu Jiang",
+        "Bin Wen",
+        "Tingting Gao"
+      ],
+      "summary": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and editing: silent retrieval failures and noisy judge scores undermine verification, coupled layers without a causal ordering complicate failure attribution, and long, noisy execution trajectories make edit effects difficult to predict. We introduce SearchEvo, comprising two components: (1) a seven-layer decomposition that separates three Locked Evaluation Layers (sandbox, zero-cache gateway, and judge) from four causally ordered Evolvable Execution Layers (retrieval tools, evidence memory, loop control, and research planning); and (2) an evolution loop restricted to practice tasks that performs bottom-up diagnosis from judge-independent execution signals, applies ledger-guided single-layer edits, and filters candidates via a three-state acceptance gate. We evaluate SearchEvo on DRACO, ResearchRubrics, BrowseComp, and WideSearch using frozen DeepSeek-V4.1-Flash-1017, Qwen3.8-27B, and Qwen3.5-9B backbones. SearchEvo outperforms six external harnesses across model scales, improving DRACO scores by up to 10.1 points over the strongest external baseline, reducing tool calls by a factor of up to 6.9, and lowering end-to-end cost by up to 57%. Under uncapped evolution, DeepSeek-V4.1-Flash-1017 reaches 82.4 on ResearchRubrics and 88.3% accuracy on the full BrowseComp benchmark. These gains also generalize to unseen tasks. Harnesses evolved solely on the DRACO practice set transfer unchanged to ResearchRubrics, yielding zero-shot gains of up to 15.9 points."
+    },
+    {
+      "title": "Recursive Self-Improvement of Large Language Models: A Meta-Analysis",
+      "url": "http://arxiv.org/abs/2612.14864v1",
+      "published": "2026-12-09T12:10:15Z",
+      "authors": [
+        "Eduardo C. Garrido-Merchan"
+      ],
+      "summary": "Large language models are increasingly trained on their own outputs: a model samples solutions, a scoring rule selects among them, and the model is trained on the selection, often over several rounds. Studies of such loops report gains on their own models, benchmarks and numbers of rounds, so the size, variability and correlates of the change remain unknown. We present a systematic review and meta-analysis of weight-updating recursive self-improvement on verifiable mathematical and programming benchmarks. We define recursion as a composition of rounds and show, in an idealised model, that one round of filtering shifts the log odds of a correct answer by a constant, which yields reference shapes for trajectories across rounds. Each change is measured as a log odds ratio between the model before and after the loop on the same items, with an asymptotic variance derived under item-level pairing. From 3,452 unique search records, a frame of 134 records whose abstracts name a verifiable benchmark was screened in duplicate (k = 0.81). Full-text extraction with a blind duplicate check yielded 720 outcome series from 55 studies. Multi-round loops raise the log odds of a correct answer by 0.35 (95% CI 0.24 to 0.45), single rounds by 0.18 and online reinforcement-learning loops by 0.63, and every prediction interval includes losses. Only the type of loop survives correction for multiple testing, as an exploratory moderator. At equal round count single-round and multi-round loops do not differ, so the difference reflects additional rounds. On series reporting three rounds the increments shrink, consistent with recursion limited by the coverage of the base model, and the mean trajectory shows no acceleration. Few studies report compute-matched controls, so how much of the measured gain is new capability remains open."
+    },
+    {
+      "title": "Preserving Task Principles in Recursive Self-Play",
+      "url": "http://arxiv.org/abs/2612.14114v1",
+      "published": "2026-12-09T00:15:44Z",
+      "authors": [
+        "Runsheng Yu",
+        "Shuxin Zhuang",
+        "Zhuoyang Song",
+        "Yanchen Deng",
+        "Tao Li"
+      ],
+      "summary": "Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving curricula, without explicitly accounting for continued adherence to the principles governing valid reasoning and behavior. Models can improve overall task performance while becoming less reliable at following task principles they previously followed, a phenomenon we call principle forgetting. We operationalize adherence to these principles as Constraint Fidelity, covering Protocol, Grounding, and Representation. We propose Retention-Guided Self-Play (RGSP), a framework in which a Questioner generates reference tasks, a verification step validates candidate task-response pairs, and only tasks solvable by the current Solver are admitted into a dynamically refreshed reference bank. RGSP combines reference negative log-likelihood (NLL) with gradient projection to constrain learning updates that conflict with retained references. We evaluate RGSP on API-Bank, ZebraLogic, MATH, and DeepMath using Qwen and Gemma models. Results show improvements over Skill Self-Play across the evaluated domains. RGSP gains 4.61 percentage points on Qwen API-Bank and improves call-stage protocol adherence on BFCL. These findings highlight the importance of accounting for principle adherence alongside capability acquisition in recursive self-improvement."
+    },
     {
       "title": "CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation",
       "url": "http://arxiv.org/abs/2612.13474v1",
@@ -350,10 +410,13 @@
     },
     {
       "title": "The Hegel Machine: Epistemic Recursive Self-Improvement Where the History of Assumptions Is the Theory Itself",
-      "url": "http://arxiv.org/abs/2612.13350v1",
+      "url": "http://arxiv.org/abs/2612.13350v2",
       "published": "2026-12-08T15:15:31Z",
       "authors": [
-        "Yifan Zhang"
+        "Yifan Zhang",
+        "Liang Zheng",
+        "Haoming Li",
+        "Qifan Zhang"
       ],
       "summary": "Science neither discards refuted theories to keep only the latest winner nor replays raw laboratory logs before every calculation. When an anomaly breaks a law, scientists narrow its domain of validity, keep the older equation where it still holds, and lift shared structure into a broader concept. Continual LLM agents instead sit at two brittle extremes: appending raw history inflates compute and degrades under drift, while flat memory archives lose the causal lineage needed to tell parameter drift from structural failure, upgrade shared abstractions safely, or keep old laws active as fast limiting cases."
     },
@@ -707,74 +770,6 @@
         "Xin Guo"
       ],
       "summary": "Large language models can now optimize the kernels and runtimes that execute them, enabling an optimizer to accelerate its own infrastructure across rounds. Yet when a model runs on and inherits its own modifications, gating promotions solely by aggregate metrics admits silent numerical errors that corrupt the baseline and lock out later repairs. We introduce Armil, a system for verifiable recursive self-improvement (VRSI). In Armil, a self-hosted optimizer improves its own execution stack and continues on each promoted version only after independent operator verification by Aritheia and promotion by Armil's automated controller. In serving, DeepSeek V4.1 Flash ran on and autonomously improved its own eight-GPU stack across 11 promoted versions while preserving a 1M-token context. Throughput rose 10.17x under adaptive trial lengths (75.40 to 766.51 correct answers per minute at concurrency 128), and replay time across 128 of the optimizer's own tasks fell by 88.5% (493.3 to 56.7 s, 8.70x). In training, Claude Fable 5.1 accelerated two of four TPU workloads by 1.61x to 1.64x while passing gradient and validation-loss checks. On VRSI-Bench, four controlled faulty candidates passed replay or output tolerances but failed Aritheia, while both accepted the valid fusion. Across three generations, replay screening promoted a faulty backward kernel and its compiled form, then rejected the correct repair at 0.96x speed, raising final validation loss by 9.1-9.5%, whereas Aritheia rejected the fault in generation 1 and matched baseline loss. Together, these results show that pairing closed-loop self-hosted optimization with independent verification and automated promotion enables an optimizer to safely compound its own execution speed across generations."
-    },
-    {
-      "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
-      "url": "http://arxiv.org/abs/2612.11416v1",
-      "published": "2026-12-07T16:28:11Z",
-      "authors": [
-        "Tiancheng Zhao",
-        "Peng Liu",
-        "Yibo Ma",
-        "Chunxin Fang",
-        "Kyusong Lee"
-      ],
-      "summary": "Multimodal agents operating in digital and physical environments must repeatedly choose among alternatives grounded in the current observation, from interface elements on a screen to feasible robot trajectories. We introduce VLX-Decide, a System 1 decision model that maps an instruction and multimodal context to a probability distribution over supplied candidates in a single forward pass. VLX-Decide introduces a Mixture of Readouts (MoR) that combines answer-code prediction with a learned gate for matching the query to each candidate's representation. We train 2B and 27B models using recursive self-improvement (RSI), with recurring evaluation errors guiding successive training runs. In a controlled three-seed text study, MoR improves in-domain accuracy by 1.0 percentage point overall and by 4.1 points on questions with ten or more candidates. Over successive RSI rounds, the 2B model improves from 35.3 to 64.5 on the public Decision Index text track. We also introduce the Multimodal Agent Decision Index (MADI), a held-out benchmark of 4,400 image and video decisions spanning six grounded capabilities. VLX-Decide-27B leads all 29 baselines across all six capabilities, achieving a MADI score of 85.9. VLX-Decide-2B scores 80.4, exceeding the strongest baseline, a 27B model, by 9.2 points."
-    },
-    {
-      "title": "Decompile to Learn: Self-Improving 3D Agents via Skill Distillation from Long-Horizon Trajectories",
-      "url": "http://arxiv.org/abs/2612.11310v1",
-      "published": "2026-12-07T15:32:10Z",
-      "authors": [
-        "Mengqi Zhou",
-        "Youtian Lin",
-        "Yikang Yang",
-        "Zhanpeng Hu",
-        "Leyi Xu",
-        "Feihu Zhang",
-        "Xun Cao",
-        "Jiaheng Liu",
-        "Yao Yao"
-      ],
-      "summary": "We introduce Decompile to Learn, a framework for skill-level recursive self-improvement in agentic 3D modeling. Through long-horizon decompilation, a coding agent constructs an executable 3D program from an image, video, or existing 3D model, recording its edits, the feedback it receives, and the criteria it uses to verify the result. A distillation agent turns these trajectories into a reusable skill that specifies which modeling procedures to use, when to apply them, and how to check their outputs. In each round, fresh agents test candidate skill revisions on the same tasks. Blind rankings of the resulting models and feedback from execution guide the next revision without task-specific scoring functions or model weight updates. Given a user-defined goal, the agent refines the skill without further human feedback. On 30 single-image 3D modeling tasks, all three agents score higher in output quality and Overall with the distilled skill. GPT-6 Astra's overall quality score rises from 61.63 to 69.99. In a GPT-6 Astra ablation, distilling from both decompilation trajectories and trial feedback yields an overall score 4.74 points higher than distilling from trial feedback alone. The project page is available at https://spatiaos.github.io/projects/decompile-to-learn/."
-    },
-    {
-      "title": "AgentCR: Self-Improving Agentic Recommendation by Evolving Decision Competence",
-      "url": "http://arxiv.org/abs/2612.11277v1",
-      "published": "2026-12-07T15:14:56Z",
-      "authors": [
-        "Wei Yang",
-        "Zihan Lin",
-        "Yiqun Chen",
-        "Xiao Zhang",
-        "Rui Zhong",
-        "Jiaxin Mao",
-        "Cheng Chen",
-        "Huan Ren"
-      ],
-      "summary": "Agentic recommendation introduces explicit preference cognition, semantic reasoning, and multi-agent collaboration into recommender systems. However, richer user understanding does not necessarily translate into effective recommendations, exposing a fundamental gap between preference cognition and decision competence. We argue that self-improving agentic recommendation requires transforming behavioral experience into evolving decision capabilities. To this end, we propose AgentCR, an experience-driven multi-agent learning framework that closes the loop between collaborative decision-making and competence acquisition. AgentCR generates recommendation experiences and improves through two complementary learning pathways: reflective experience retention, which distills behavioral experience into reusable preference knowledge and progressively evolves personalized cognition, and parametric experience internalization, which transforms behavioral outcomes into prior-preserving decision supervision to evolve the ranking policy. By reintegrating the acquired competence into collaborative decision-making, AgentCR connects the evolution of what agents know with the improvement of how they decide, advancing agentic recommendation from experience accumulation toward experience-driven self-improvement. Comprehensive experiments across public and industrial datasets demonstrate the effectiveness and generality of AgentCR. Behavioral analyses further reveal that competence acquisition transforms aggressive ranking revision into selective intervention, substantially reducing harmful decisions while retaining the ability to correct existing recommendation errors."
-    },
-    {
-      "title": "DRAFT: Recursive Self-Improvement in Sequential Recommendation via Distribution-Aware Score Adjustment and Rademacher-Sampled Fidelity Testing",
-      "url": "http://arxiv.org/abs/2612.11029v1",
-      "published": "2026-12-07T13:16:02Z",
-      "authors": [
-        "Yunje Kang",
-        "Zae Myung Kim",
-        "Hyunji Jeong",
-        "Kwanghee Lee"
-      ],
-      "summary": "Sequential recommenders can improve recursively by generating synthetic sequences and retraining on them. To prevent errors from accumulating, Recursive Self-Improving Recommendation (RSIR) checks whether each generated sequence still predicts the user's real interactions. Even when individual sequences pass this test, popular items can account for a growing share of the synthetic data over successive iterations, eventually reducing recommendation accuracy. We introduce DRAFT (Distribution-Aware Score Adjustment and Rademacher-Sampled Fidelity Testing), which curbs this concentration by penalizing items generated more frequently than their share in the current training data. To reduce generation cost, DRAFT tests sequences in batches and estimates item ranks from a uniform sample of items, using a Rademacher error bound to determine the sample size. We also evaluate DRAFT-exact, which computes ranks over the full item catalog. Neither variant requires an additional model. Across three datasets and three backbone models, DRAFT-exact outperforms RSIR in all 18 comparisons, improving NDCG@20 by up to 4.3%. DRAFT also improves NDCG@20 over RSIR while achieving up to a 7.8x speedup in generation."
-    },
-    {
-      "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
-      "url": "http://arxiv.org/abs/2612.11856v1",
-      "published": "2026-12-07T12:21:53Z",
-      "authors": [
-        "Geunbin Yu",
-        "Inho Choi"
-      ],
-      "summary": "Self-improving agent architectures modify their own prompts, search policies, or source code to raise task performance across iterations. Without an immutable statistical and structural boundary, multi-generation self-modification degrades through sequential multiple-testing inflation, proxy reward hacking under fixed-length output truncation, and silent capability regression. We present PESCO-RSI, a constitutional multi-order recursive self-improvement architecture separating an immutable SHA-256-pinned verification kernel (Ring 0) from mutable task policies (Order 1), evolutionary proposer archives and multi-file code-patch synthesizers (Order 2), and telemetry-driven meta-optimizers (Order 3). Candidate promotions are governed by a single-exposure holdout ledger, dual predictable Online Newton Step betting martingales, SAFFRON online FDR control, an asymmetric regression-to-rescue bound, and seven fail-closed kill-switches. In Lean 4 theorem proving, Order-1 evolution promotes five consecutive sealed generations (v34-v38) with zero anchor regressions. At Order 2, an archive with compositional AST predicate synthesis achieves 5/5 Ring 0 promotions on unseen cohorts at budget parity ($K=27$, $+0.1832$ mean utility gain, $0/48$ anchor regressions), while a hybrid two-tier router verifies multi-file Python patches in isolated detached worktrees. At Order 3, meta-optimizer evolution at outer-loop parity ($R_{\\mathrm{outer}}=3$) yields $+0.0054$ held-out gain with lower policy complexity ($5 \\to 4$), and verifier-grounded curriculum co-evolution lifts unseen algorithmic solve rate from $41.67\\%$ to $100.00\\%$ ($p = 4.4 \\times 10^{-5}$). On paired 4B language model traces ($n=64$), the control plane intercepts a $+14.06$ pp truncation illusion concealing a $-24.62$ pp completed-response drop."
     }
   ]
 }

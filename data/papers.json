@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-09T16:44:54.711224+00:00",
+  "generated_at": "2026-12-10T18:11:33.053431+00:00",
   "papers": [
+    {
+      "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+      "url": "http://arxiv.org/abs/2612.15369v1",
+      "published": "2026-12-09T17:46:54Z",
+      "authors": [
+        "Di Zhu",
+        "Zihan Chen",
+        "Lei Nico Zheng"
+      ],
+      "summary": "Recursive collective intelligence (RCI) is the collective counterpart of recursive self-improvement: a group of large language model (LLM) agents is trained on its own verified discussions, generation after generation, and its accuracy on tasks with distributed information rises without answer labels. We ask what such a multi-agent system learns. We rebuild the RCI chain of He et al. (2026) with a 4B model and low-rank adapters on one consumer GPU, run four generations in two independent lineages, and write group accuracy as a sum over the number of private facts available to an agent. The distribution of available facts measures sharing, accuracy at a given number of facts measures reasoning, and 7,326 runs let us measure both. (1) Sharing improves in every generation: the share of runs with every private fact stated rises from 0 to about 0.86, while accuracy reaches 0.80 after one generation and gains only 0.03 in the next three. (2) Reasoning does not move: on HiddenBench an agent with every fact available is right 0.84 to 0.89 of the time in every generation, and one curve per lineage reproduces the accuracy of all eight trained models within 0.03. With that curve fixed, accuracy under RCI is bounded by 0.86 to 0.87, below the 0.92 of one agent given every fact. (3) One generation of RCI is worth two extra copies of every fact, and a model of transmission and integration predicts accuracy at each level of redundancy: training makes facts arrive, and an arrived fact is used about four times in five. (4) Recursion needs the group's latest output: continuing on the untrained model's output loses sharing and costs 0.10 to 0.14 in accuracy at the third generation. On hidden-profile tasks, RCI removes a communication failure and leaves the reasoning of the members where it was: the recursion compounds the behaviour that its check rewards, and the base model's reasoning caps accuracy."
+    },
+    {
+      "title": "HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses",
+      "url": "http://arxiv.org/abs/2612.15249v1",
+      "published": "2026-12-09T16:27:07Z",
+      "authors": [
+        "Jiakang Yu",
+        "Yun Chen",
+        "Jian Yang",
+        "Pinyan Lu",
+        "Guanhua Chen"
+      ],
+      "summary": "Recursive self-improvement allows agents to automate part of harness design by revising the software that governs how they act. Testing candidate edits across tasks requires repeated model calls and environment interactions. A world model could reduce this cost by predicting edit effects before execution. Yet one-step scores can undervalue edits that enable later gains, and a fixed model may lose accuracy as state and edit distributions shift. We introduce HarnessWorld, which models harness edits as state transitions and jointly predicts agent behavior and task performance. During multi-step lookahead, HarnessWorld proposes follow-up edits from predicted successor states and ranks paths by a weighted average of predicted task scores. It evaluates only the first edit of the highest-scoring path on real tasks and updates its World Model online using observed transitions from accepted and rejected edits. Compared with exhaustive evaluation, HarnessWorld achieves higher overall Task Goal Completion on AppWorld and a higher overall Mean Final Score on ScienceWorld. It reduces scored task executions by over 60% on each benchmark and end-to-end GPU hours by 44.2% on AppWorld and 42.9% on ScienceWorld."
+    },
+    {
+      "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+      "url": "http://arxiv.org/abs/2612.15230v1",
+      "published": "2026-12-09T16:17:22Z",
+      "authors": [
+        "Xikai Liu",
+        "Chunyang Li",
+        "Yingxin Li",
+        "Kaiyu Jiang",
+        "Bin Wen",
+        "Tingting Gao"
+      ],
+      "summary": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and editing: silent retrieval failures and noisy judge scores undermine verification, coupled layers without a causal ordering complicate failure attribution, and long, noisy execution trajectories make edit effects difficult to predict. We introduce SearchEvo, comprising two components: (1) a seven-layer decomposition that separates three Locked Evaluation Layers (sandbox, zero-cache gateway, and judge) from four causally ordered Evolvable Execution Layers (retrieval tools, evidence memory, loop control, and research planning); and (2) an evolution loop restricted to practice tasks that performs bottom-up diagnosis from judge-independent execution signals, applies ledger-guided single-layer edits, and filters candidates via a three-state acceptance gate. We evaluate SearchEvo on DRACO, ResearchRubrics, BrowseComp, and WideSearch using frozen DeepSeek-V4.1-Flash-1017, Qwen3.8-27B, and Qwen3.5-9B backbones. SearchEvo outperforms six external harnesses across model scales, improving DRACO scores by up to 10.1 points over the strongest external baseline, reducing tool calls by a factor of up to 6.9, and lowering end-to-end cost by up to 57%. Under uncapped evolution, DeepSeek-V4.1-Flash-1017 reaches 82.4 on ResearchRubrics and 88.3% accuracy on the full BrowseComp benchmark. These gains also generalize to unseen tasks. Harnesses evolved solely on the DRACO practice set transfer unchanged to ResearchRubrics, yielding zero-shot gains of up to 15.9 points."
+    },
+    {
+      "title": "Recursive Self-Improvement of Large Language Models: A Meta-Analysis",
+      "url": "http://arxiv.org/abs/2612.14864v1",
+      "published": "2026-12-09T12:10:15Z",
+      "authors": [
+        "Eduardo C. Garrido-Merchan"
+      ],
+      "summary": "Large language models are increasingly trained on their own outputs: a model samples solutions, a scoring rule selects among them, and the model is trained on the selection, often over several rounds. Studies of such loops report gains on their own models, benchmarks and numbers of rounds, so the size, variability and correlates of the change remain unknown. We present a systematic review and meta-analysis of weight-updating recursive self-improvement on verifiable mathematical and programming benchmarks. We define recursion as a composition of rounds and show, in an idealised model, that one round of filtering shifts the log odds of a correct answer by a constant, which yields reference shapes for trajectories across rounds. Each change is measured as a log odds ratio between the model before and after the loop on the same items, with an asymptotic variance derived under item-level pairing. From 3,452 unique search records, a frame of 134 records whose abstracts name a verifiable benchmark was screened in duplicate (k = 0.81). Full-text extraction with a blind duplicate check yielded 720 outcome series from 55 studies. Multi-round loops raise the log odds of a correct answer by 0.35 (95% CI 0.24 to 0.45), single rounds by 0.18 and online reinforcement-learning loops by 0.63, and every prediction interval includes losses. Only the type of loop survives correction for multiple testing, as an exploratory moderator. At equal round count single-round and multi-round loops do not differ, so the difference reflects additional rounds. On series reporting three rounds the increments shrink, consistent with recursion limited by the coverage of the base model, and the mean trajectory shows no acceleration. Few studies report compute-matched controls, so how much of the measured gain is new capability remains open."
+    },
+    {
+      "title": "Preserving Task Principles in Recursive Self-Play",
+      "url": "http://arxiv.org/abs/2612.14114v1",
+      "published": "2026-12-09T00:15:44Z",
+      "authors": [
+        "Runsheng Yu",
+        "Shuxin Zhuang",
+        "Zhuoyang Song",
+        "Yanchen Deng",
+        "Tao Li"
+      ],
+      "summary": "Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving curricula, without explicitly accounting for continued adherence to the principles governing valid reasoning and behavior. Models can improve overall task performance while becoming less reliable at following task principles they previously followed, a phenomenon we call principle forgetting. We operationalize adherence to these principles as Constraint Fidelity, covering Protocol, Grounding, and Representation. We propose Retention-Guided Self-Play (RGSP), a framework in which a Questioner generates reference tasks, a verification step validates candidate task-response pairs, and only tasks solvable by the current Solver are admitted into a dynamically refreshed reference bank. RGSP combines reference negative log-likelihood (NLL) with gradient projection to constrain learning updates that conflict with retained references. We evaluate RGSP on API-Bank, ZebraLogic, MATH, and DeepMath using Qwen and Gemma models. Results show improvements over Skill Self-Play across the evaluated domains. RGSP gains 4.61 percentage points on Qwen API-Bank and improves call-stage protocol adherence on BFCL. These findings highlight the importance of accounting for principle adherence alongside capability acquisition in recursive self-improvement."
+    },
     {
       "title": "CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation",
       "url": "http://arxiv.org/abs/2612.13474v1",
@@ -22,10 +82,13 @@
     },
     {
       "title": "The Hegel Machine: Epistemic Recursive Self-Improvement Where the History of Assumptions Is the Theory Itself",
-      "url": "http://arxiv.org/abs/2612.13350v1",
+      "url": "http://arxiv.org/abs/2612.13350v2",
       "published": "2026-12-08T15:15:31Z",
       "authors": [
-        "Yifan Zhang"
+        "Yifan Zhang",
+        "Liang Zheng",
+        "Haoming Li",
+        "Qifan Zhang"
       ],
       "summary": "Science neither discards refuted theories to keep only the latest winner nor replays raw laboratory logs before every calculation. When an anomaly breaks a law, scientists narrow its domain of validity, keep the older equation where it still holds, and lift shared structure into a broader concept. Continual LLM agents instead sit at two brittle extremes: appending raw history inflates compute and degrades under drift, while flat memory archives lose the causal lineage needed to tell parameter drift from structural failure, upgrade shared abstractions safely, or keep old laws active as fast limiting cases."
     },
@@ -382,7 +445,7 @@
     },
     {
       "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
-      "url": "http://arxiv.org/abs/2612.11416v1",
+      "url": "http://arxiv.org/abs/2612.11416v2",
       "published": "2026-12-07T16:28:11Z",
       "authors": [
         "Tiancheng Zhao",
@@ -523,93 +586,6 @@
         "Wangqian Chen"
       ],
       "summary": "Generation-driven evolution has successfully advanced wireless networks from 1G to 5G, through coordinated research, standardization, and engineering efforts. While this model has enabled substantial progress, it is increasingly challenged by the continuous emergence of new applications, the need for sustained improvements in operational efficiency, and the rapidly changing service requirements. This paper advocates a shift toward self-evolving agentic wireless networks that autonomously identify development objectives, proactively develop candidate solutions, and effectively validate the resulting architecture, while explicitly clarifying on new roles of human researchers and engineers. The vision encompasses along two capability dimensions: depth evolution, which continually enhances key performance metrics, and breadth evolution, which extends the range of supported services and applications. We present an architecture for realizing self-evolving agentic wireless networks, building on existing agentic capabilities and extending them toward self-evolution through autonomous capability development, sandbox-based validation, real-world testing, and retention of validated updates. Three representative case studies illustrate complementary technical foundations of the proposed framework, followed by discussion of open challenges. Overall, our vision fundamentally shifts the focus from designing successive network generations to designing networks that continually expand their capabilities and improve their performance."
-    },
-    {
-      "title": "AscendLLM: Agentic Post-Training for Ascend Kernel Generation and Optimization",
-      "url": "http://arxiv.org/abs/2612.09625v1",
-      "published": "2026-12-06T11:10:43Z",
-      "authors": [
-        " Huawei Code Model Team",
-        "Bin Wang",
-        "Bin Yu",
-        "Bing Wang",
-        "Chao Gao",
-        "Chongjian Yue",
-        "Chunsheng Deng",
-        "Dewu Zheng",
-        "Dongxu Wang",
-        "Ensheng Shi",
-        "Haoyang Xie",
-        "Hongtao Yu",
-        "Jian Dong",
-        "Jiarui Yang",
-        "Jingyuan Tan",
-        "Jinpeng Huang",
-        "Meishan Zhang",
-        "Mian Wu",
-        "Pan Qin",
-        "Peiming Guo",
-        "Qidong Zhang",
-        "Runqing Tang",
-        "Yangqing Fu",
-        "Yanlin Wang",
-        "Yuchi Ma",
-        "Yuna Xu",
-        "Zhaojie Hou",
-        "Zheng Zhu",
-        "Zhihang Lu",
-        "Zhihong Zhu",
-        "Ziwen Xie",
-        "Zixiang Lu"
-      ],
-      "summary": "Generating correct and efficient Ascend C kernels remains challenging for large language models (LLMs). While existing approaches rely on execution feedback for iterative refinement, they rarely capture or reuse the experience accumulated during kernel development. To address these limitations, we propose an experience-driven post-training framework to improve kernel generation and optimization. Our framework consists of three components: (1) We build a world sandbox to simulate the kernel development process. It combines parallel search, CPU simulation, and Ascend NPU-based evaluation to generate high-quality kernels and their long-horizon development trajectories. (2) We introduce a recursive self-improvement (RSI) mechanism to reuse kernel development experience. It refines kernel skills using development trajectories and evolves meta-skills to guide skill updates. All updates are validated through controlled evaluation. (3) We develop a post-training approach that learns from long-horizon kernel development trajectories to build AscendLLM, a domain-specific LLM for Ascend C kernel generation and optimization. First, we use execution feedback to identify and mask incorrect or redundant assistant turns. Then, we apply supervised fine-tuning (SFT) and reinforced fine-tuning (RFT) to improve kernel generation and optimization. Experimental results on 16 CANNBench tasks across 320 test cases demonstrate the superiority of AscendLLM on Ascend A3 NPUs. AscendLLM outperforms GLM-5.3 by improving the pass rate from 55.31% to 100% and the average speedup from $0.55\\times$ to $1.30\\times$. Moreover, without degrading general coding capabilities, AscendLLM transfers positively to Multi-SWE-bench, raising the C++ resolution rate from 55.81% to 58.91% with gains on C. Our code and data will be released at https://gitcode.com/HuaweiCodeModelTeam/AscendLLM."
-    },
-    {
-      "title": "Making Self-Play Generalize for LLM Recursive Self-Improvement",
-      "url": "http://arxiv.org/abs/2612.09570v1",
-      "published": "2026-12-06T09:49:00Z",
-      "authors": [
-        "Xiaoxian Duan"
-      ],
-      "summary": "Autonomous self-play offers a scalable path beyond human-curated data for LLM recursive self-improvement (RSI), yet existing methods reward proposers solely for matching an intermediate solver pass rate (~50%). We show that this difficulty-only objective suffers from directional blindness: under binary policy-gradient updates, pass rate controls only the reward-variance prefactor $\\sqrt{p(1-p)}$ (which cancels under GRPO advantage normalization) while imposing zero constraint on alignment with out-of-distribution (OOD) target gradients. We introduce Generalization-Rewarded Self-Play (GRSP), a domain-agnostic RSI paradigm that rewards a direct cross-task generalization signal $R_{\\mathrm{gen}}$: the Top-$k$ tail log-probability gain induced on unseen hard frontier probes via a shared-prefix KV-cache. Theoretically, $R_{\\mathrm{gen}}$ acts as a forward meta-gradient proxy (validated against depth-spanning attention fast-weight gradients across 12 evenly spaced layers of all 36 blocks at ~100x lower cost: $r=+0.407, p=1.8\\times 10^{-4}$), and our Sparse-Transfer Dilution Law shows why full-panel averaging collapses as $s/\\sqrt{M} \\to 0$ while Top-$k$ truncation preserves $\u03a9(\\sqrt{M/s})$ SNR. Evaluated on mathematical and coding testbeds over 5 rounds, GRSP lifts 5-benchmark math OOD average on Qwen3-8B from 45.83% to 62.80% (+7.14% over R-Zero, surpassing 10-round R-Zero in half the rounds), transfers to GLM-4-9B-0414 (+6.56% over R-Zero), code self-play (+3.80% over AZR), zero-human self-bootstrapped probes (65.40%), and code-guided math (60.38%), while scaling collapse-free over 23 rounds to 66.00% math, 67.98% zero-shot code, and 80.0%/66.7% AIME 24/25 Pass@32."
-    },
-    {
-      "title": "Self-Improving Agentic Data Generation",
-      "url": "http://arxiv.org/abs/2612.09394v1",
-      "published": "2026-12-06T04:51:50Z",
-      "authors": [
-        "Andrew Y. Guo",
-        "Anagh Malik",
-        "Howard Xiao",
-        "Albert Y. Guo",
-        "Gordon Wetzstein",
-        "Kirakos N. Kutulakos",
-        "David B. Lindell"
-      ],
-      "summary": "We introduce ReAgent, an agentic framework that generates synthetic training data through a self-improving feedback loop. From as few as 50 labeled target-domain images, our approach generates a growing set of annotated visual examples tailored to improve the performance of a student model on a specific vision task. Our key insight is that a small dataset of real images can describe a target domain and provide a source of feedback for data generation. We use a vision-language agent to analyze the student's failures on these images, identify gaps in the synthetic data distribution, and iteratively improve its image generation prompts to target the conditions the student finds challenging. We also show that the same framework supports multiple tasks, including object detection, semantic segmentation, and classification. ReAgent outperforms previous dataset generation techniques, and student models trained with its synthetic data (guided by only 50 real examples) can match the performance of student models trained on 2000 (40x more) real images. Our approach for data generation automatically turns a small set of labeled example images into an efficient, task-specific vision model."
-    },
-    {
-      "title": "Do AI Agent Teams Earn Their Keep? What Recursive Collective Intelligence Can Take Over from Human Oversight",
-      "url": "http://arxiv.org/abs/2612.09314v1",
-      "published": "2026-12-06T02:15:25Z",
-      "authors": [
-        "Zihan Chen",
-        "Di Zhu",
-        "Lei Nico Zheng"
-      ],
-      "summary": "AI agents built on large language models delegate work to other AI agents, forming multi-agent teams, while human oversight stays with the person who delegated. Recursive Collective Intelligence (RCI) supplies a yardstick for such teams: a group earns credit only when it beats the same agents working apart at equal budget, and a recursively intelligent group lifts its next generation through its own output without a teacher, the collective counterpart of single-agent recursive self-improvement. Evaluation practice credits a team for beating a single attempt. Delegation theory suggests that a team can check work only against criteria in the system or already stated, not those the person has not stated. This paper reports a field test of RCI, applying the equal-budget ladder to 45,471 episodes of software work by 463 developers whose coding agent can delegate to subagents, with the developer's next message as the verdict. Delegated episodes draw about a fifth fewer failure reports than comparable solo episodes. The gap holds within sessions, at the moment of delegation, and among episodes of similar time, steps or tokens, and an audit of the labels finds no sign of differential error. Corrections, through which the developer steers the work, do not detectably fall, even when subagents' briefs carry more of the developer's words, and a lone agent that the developer asks again resolves more tasks at the estimated cost of one delegated attempt. The gain does not detectably depend on whether subagents search, build or review and appears only after a session's opening requests. Notes that agents write for later sessions do not lift those sessions. Agent teams take over part of detection, not direction: collective intelligence among agents stops at the criteria the person holds, and the yardstick for agent teams in organizations is the person's option to ask again."
-    },
-    {
-      "title": "What Matters in sEMG-to-Pose Decoding? An empirical Study via a Human-governed Recursive Self-Improvement Harness",
-      "url": "http://arxiv.org/abs/2612.08903v1",
-      "published": "2026-12-05T13:49:52Z",
-      "authors": [
-        "Zhaorong Wang",
-        "Yifeng Zhang",
-        "Xiaoyu Liu",
-        "Yiyuan Han"
-      ],
-      "summary": "Decoding 3D hand pose from wrist surface electromyography (sEMG) complements vision- and glove-based tracking in unconstrained environments for dexterous robotics and mixed reality, yet stateless regression over independent 5-second windows without initial pose anchors remains challenging across unseen users and gestures. To map this design space, we ran 2278 controlled experiments ($\\approx 6038$ GPU-hours) on Track 4 of the NeurIPS 2026 EEG/EMG Foundation Challenge using a human-governed recursive self-improvement (RSI) harness. We identify five accuracy drivers: (1) prioritizing unique user breadth, multi-source diversity, and small ($\\pm 1$) circular electrode rolls over window repetition; (2) pretraining on discrete local spectral prototypes over continuous envelopes or cross-modal foundation models; (3) scaling backbone width proportionally while integrating circular electrode topology and spatial covariance as active main-path or post-projection features ($>5\\%$ RMS); (4) combining user-excluded out-of-fold distillation for single-model generalization with ground-truth-only diversity for ensembles; and (5) aggregating heterogeneous models via per-coordinate trimmed averaging under pooled, per-user, and per-stage guardrails. Combining these recipes yields ENS12, a 12-network, 732.12M-parameter ensemble reaching $9.098^\\circ$ pooled Val-User$^*$ MAE and $14.42^\\circ$ subject-averaged MAE (30/162) on the private Sealed test set. Orthogonal error decomposition shows window-level pose offsets account for 65.01% of MSE, while a 14/15 user overlap in Val-User$^*$ explains the $+5.32^\\circ$ local-to-sealed gap---pointing to two priorities for future sEMG decoding: overcoming the stateless offset ceiling via lightweight calibration or stateful context, and enforcing strictly user- and stage-disjoint holdouts under automated exploration."
     }
   ]
 }
