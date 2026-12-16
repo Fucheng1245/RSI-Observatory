@@ -1,6 +1,146 @@
 {
-  "generated_at": "2026-12-15T23:06:23.004547+00:00",
+  "generated_at": "2026-12-16T14:23:41.533125+00:00",
   "papers": [
+    {
+      "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+      "url": "http://arxiv.org/abs/2612.25122v1",
+      "published": "2026-12-15T18:54:04Z",
+      "authors": [
+        "Weiye Hu",
+        "Baijun Chen",
+        "Zhangzheng Tu",
+        "Chen Jing",
+        "Zeming Yang",
+        "Zihuan Peng",
+        "Zanxin Chen",
+        "Yuhao Wang",
+        "Shengfang Zhai",
+        "Zihan Yang",
+        "Jiaheng Zhang",
+        "Mingyu Ding",
+        "Weinan Zhang",
+        "Xiaokang Yang",
+        "Yao Mu"
+      ],
+      "summary": "Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). However, rising success rates on a repeatedly practiced task can reflect narrow trajectory memorization rather than generalizable competence. To separate transferable capability growth from single-task overfitting, we introduce RoboRSIBench, a benchmark and evaluation framework for embodied RSI. Built on continuous simulation environments, RoboRSIBench comprises 30 dynamic, time-critical, and mobile manipulation tasks across kitchen, biological laboratory, and supermarket domains, organized into a three-tier skill-dependency directed acyclic graph (DAG) with fine-grained physical verification. Under a two-stage Playground-Exam protocol, agents allocate a 6,000-control-step practice budget with graded reset feedback, freeze updated experience as versioned snapshots, and undergo isolated single-attempt evaluation. By contrasting Zero-Shot, Direct Practice, and DAG Transfer across two representative RSI agents -- EmbodiedEvo and RPent -- RoboRSIBench reveals when autonomous practice produces reusable skills versus brittle specialization. Project page: https://scalelab-evolve.github.io/roborsibench.github.io."
+    },
+    {
+      "title": "BoRSI: Brain-Oriented Recursive Self-Improvement for Agents",
+      "url": "http://arxiv.org/abs/2612.24958v1",
+      "published": "2026-12-15T17:38:39Z",
+      "authors": [
+        "Yanjing Yang",
+        "Lyuye Zhang",
+        "Shi Yan",
+        "Wenbo Guo",
+        "Bohan Liu",
+        "Chenxing Zhong",
+        "Yang Liu",
+        "He Zhang"
+      ],
+      "summary": "Self-improvement enables general-purpose agents to accumulate capabilities and adapt to new tasks. Yet task-specific learning can overfit feedback and interfere with prior knowledge, limiting memory generalization. To address this problem, we design BoRSI (Brain-oriented Recursive Self-Improvement), a cognitive agent motivated by complementary learning systems and sleep-related memory consolidation. Rapid hippocampal encoding and integration into cortical knowledge motivate preserving individual evidence while consolidating shared relations. BoRSI organizes this process through episodic, long-term, and working memory. Within long-term memory, Abstraction links diagnosed episodes into generalizable experience anchors with explicit roles, relations, and applicability boundaries. Reverse Grounding binds these roles to current entities and reconstructs task-specific Chain-of-Thought Action. Independent verification updates the evidence supporting or restricting subsequent reuse. This architecture couples experience consolidation with action reconstruction throughout self-improvement. BoRSI achieves leading performance across three standard benchmarks and one long-horizon software-engineering benchmark, resolving 83.93% of held-out DeepSWE tasks and completing 94.64% of AppWorld computer-use tasks. The results support experience reuse through this brain-inspired organization of agent memory."
+    },
+    {
+      "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
+      "url": "http://arxiv.org/abs/2612.24235v1",
+      "published": "2026-12-15T11:04:56Z",
+      "authors": [
+        "Mu Huang",
+        "Yubin Hu",
+        "Liangjun Xing",
+        "Kerui Ren",
+        "Tao Lu",
+        "Bo Dai",
+        "Yinghao Xu"
+      ],
+      "summary": "Recent agentic manipulation systems pair pretrained robot policies with vision-language models (VLMs) for high-level planning and failure recovery. However, even with accurate planning, execution remains bottlenecked by imprecise action proposals causing irreversible failures beyond post-hoc intervention. In this work, we propose ARISE (Action Rehearsal with Iterative Stage-wise Evolution), in which a VLM inspects each proposed tool-center-point (TCP) trajectory before execution. Using images and on-demand 3D point queries, the VLM assesses the trajectory's expected physical consequences and decides whether to execute it unchanged or revise it. To guide rehearsal, we organize natural-language instructions into a stage-structured skill tree that shares physical stage modules across tasks, specifying what to check, how to revise proposed motions, and when each stage is complete. ARISE automatically builds and evolves this tree from logged rollouts via offline recursive self-improvement (RSI), attributing failures to their causal stages, consolidating recurring corrections into shared modules, and selectively validating revisions before retaining them. After three RSI rounds, ARISE improves frozen $\u03c0_{0.5}$ on RoboTwin 2.0 Hard to 94.2% (+17.4 pp) and InternW0-$\u0394$ on RoboDojo to 58.1% (+34.1 pp), while maintaining a skill tree with only 42% of the words in equivalent flat per-task prompts. The evolved skill tree also transfers zero-shot to unseen action sources, lifting LingBot-VLA2 to 96.0% on RoboTwin and even a frontier VLM (GPT-6.2) from 3/10 under direct control to 10/10 when rehearsing its own action proposals on a physical Franka FR3."
+    },
+    {
+      "title": "KernelRank: Benchmarking LLM Kernel Optimization for RSI Infrastructure across GPU, PPU, and NPU",
+      "url": "http://arxiv.org/abs/2612.24105v1",
+      "published": "2026-12-15T09:43:57Z",
+      "authors": [
+        "Yuheng Si",
+        "Jiacheng Lu",
+        "Lingyi Du",
+        "Linye Lyu",
+        "Haoji Liu",
+        "Yuyue Huang",
+        "Weicheng Fang",
+        "Liangyu Wang",
+        "Kun Zhan",
+        "Nanfei Ye",
+        "Yu Liu",
+        "Cheng Zhuo",
+        "Xunzhao Yin",
+        "Yu Li"
+      ],
+      "summary": "As AI workloads demand more computation, accelerating operators that account for a substantial share of runtime can reduce overall latency. Large language models (LLMs) can use hardware feedback to iteratively refine kernel implementations and adapt them to different accelerators. However, existing benchmarks provide limited insight into how effectively LLMs optimize performance-critical operators across diverse hardware platforms under a common evaluation protocol. We introduce KernelRank, a comprehensive benchmark for evaluating how LLMs optimize kernels through recursive self-improvement (RSI). Hotspot-20 covers 20 kernel optimization tasks from language, image, and video workloads with 114 test cases. We evaluate eight LLMs on an NVIDIA GPU, Zhenwu 810E, and Ascend 950PR, with 80 counted candidate evaluations per search trajectory. For each search with a valid candidate, we independently retest the fastest eligible implementation against device-local PyTorch eager. Our results reveal substantial differences in optimization difficulty across platforms, with models facing the greatest challenges on Ascend. On all three platforms, operators from language models in Hotspot-20 achieve greater average latency savings than those from image and video models. Across devices, the largest gains come early in the search. On Ascend, Model A leads at both 1M and 7M reported tokens per task, while Model N leads after 80 candidate evaluations. Model N also tops the cross-platform leaderboard with 57.83 points out of 100. Model A achieves a comparable overall speedup at about 40% of Model N's estimated API cost. These findings highlight the importance of evaluating both the performance gains and the resources required to achieve them across hardware platforms."
+    },
+    {
+      "title": "FoamRSI: Dual-level Harness Evolution for Agentic CFD Simulation in OpenFOAM",
+      "url": "http://arxiv.org/abs/2612.23954v1",
+      "published": "2026-12-15T07:53:00Z",
+      "authors": [
+        "Haobin Li",
+        "Zhichao Huang",
+        "Liang Jiang",
+        "Zhenyu Huang",
+        "Mouxing Yang",
+        "Xi Peng"
+      ],
+      "summary": "Computational Fluid Dynamics (CFD) simulations are central to numerous industrial applications, yet involve complex workflows that demand substantial domain expertise. To lower this barrier, large language models (LLMs) equipped with general harnesses, e.g., Claude Code and Codex, have emerged as a promising paradigm. However, the lack of CFD-oriented knowledge and the complexity of CFD procedures limit the direct extension of existing general harnesses to CFD scenarios. As a remedy, we study a practical yet less-explored research problem, i.e., adapting general harnesses to CFD scenarios through recursive self-improvement (RSI), which continuously accumulates CFD-oriented knowledge from practical execution and thus facilitates resolution of CFD tasks. To this end, we reveal two core observations in CFD scenarios: i) domain and software knowledge provide complementary guidance for task success; ii) execution trajectories share recurring and error-prone operation sequences. Motivated by this, we propose a novel recursive self-improvement method, dubbed FoamRSI. Specifically, FoamRSI first distills domain and software knowledge from reference cases through hierarchical skill induction. After that, a dual-level recursive evolution mechanism exploits execution experience to simultaneously refine skills and develop reusable tools through iterative reflection and consolidation. Extensive experiments demonstrate that FoamRSI outperforms existing general-purpose and specialized harnesses across different LLMs."
+    },
+    {
+      "title": "RuleZero: Rule-First Self-Play for Visual Reasoning",
+      "url": "http://arxiv.org/abs/2612.23921v1",
+      "published": "2026-12-15T07:29:33Z",
+      "authors": [
+        "Yuan Zhang",
+        "Junwen Pan",
+        "Qizhe Zhang",
+        "Tao Huang",
+        "Jinchang Xu",
+        "Kuan Cheng",
+        "Wen Zhou",
+        "Shanghang Zhang"
+      ],
+      "summary": "Self-play has emerged as a key paradigm for large language models to achieve recursive self-improvement through self-generated reasoning tasks. However, existing self-play methods for vision-language models rely on external image collections or pseudo-labels. The reliance on pre-collected images inherently constrains the scope of generated tasks, while majority-voted pseudo-labels restrict the model's learning to collective consensus, ultimately bottlenecking its improvement potential. In this work, we present RuleZero, a Rule-first Self-Improvement framework that enables VLMs to boost their reasoning capabilities via verified labels, requiring zero pre-collected visual data or human intervention. Specifically, RuleZero employs three co-evolving roles initialized from a single base VLM: a Proposer that plans task rules, a Synthesizer that programmatically renders rule-governed visual tasks (e.g., grid transformations) with code-verified golden labels, and a Solver that resolves challenges through multimodal reasoning. Furthermore, the rule-first formulation enables Modality Mirror Views: information-equivalent textual and visual encodings of the same task. Based on these views, we introduce a Visual Bridging Reward that prioritizes instances solvable through textual descriptions but challenging when presented visually, reducing reliance on modality-specific shortcuts. Finally, the three roles are trained using Group Relative Policy Optimization, with visual bridging rewards for the Proposer and Synthesizer and correctness rewards for the Solver. Experiments show that RuleZero achieves substantial gains in spatial intelligence, mathematics, and code with absolute zero data, demonstrating generalization beyond its self-generated visual reasoning tasks."
+    },
+    {
+      "title": "RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement",
+      "url": "http://arxiv.org/abs/2612.23623v1",
+      "published": "2026-12-15T02:55:24Z",
+      "authors": [
+        "Kaizhi Xu",
+        "Xiaohan Wang",
+        "Yuliang Zhang",
+        "Yunzhe Liu",
+        "Miao Su",
+        "Jinyan Su",
+        "Guijia Zhang",
+        "Chad Shi",
+        "Jiabin Tang"
+      ],
+      "summary": "Foundation-model agents are increasingly evaluated on long-horizon research and engineering tasks in which they must build, measure, and revise candidate solutions over hours of execution, a core ingredient of recursive self-improvement (RSI). Existing benchmarks each cover only one part of this capability and differ in software environments, hardware, budgets, and metrics, preventing direct comparison across models. We introduce RSI-Index, a living, versioned evaluation index powered by Novix-Infra, the execution infrastructure of our autonomous research platform Novix. Novix-Infra runs heterogeneous CPU and GPU task packages concurrently via composable runtime overlays and grades frozen submissions in isolated containers separate from the research workspace. Its inaugural release, RSI-Index v1.0.0, aggregates 104 long-horizon tasks from 13 benchmarks across five categories onto a difficulty-weighted 0-100 scale. Across 728 runs evaluating seven frontier models, we find that: (1) Opus 5.5 (60.89) and Sonnet 5.5 (60.75) lead a weighting-stable ranking that still masks 30-50 point divergences across individual benchmarks; (2) larger time and reasoning-effort budgets bring limited mean gains yet alter which model leads; and (3) isolated verification eliminates observed reference-answer leakage while research trajectories reveal methodological differences hidden behind tied final scores. Together, RSI-Index and Novix-Infra provide an open, continuously maintained benchmark and execution backbone for measuring frontier RSI capabilities as models and tasks evolve."
+    },
+    {
+      "title": "FalseLead: Auditing Research Records for Reliable AI Self-Improvement",
+      "url": "http://arxiv.org/abs/2612.23467v1",
+      "published": "2026-12-14T23:55:22Z",
+      "authors": [
+        "Xingdi Yuan",
+        "Chang Su",
+        "Zigeng Xu",
+        "Raphael Tang",
+        "Hyunwoo Lee",
+        "Adam Vawda",
+        "Emine Yilmaz",
+        "Zhengyan Shi",
+        "Yao Lu"
+      ],
+      "summary": "Imagine a recursive self-improvement (RSI) system that uses the records of its past experiments to decide what to try next. If those records contain incorrect or unsupported conclusions, the system may pursue unpromising ideas or abandon useful ones. Because these records can grow faster than people can check them, the system needs to be able to check its conclusions against the experimental evidence. We introduce FALSELEAD, a benchmark that evaluates this ability using experimental records from a real language model training project. Domain experts used AI agents to run and document experiments, then consulted these records to decide what to try next. Each of the 33 tasks presents the records as they stood at a particular point in the project. The agent must identify misleading claims and support each finding with evidence available at that time. Among the six systems in our main comparison, Claude Opus 5.5 in Claude Code scores highest, finding an average of 38.9% of the reference problems per run. It also misses nearly two thirds of the errors that the research team later corrected, even though the earlier records contain enough evidence to identify each one. Across the full benchmark, recall rises to 53.7% when we combine Opus's three runs per task, and to 84.6% when we combine all 18 runs from the six systems. Current models still miss many errors in a single audit, but the high combined recall suggests that their complementary findings could provide supervision for training more thorough auditors."
+    },
     {
       "title": "Evaluating Recursive Self-Improvement for Agent Token Efficiency",
       "url": "http://arxiv.org/abs/2612.22689v1",
@@ -211,7 +351,7 @@
     },
     {
       "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
-      "url": "http://arxiv.org/abs/2612.18668v2",
+      "url": "http://arxiv.org/abs/2612.18668v3",
       "published": "2026-12-11T15:17:25Z",
       "authors": [
         " Thinker Team",
@@ -220,6 +360,7 @@
         "Wenhao Li",
         "Chen Liao",
         "Daqin Luo",
+        "Zihao Mao",
         "Baiyu Pan",
         "Xiao Ren",
         "Jiyuan Wang",
@@ -387,114 +528,6 @@
         "XiaoGuang Ma"
       ],
       "summary": "Embodied recursive self-improvement (RSI) endows robots with the capacity to progressively refine manipulation skills through real-world physical interaction, representing a cornerstone toward general-purpose embodied intelligence. Yet existing embodied RSI frameworks largely remain simulation-bound: they fail to realize closed-loop RSI when transferred onto uncalibrated real-world robots. This paper presents LoopROS, a deployable RSI framework built upon a constraints-as-policy principle for embodied robot. With In-Context Learning-Based Logical Constraints, the LoopROS parses real-world demonstrations, to guide segment selection, outcome assessment, and experience reuse. With Segmentwise Trajectory Tuning (STT)-based physical constraints, global trajectory editing error induced by accumulated disturbances during complex real-robot deployment can be greatly mitigated. The LoopROS achieves an 80.33% success rate and a mean score of 83.88, ranking No. 1 in RoboDojo benchmark. To the best of our knowledge, the LoopROS also provides one of the earliest RSI demonstrations on real robots, elucidating its great potential as a backbone embodied RSI."
-    },
-    {
-      "title": "FleetRSI: Scaling Recursive Self-Improvement for LLM Serving via Agent-GPU Disaggregation",
-      "url": "http://arxiv.org/abs/2612.16214v1",
-      "published": "2026-12-10T06:36:18Z",
-      "authors": [
-        "Yifei Liu",
-        "Junbin Pan",
-        "Juntong Wu",
-        "Junyi Chen",
-        "Haiyuan Zhao",
-        "Xiaoxu Chen",
-        "Weihang Chen"
-      ],
-      "summary": "Recursive self-improvement (RSI) enables LLM agents to automatically optimize LLM serving engines across kernels, schedulers, and parallel topologies, unlocking substantial throughput and latency gains. However, existing RSI frameworks fail to scale this optimization: serial loops advance one round at a time, statically bound parallel agents leave GPUs idle during LLM decision bubbles, and stateless accelerator pools trigger frequent engine restarts across heterogeneous serving configurations. Consequently, tuning a single deployment stretches into multi-day cycles with severely underutilized GPUs, failing to keep pace with rapid model and workload releases. We present FleetRSI, the first disaggregated RSI system that separates agent exploration from GPU execution to achieve two-sided scaling across both agent concurrency and GPU capacity. To scale orthogonal exploration without centralized dispatch bottlenecks, FleetRSI decouples trunk-level macro planning from snapshot-pinned local optimization, steering concurrent agents along distinct directions without disruptive mid-flight resynchronization. To overcome serial trunk verification, FleetRSI speculatively validates queued candidates along a gain-ranked, load-adaptive prefix chain, accelerating verified, monotonic trunk evolution without stalling the GPU pool. To prevent frequent engine restarts across mixed requests, FleetRSI models GPU groups as stateful entities -- bare GPUs or resident engines -- with affinity batching, maximizing warm engine reuse as cluster capacity scales. Evaluated on production LLM serving workloads scaling up to 128 agents and 64 GPUs, FleetRSI sustains up to 86% GPU pool occupancy, scales verified evaluation throughput by up to 55x, and reaches target serving throughput 1.58x faster than statically bound multi-agent RSI while outperforming stock SGLang by 35.9% within one hour."
-    },
-    {
-      "title": "SwiftReboot: Fast LLM Inference Engine Restart through Fine-Grained Resource Reuse",
-      "url": "http://arxiv.org/abs/2612.16000v2",
-      "published": "2026-12-10T02:12:11Z",
-      "authors": [
-        "Yichen Wang",
-        "Yuetao Jiang",
-        "Bin Liang",
-        "Zijie Zhou",
-        "Hao Yin",
-        "Junping Zhao"
-      ],
-      "summary": "Emerging workflows such as recursive self-improvement are driving increasingly frequent restarts of large language model (LLM) serving engines, making initialization a recurring performance bottleneck. Existing techniques accelerate initialization or offer reuse confined to specific configurations or resources. At the root of these limitations is an architectural mismatch: resources are tied to the lifetime of the engine, even though reconfiguration affect only a subset of them. We present SwiftReboot, a system for fast and flexible LLM serving engine restarts through fine-grained resource reuse. By virtualizing resource interfaces, SwiftReboot externalizes resource ownership, allowing resources to outlive individual engine processes. SwiftReboot manages resources independently according to their attribute-level dependencies, selectively reusing, repairing, and rebuilding them under reconfiguration. Through layered residency, SwiftReboot preserves data and live execution resources and reuses compilation and tuning results. A pre-initialized standby process further reduces host-side overhead during restart. Integrated with SGLang, SwiftReboot achieves up to 7.1-8.3$\\times$ restart speedup, and 6.8-8.3$\\times$ sooner first token response under reconfiguration compared with the best baseline, without compromising serving performance and correctness."
-    },
-    {
-      "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
-      "url": "http://arxiv.org/abs/2612.15369v1",
-      "published": "2026-12-09T17:46:54Z",
-      "authors": [
-        "Di Zhu",
-        "Zihan Chen",
-        "Lei Nico Zheng"
-      ],
-      "summary": "Recursive collective intelligence (RCI) is the collective counterpart of recursive self-improvement: a group of large language model (LLM) agents is trained on its own verified discussions, generation after generation, and its accuracy on tasks with distributed information rises without answer labels. We ask what such a multi-agent system learns. We rebuild the RCI chain of He et al. (2026) with a 4B model and low-rank adapters on one consumer GPU, run four generations in two independent lineages, and write group accuracy as a sum over the number of private facts available to an agent. The distribution of available facts measures sharing, accuracy at a given number of facts measures reasoning, and 7,326 runs let us measure both. (1) Sharing improves in every generation: the share of runs with every private fact stated rises from 0 to about 0.86, while accuracy reaches 0.80 after one generation and gains only 0.03 in the next three. (2) Reasoning does not move: on HiddenBench an agent with every fact available is right 0.84 to 0.89 of the time in every generation, and one curve per lineage reproduces the accuracy of all eight trained models within 0.03. With that curve fixed, accuracy under RCI is bounded by 0.86 to 0.87, below the 0.92 of one agent given every fact. (3) One generation of RCI is worth two extra copies of every fact, and a model of transmission and integration predicts accuracy at each level of redundancy: training makes facts arrive, and an arrived fact is used about four times in five. (4) Recursion needs the group's latest output: continuing on the untrained model's output loses sharing and costs 0.10 to 0.14 in accuracy at the third generation. On hidden-profile tasks, RCI removes a communication failure and leaves the reasoning of the members where it was: the recursion compounds the behaviour that its check rewards, and the base model's reasoning caps accuracy."
-    },
-    {
-      "title": "HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses",
-      "url": "http://arxiv.org/abs/2612.15249v1",
-      "published": "2026-12-09T16:27:07Z",
-      "authors": [
-        "Jiakang Yu",
-        "Yun Chen",
-        "Jian Yang",
-        "Pinyan Lu",
-        "Guanhua Chen"
-      ],
-      "summary": "Recursive self-improvement allows agents to automate part of harness design by revising the software that governs how they act. Testing candidate edits across tasks requires repeated model calls and environment interactions. A world model could reduce this cost by predicting edit effects before execution. Yet one-step scores can undervalue edits that enable later gains, and a fixed model may lose accuracy as state and edit distributions shift. We introduce HarnessWorld, which models harness edits as state transitions and jointly predicts agent behavior and task performance. During multi-step lookahead, HarnessWorld proposes follow-up edits from predicted successor states and ranks paths by a weighted average of predicted task scores. It evaluates only the first edit of the highest-scoring path on real tasks and updates its World Model online using observed transitions from accepted and rejected edits. Compared with exhaustive evaluation, HarnessWorld achieves higher overall Task Goal Completion on AppWorld and a higher overall Mean Final Score on ScienceWorld. It reduces scored task executions by over 60% on each benchmark and end-to-end GPU hours by 44.2% on AppWorld and 42.9% on ScienceWorld."
-    },
-    {
-      "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
-      "url": "http://arxiv.org/abs/2612.15230v1",
-      "published": "2026-12-09T16:17:22Z",
-      "authors": [
-        "Xikai Liu",
-        "Chunyang Li",
-        "Yingxin Li",
-        "Kaiyu Jiang",
-        "Bin Wen",
-        "Tingting Gao"
-      ],
-      "summary": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and editing: silent retrieval failures and noisy judge scores undermine verification, coupled layers without a causal ordering complicate failure attribution, and long, noisy execution trajectories make edit effects difficult to predict. We introduce SearchEvo, comprising two components: (1) a seven-layer decomposition that separates three Locked Evaluation Layers (sandbox, zero-cache gateway, and judge) from four causally ordered Evolvable Execution Layers (retrieval tools, evidence memory, loop control, and research planning); and (2) an evolution loop restricted to practice tasks that performs bottom-up diagnosis from judge-independent execution signals, applies ledger-guided single-layer edits, and filters candidates via a three-state acceptance gate. We evaluate SearchEvo on DRACO, ResearchRubrics, BrowseComp, and WideSearch using frozen DeepSeek-V4.1-Flash-1017, Qwen3.8-27B, and Qwen3.5-9B backbones. SearchEvo outperforms six external harnesses across model scales, improving DRACO scores by up to 10.1 points over the strongest external baseline, reducing tool calls by a factor of up to 6.9, and lowering end-to-end cost by up to 57%. Under uncapped evolution, DeepSeek-V4.1-Flash-1017 reaches 82.4 on ResearchRubrics and 88.3% accuracy on the full BrowseComp benchmark. These gains also generalize to unseen tasks. Harnesses evolved solely on the DRACO practice set transfer unchanged to ResearchRubrics, yielding zero-shot gains of up to 15.9 points."
-    },
-    {
-      "title": "Recursive Self-Improvement of Large Language Models: A Meta-Analysis",
-      "url": "http://arxiv.org/abs/2612.14864v1",
-      "published": "2026-12-09T12:10:15Z",
-      "authors": [
-        "Eduardo C. Garrido-Merchan"
-      ],
-      "summary": "Large language models are increasingly trained on their own outputs: a model samples solutions, a scoring rule selects among them, and the model is trained on the selection, often over several rounds. Studies of such loops report gains on their own models, benchmarks and numbers of rounds, so the size, variability and correlates of the change remain unknown. We present a systematic review and meta-analysis of weight-updating recursive self-improvement on verifiable mathematical and programming benchmarks. We define recursion as a composition of rounds and show, in an idealised model, that one round of filtering shifts the log odds of a correct answer by a constant, which yields reference shapes for trajectories across rounds. Each change is measured as a log odds ratio between the model before and after the loop on the same items, with an asymptotic variance derived under item-level pairing. From 3,452 unique search records, a frame of 134 records whose abstracts name a verifiable benchmark was screened in duplicate (k = 0.81). Full-text extraction with a blind duplicate check yielded 720 outcome series from 55 studies. Multi-round loops raise the log odds of a correct answer by 0.35 (95% CI 0.24 to 0.45), single rounds by 0.18 and online reinforcement-learning loops by 0.63, and every prediction interval includes losses. Only the type of loop survives correction for multiple testing, as an exploratory moderator. At equal round count single-round and multi-round loops do not differ, so the difference reflects additional rounds. On series reporting three rounds the increments shrink, consistent with recursion limited by the coverage of the base model, and the mean trajectory shows no acceleration. Few studies report compute-matched controls, so how much of the measured gain is new capability remains open."
-    },
-    {
-      "title": "Preserving Task Principles in Recursive Self-Play",
-      "url": "http://arxiv.org/abs/2612.14114v1",
-      "published": "2026-12-09T00:15:44Z",
-      "authors": [
-        "Runsheng Yu",
-        "Shuxin Zhuang",
-        "Zhuoyang Song",
-        "Yanchen Deng",
-        "Tao Li"
-      ],
-      "summary": "Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving curricula, without explicitly accounting for continued adherence to the principles governing valid reasoning and behavior. Models can improve overall task performance while becoming less reliable at following task principles they previously followed, a phenomenon we call principle forgetting. We operationalize adherence to these principles as Constraint Fidelity, covering Protocol, Grounding, and Representation. We propose Retention-Guided Self-Play (RGSP), a framework in which a Questioner generates reference tasks, a verification step validates candidate task-response pairs, and only tasks solvable by the current Solver are admitted into a dynamically refreshed reference bank. RGSP combines reference negative log-likelihood (NLL) with gradient projection to constrain learning updates that conflict with retained references. We evaluate RGSP on API-Bank, ZebraLogic, MATH, and DeepMath using Qwen and Gemma models. Results show improvements over Skill Self-Play across the evaluated domains. RGSP gains 4.61 percentage points on Qwen API-Bank and improves call-stage protocol adherence on BFCL. These findings highlight the importance of accounting for principle adherence alongside capability acquisition in recursive self-improvement."
-    },
-    {
-      "title": "CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation",
-      "url": "http://arxiv.org/abs/2612.13474v1",
-      "published": "2026-12-08T16:33:14Z",
-      "authors": [
-        "Hangtian Hu",
-        "Zhekai Wang",
-        "Hongcheng Wang",
-        "Yan Shen",
-        "Shutian Zheng",
-        "Jiafeng Xu",
-        "Xiaoqi Li",
-        "Nuowei Han",
-        "Shui Jie",
-        "Ruihai Wu",
-        "Hao Dong"
-      ],
-      "summary": "Pretrained vision-language-action (VLA) policies often fail to recover once compounding errors push them into out-of-distribution states. DAgger addresses this distribution shift through expert interventions, but online human takeover is hard to scale. Replacing humans with agentic teachers in simulation raises two challenges. Unlike a human expert, an imperfect teacher makes mistakes during recovery and struggles to adapt across failures with static knowledge. Meanwhile, when the teacher takes over the rest of the episode, its programmatic trajectories diverge from the student's pretrained distribution, and fine-tuning on them degrades prior skills. We introduce CoEvoDAgger, an agentic DAgger framework that addresses both challenges in a single loop, co-evolving the teacher and a standalone student without online human supervision. Because recovery involves trial and error, CoEvoDAgger builds a reversible exploration tree where the teacher tries repairs, fails, and backtracks. Contrasting successful and failed branches from the same simulator snapshot turns these errors into reusable skills and code. To minimize intervention and distribution mismatch, the same tree alternates takeover with reversible handback, returning control to the student once a local failure is fixed and stepping in again only at new failures. Successfully recovered trajectories then update the student through agentic, retention-aware fine-tuning. On RoboCasa365, continual teacher evolution achieves higher correction success on transfer tasks at lower API cost than a static teacher, and the standalone pi0.5 student improves out-of-distribution success on eight target tasks while preserving retention-task performance. In real-world drawer and bowl-stacking tasks trained through digital twins, the CoEvoDAgger policy improves end-to-end drawer success and grasp success over a co-trained policy without DAgger."
     }
   ]
 }
