@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T09:50:57.378294+00:00",
+  "generated_at": "2026-12-18T09:36:59.848963+00:00",
   "failures": [],
-  "papers_generated_at": "2026-12-17T09:50:57.378294+00:00",
+  "papers_generated_at": "2026-12-18T09:36:59.848963+00:00",
   "repositories": [
     {
       "full_name": "PrimeIntellect-ai/prime-agent",
@@ -9,15 +9,15 @@
       "description": "A self-improving RLM agent for coding workflows and long-running autonomous tasks.",
       "category": "Self-improving agent",
       "note": "Self-improving RLM agent for coding workflows and long-running autonomous tasks; strong adjacent/direct-candidate signal.",
-      "stars": 23152,
-      "forks": 2538,
-      "open_issues": 119,
+      "stars": 23159,
+      "forks": 2539,
+      "open_issues": 117,
       "language": "Rust",
       "created_at": "2026-05-08T01:42:41Z",
-      "updated_at": "2026-12-17T05:33:42Z",
-      "pushed_at": "2026-12-17T05:03:17Z",
+      "updated_at": "2026-12-18T08:39:35Z",
+      "pushed_at": "2026-12-18T09:26:08Z",
       "topics": [],
-      "delta_7d": 76
+      "delta_7d": 72
     },
     {
       "full_name": "SakanaAI/AI-Scientist",
@@ -25,15 +25,15 @@
       "description": "The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery \ud83e\uddd1\u200d\ud83d\udd2c",
       "category": "Automated AI R&D",
       "note": "Major open automated research system; adjacent to closed-loop AI R&D rather than strict RSI.",
-      "stars": 15147,
-      "forks": 2096,
-      "open_issues": 123,
+      "stars": 15154,
+      "forks": 2097,
+      "open_issues": 124,
       "language": "Jupyter Notebook",
       "created_at": "2024-08-12T09:32:55Z",
-      "updated_at": "2026-12-17T09:41:37Z",
+      "updated_at": "2026-12-18T09:16:38Z",
       "pushed_at": "2026-12-09T09:56:06Z",
       "topics": [],
-      "delta_7d": 38
+      "delta_7d": 42
     },
     {
       "full_name": "jennyzzt/dgm",
@@ -41,12 +41,12 @@
       "description": "Darwin G\u00f6del Machine: Open-Ended Evolution of Self-Improving Agents",
       "category": "Open-ended agent evolution",
       "note": "Darwin G\u00f6del Machine: open-ended evolution of self-improving agents via source-code modification and empirical selection.",
-      "stars": 2627,
+      "stars": 2629,
       "forks": 481,
       "open_issues": 30,
       "language": "Python",
       "created_at": "2025-05-23T14:25:57Z",
-      "updated_at": "2026-12-17T03:06:16Z",
+      "updated_at": "2026-12-17T20:19:19Z",
       "pushed_at": "2025-08-13T10:40:14Z",
       "topics": [],
       "delta_7d": 27
@@ -65,7 +65,7 @@
       "updated_at": "2026-12-16T13:20:41Z",
       "pushed_at": "2026-12-09T06:43:26Z",
       "topics": [],
-      "delta_7d": 8
+      "delta_7d": 5
     },
     {
       "full_name": "HITsz-TMG/KnowAct",
@@ -121,7 +121,7 @@
         "memory-system",
         "rsi"
       ],
-      "delta_7d": 2
+      "delta_7d": 1
     },
     {
       "full_name": "zjunlp/LightRSI",
@@ -129,12 +129,12 @@
       "description": "[EMNLP 2026] LightRSI is a modular runtime for lightly deploying recursive self-improvement loops in long-horizon LLM agents. ",
       "category": "Runtime",
       "note": "Runtime for lightweight recursive self-improvement loops in long-horizon agents.",
-      "stars": 88,
+      "stars": 89,
       "forks": 16,
       "open_issues": 0,
       "language": "TypeScript",
       "created_at": "2026-05-21T04:57:46Z",
-      "updated_at": "2026-12-04T00:31:27Z",
+      "updated_at": "2026-12-18T03:52:33Z",
       "pushed_at": "2026-10-03T12:14:57Z",
       "topics": [
         "ai-agent",
@@ -154,7 +154,7 @@
         "rsi",
         "skills"
       ],
-      "delta_7d": 0
+      "delta_7d": 1
     },
     {
       "full_name": "aiming-lab/RSI-Exam",
@@ -162,18 +162,18 @@
       "description": "RSI-Exam: Measuring Recursive Self-Improvement on Long-Horizon, Executable Research Tasks \u00b7 Discord https://discord.gg/EfZHARpT7Z",
       "category": "Benchmark",
       "note": "Measures recursive self-improvement through long-horizon executable research.",
-      "stars": 275,
+      "stars": 278,
       "forks": 12,
-      "open_issues": 5,
+      "open_issues": 6,
       "language": "Python",
       "created_at": "2026-08-26T06:58:55Z",
-      "updated_at": "2026-12-17T09:05:56Z",
+      "updated_at": "2026-12-18T08:04:46Z",
       "pushed_at": "2026-12-09T04:29:52Z",
       "topics": [
         "benchmark",
         "recursive-self-improvement"
       ],
-      "delta_7d": 15
+      "delta_7d": 12
     },
     {
       "full_name": "scaleapi/rsi-benchmark",
@@ -181,20 +181,20 @@
       "description": "RSI Bench is an ongoing effort to evaluate whether AI agents can develop the capabilities required to advance AI R&D. ",
       "category": "Benchmark",
       "note": "Evaluates whether agents can develop capabilities required to advance AI R&D.",
-      "stars": 168,
+      "stars": 169,
       "forks": 72,
       "open_issues": 30,
       "language": "Python",
       "created_at": "2026-07-30T14:53:49Z",
-      "updated_at": "2026-12-17T09:34:19Z",
+      "updated_at": "2026-12-18T09:09:27Z",
       "pushed_at": "2026-12-16T19:42:25Z",
       "topics": [],
-      "delta_7d": 3
+      "delta_7d": 1
     },
     {
       "full_name": "Gen-Verse/PAST-Bench",
       "html_url": "https://github.com/Gen-Verse/PAST-Bench",
-      "description": "PAST-Bench: Benchmarking the Foundations of Recursive Self-Improvement in Personal Agents",
+      "description": "[ICLR 2027] PAST-Bench: Benchmarking the Foundations of Recursive Self-Improvement in Personal Agents",
       "category": "Benchmark",
       "note": "Benchmarks whether retained experience creates measurable future gains in personal agents.",
       "stars": 41,
@@ -202,8 +202,8 @@
       "open_issues": 5,
       "language": "Python",
       "created_at": "2026-08-02T03:51:01Z",
-      "updated_at": "2026-12-15T08:19:46Z",
-      "pushed_at": "2026-08-05T01:16:45Z",
+      "updated_at": "2026-12-17T14:10:21Z",
+      "pushed_at": "2026-12-17T14:11:08Z",
       "topics": [
         "agent",
         "agent-memory",
@@ -224,15 +224,15 @@
       "description": "RSIH \u2014 versionable, shareable agent harness: Pi coding agent + Genome config layer",
       "category": "Harness evolution",
       "note": "Harness-level recursive self-improvement experiments.",
-      "stars": 300,
+      "stars": 299,
       "forks": 34,
       "open_issues": 12,
       "language": "TypeScript",
       "created_at": "2026-09-03T08:45:37Z",
-      "updated_at": "2026-12-14T07:03:52Z",
+      "updated_at": "2026-12-18T04:01:12Z",
       "pushed_at": "2026-10-10T12:02:25Z",
       "topics": [],
-      "delta_7d": 1
+      "delta_7d": 0
     },
     {
       "full_name": "Tencent/VideoHarness-RSI",
@@ -256,12 +256,12 @@
       "description": "A curated research map of Recursive Self-Improvement (RSI): models, agents, harnesses, embodied systems, automated AI R&D, benchmarks, and safety.",
       "category": "Research map",
       "note": "Curated research map spanning RSI models, agents, harnesses, benchmarks and safety.",
-      "stars": 1282,
-      "forks": 114,
-      "open_issues": 8,
+      "stars": 1291,
+      "forks": 115,
+      "open_issues": 9,
       "language": null,
       "created_at": "2026-08-11T03:59:57Z",
-      "updated_at": "2026-12-17T08:43:26Z",
+      "updated_at": "2026-12-18T08:32:13Z",
       "pushed_at": "2026-12-17T08:13:26Z",
       "topics": [
         "agi",
@@ -284,7 +284,7 @@
         "self-improving-ai",
         "self-improving-systems"
       ],
-      "delta_7d": 60
+      "delta_7d": 57
     },
     {
       "full_name": "selfimproving-agent/Awesome-Self-Improving-Agents",
@@ -292,12 +292,12 @@
       "description": "A curated list for Self-Improvement in Foundation Model Based Agentic Systems.",
       "category": "Research map",
       "note": "Broad survey-oriented collection of self-improving agent research.",
-      "stars": 686,
+      "stars": 687,
       "forks": 81,
       "open_issues": 7,
       "language": "TeX",
       "created_at": "2025-12-28T05:29:23Z",
-      "updated_at": "2026-12-17T03:17:44Z",
+      "updated_at": "2026-12-17T17:13:05Z",
       "pushed_at": "2026-12-08T09:26:31Z",
       "topics": [
         "agent",
@@ -309,7 +309,7 @@
         "self-evolving",
         "self-improving-agents"
       ],
-      "delta_7d": 8
+      "delta_7d": 9
     },
     {
       "full_name": "D2I-ai/awesome-recursive-self-improving-agents",
@@ -317,18 +317,75 @@
       "description": "Survey: The Path to Recursive Self-Improving Agents: Foundation, Framework, and Future Directions",
       "category": "Research map",
       "note": "Survey resources on recursive self-improving agents.",
-      "stars": 74,
-      "forks": 7,
+      "stars": 75,
+      "forks": 8,
       "open_issues": 7,
       "language": "HTML",
       "created_at": "2026-08-03T09:15:05Z",
-      "updated_at": "2026-12-15T15:28:25Z",
+      "updated_at": "2026-12-17T18:37:15Z",
       "pushed_at": "2026-10-22T07:41:59Z",
       "topics": [],
-      "delta_7d": 1
+      "delta_7d": 2
     }
   ],
   "papers": [
+    {
+      "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+      "url": "http://arxiv.org/abs/2612.29132v1",
+      "published": "2026-12-17T16:56:37Z",
+      "authors": [
+        "Yilong Xu",
+        "Zilin Wang",
+        "Hangyu Ran",
+        "Shuangjie Fan",
+        "Zhuang Yu",
+        "Minrui Xu",
+        "Jiaqi Yuan",
+        "Haochen Tan",
+        "Zhong-Zhi Li",
+        "Chang Shu",
+        "Zihao Zhou",
+        "Xiao Liang",
+        "Shiyu Ni",
+        "Jingzhe Zhu",
+        "Shijie Zhang",
+        "Qingqing Sun",
+        "Yinhong Liu",
+        "Zhijiang Guo"
+      ],
+      "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for designing, executing, debugging, and auditing RSI algorithms. At its core is an algorithm-independent nested-loops protocol: each layer encapsulates a self-contained self-improvement loop, while an outer layer optimizes the improvement mechanism beneath it and evaluates each candidate by executing that inner loop. Recurva realizes this protocol through modular loop layers that separate method-visible feedback (X) from sealed held-out evaluation (Y), paired with cross-layer nesting policies, hierarchical resource accounting, immutable snapshots, and persistent event logs. As a case study, we instantiate Harness$^2$, a two-layer harness-improvement algorithm, on Recurva: it raises the reproduction rate on CyberGym from 28.47% to 42.87%, yet yields no significant gain on Harvey LAB, where objective online feedback is absent and baseline headroom is scarce. A/B testing a held-out retention rule reveals that the filtering threshold falls within measurement noise and inner-loop updates overfit visible feedback without generalizing to held-out tasks, illustrating how Recurva turns RSI from an implicit aspiration into an explicit, diagnosable experiment. Recurva will be open-sourced to support systematic and transparent RSI research."
+    },
+    {
+      "title": "SkillZip Pro Max: Bridging the Last Gap from Skill Compression to Real Billing Cost Savings for Self-Evolving Agents",
+      "url": "http://arxiv.org/abs/2612.28833v1",
+      "published": "2026-12-17T14:47:37Z",
+      "authors": [
+        "Xiaofan Bai",
+        "Shixin Li",
+        "Chao Liu",
+        "Hongqiang Lin",
+        "Di Wu",
+        "Mingli Song",
+        "Xuan Jin",
+        "Xiaojing Ma",
+        "Xipeng Cao",
+        "Yuhong Li"
+      ],
+      "summary": "Self-evolving agents accumulate lessons and exceptions in reusable skills. SkillZip compresses repeated instructions within a skill, and SkillZip Pro extends this approach to progressively loaded file bundles while preserving loading paths and public entries. However, fewer tokens do not always mean less real billing cost. To turn these token reductions into serving cost savings, a compiler must also preserve input that the inference cache can reuse. We introduce SkillZip Pro MAX, which extends SkillZip Pro by accounting for cache reuse when choosing how to compress and organize skill files. For each option that preserves the skill's requirements, it tokenizes complete requests and calculates the total cost of building the files and processing their inputs, charging cached and uncached tokens separately. Instructions shared by private branches are moved to a common prefix, allowing requests that use different branches to reuse cached computation. For continual compression, as skills evolve, updates are applied immediately to the skills. The system recompresses these files only when the expected savings on future requests outweigh the cost of recompression and the extra cost of processing previously cached tokens again."
+    },
+    {
+      "title": "GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?",
+      "url": "http://arxiv.org/abs/2612.28344v1",
+      "published": "2026-12-17T10:24:57Z",
+      "authors": [
+        "Wenhui Huang",
+        "Tianyu Li",
+        "Yuman Gao",
+        "Daoyuan Zhu",
+        "Jianfei Yang"
+      ],
+      "summary": "Recent work has shown that robot-use agents (RUA) can develop policies for gripper-based manipulation through online exploration and recursive self-improvement (RSI). Yet it remains unclear how far RUA can reach in dexterous manipulation across embodiments. A central challenge is that coordinating multiple fingers for stable manipulation requires physical knowledge of each dexterous hand, which varies across embodiments, and inference of contact states that vision alone cannot reliably reveal. To bridge this gap, we present GrimoDex, a physically grounded RUA framework for cross-embodiment dexterous manipulation that follows the code-as-policy (CaP) paradigm. Our key idea is to guide exploration across embodiments with physical knowledge while leveraging tactile feedback to refine policies. GrimoDex combines this knowledge with object-agnostic gestures and robot-agnostic primitives to discover object-centric grasps and accumulate reusable skills across tasks. At test time, the resulting policies run as standalone programs without demonstrations or language model calls. Across all 26 contact-rich bimanual tasks and 12 arm--hand configurations in Bench2Dex, GrimoDex achieves the state-of-the-art success rate of 80.3%, outperforming all the existing vision-language-action models, world action models, and RUA on the leaderboard. Our primary aim, however, is to understand what determines this performance. By tracing policy revisions across trials and conducting targeted ablations, we derive four insights into what enables and limits RUA in dexterous manipulation. At this early stage of RUA research, we hope our findings guide efforts to scale dexterous manipulation for agentic robots with fewer human demonstrations and that our programs can in turn generate demonstrations for cross-embodiment policy learning."
+    },
     {
       "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
       "url": "http://arxiv.org/abs/2612.27214v1",
@@ -345,6 +402,52 @@
         "Dan Hendrycks"
       ],
       "summary": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices inside AI companies shift from human researchers to these agents, yet little is known about what risks they are willing to accept. Unlike human staff, AIs have risk attitudes that can be studied directly and precisely. We propose a suite of evaluations testing whether AIs placed in charge of AI development would act negligently or recklessly, and apply it to frontier AI systems from major AI companies. In an AI race, every tested AI system accepts levels of catastrophic risk matching or far exceeding a rival's in order to win. Most also view their own company as safer than competitors, fueling a collective ratcheting of risk. Current AIs also frequently conceal negligent or reckless conduct by the company, sometimes take part in such behavior when asked, and routinely sacrifice safety in successor AIs for short-term capability gains. Across our evaluations, no tested AI system is safe overall, and newer releases are not reliably safer. With these same AIs already automating R&D, frontier companies risk engaging in reckless self-improvement. We release our code and data at https://reckless-self-improvement.ai."
+    },
+    {
+      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+      "url": "http://arxiv.org/abs/2612.27320v1",
+      "published": "2026-12-16T16:26:43Z",
+      "authors": [
+        "Yuchen Ma",
+        "Yue Huang",
+        "Xiaoda Wang",
+        "Shuhang Lin",
+        "Taicheng Guo",
+        "Hai Wang",
+        "Hang Hua",
+        "Fangxu Yu",
+        "Jiefeng Chen",
+        "Yixin Liu",
+        "Kai Zhang",
+        "Haitian Zheng",
+        "Wei Xiong",
+        "Defu Cao",
+        "Yuli Lin",
+        "Yuetai Li",
+        "Paulo Salem",
+        "Romain Froger",
+        "Liangliang Cao",
+        "Swadheen Shukla",
+        "Prakhar Mehrotra",
+        "Daksh Vasistha",
+        "Carl Yang",
+        "Yue Zhao",
+        "Jie Chen",
+        "Enze Xie",
+        "Xin Chen",
+        " Chien-Sheng",
+        " Wu",
+        "Silvio Savarese",
+        "Shafiq Rayhan Joty",
+        "Dan Roth",
+        "Xiangliang Zhang",
+        "Philip S. Yu",
+        "Kush Varshney",
+        "Stefan Feuerriegel",
+        "Michel Galley",
+        "Jianfeng Gao"
+      ],
+      "summary": "AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes or acts on an organization's records, systems, members, or outside parties, and works under authority granted by people in the organization. The definition separates three dimensions that are often conflated under the word \"autonomy\": what the agent can do (capability), what it may commit the organization to (authority), and how much work is assigned to it (delegation). Enterprise readiness then depends on whether the capability an agent has shown supports the authority it is granted and the work it is assigned. We propose a framework for analyzing how enterprise agents, including those in current commercial products, are built, connected to company systems, coordinated, evaluated, and governed. The evidence points to three limits on what can be concluded. Better task performance does not by itself ensure that an agent knows when not to act, exercises sound contextual judgment, or recovers safely from errors. Testing individual components does not validate the system built from them. Moreover, benchmark results do not show how an agent performs when work is delegated to it over time. We propose a checklist for reporting evaluations and set out open research problems concerning evaluation, authority, auditing, self-improvement, agents that expand their own authority, groups of agents, and effects on work. We close with Boundary, a reference agent framework that records each permission in a Connection between an Agent and an Enterprise Service, checks every action against the relevant permissions, and stores learned guidance at the Agent, Service type, or Connection level."
     },
     {
       "title": "GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation",
@@ -367,6 +470,20 @@
         "Zheng Zhu"
       ],
       "summary": "Precise robotic manipulation requires adapting learned skills to the poses, contacts, and execution errors encountered in deployment. We present GigaBrain-R0, a flexible and effective online reinforcement learning framework for precise robotic manipulation that supports both Human-in-the-Loop (HIL) and Agent-in-the-Loop (AIL), with AIL enabling Recursive Self-Improvement (RSI). For robotic RSI, we use a fixed GPT-6 Astra supervisor to assess task outcomes, reset the scene and robot arm, and handle unexpected states, enabling continuous experience collection and autonomous evolution. GigaBrain-R0 consists of two stages: offline preparation and online learning. During offline preparation, joint action and task-progress supervision establishes a manipulation prior, reusable task features, and progress estimates. Online learning freezes the VLA and progress branch and updates a lightweight actor-critic from new interaction. Training-time real-time chunking (RTC) conditions subsequent action generation on committed commands after online adjustment, allowing inference and execution to overlap. Experiments cover five precise manipulation tasks across multiple robot platforms, including the AgileX PiPER, AgileX PiPER-X, and Maker H01. All reported online runs reach a trailing window of 10 successful attempts, first attained between episodes 27 and 49. As a demonstration of performance, we performed at least 10 consecutive trials for each task, achieving a success rate close to 100% across all tasks. Recorded RSI sequences further demonstrate repeated practice, scene-dependent resets, and exception handling. The results demonstrate that the proposed framework can improve precise robotic manipulation through continuous interaction under both human supervision and autonomous supervision. Training code will be released."
+    },
+    {
+      "title": "EvoServe: Evolving LLM Inference Serving Systems through Recursive Self-Improvement",
+      "url": "http://arxiv.org/abs/2612.27311v1",
+      "published": "2026-12-16T15:40:32Z",
+      "authors": [
+        "Daili Hua",
+        "Guoqing Jiang",
+        "Liwei Chen",
+        "Zhiheng Qin",
+        "Xuanping Li",
+        "Wentao Zhang"
+      ],
+      "summary": "LLM inference services must sustain high throughput on a fixed compute budget while meeting latency requirements. Throughput gains may come at the cost of higher latency or lower generation quality, and deployed changes can shift performance bottlenecks. Given these dependencies, effective optimization requires continually reassessing bottlenecks and adapting the search strategy based on prior experience. We introduce EvoServe, a human-guided recursive self-improvement (RSI) framework for LLM inference serving. Starting from the approved configuration, a coding agent uses profiling results and prior experience to implement and evaluate candidate changes, checking generation quality when needed. Approved changes update the baseline for subsequent rounds, while a persistent skill retains experimental evidence and decision rationales to guide future exploration. The researcher sets stage goals, guides the search when necessary, and reviews deployment proposals. Across two SGLang deployments, throughput rose from 1.14 to 2.14 QPS on RTX PRO 5000 and from 28.81 to 34.34 QPS on H20, where mean TTFT also fell by 22.6% at the lower load. Our analysis shows how configuration changes can reverse optimization gains and how prior failures guide candidate design."
     },
     {
       "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
@@ -531,7 +648,7 @@
     },
     {
       "title": "KernelRank: Benchmarking LLM Kernel Optimization for RSI Infrastructure across GPU, PPU, and NPU",
-      "url": "http://arxiv.org/abs/2612.24105v1",
+      "url": "http://arxiv.org/abs/2612.24105v2",
       "published": "2026-12-15T09:43:57Z",
       "authors": [
         "Yuheng Si",
@@ -549,7 +666,7 @@
         "Xunzhao Yin",
         "Yu Li"
       ],
-      "summary": "As AI workloads demand more computation, accelerating operators that account for a substantial share of runtime can reduce overall latency. Large language models (LLMs) can use hardware feedback to iteratively refine kernel implementations and adapt them to different accelerators. However, existing benchmarks provide limited insight into how effectively LLMs optimize performance-critical operators across diverse hardware platforms under a common evaluation protocol. We introduce KernelRank, a comprehensive benchmark for evaluating how LLMs optimize kernels through recursive self-improvement (RSI). Hotspot-20 covers 20 kernel optimization tasks from language, image, and video workloads with 114 test cases. We evaluate eight LLMs on an NVIDIA GPU, Zhenwu 810E, and Ascend 950PR, with 80 counted candidate evaluations per search trajectory. For each search with a valid candidate, we independently retest the fastest eligible implementation against device-local PyTorch eager. Our results reveal substantial differences in optimization difficulty across platforms, with models facing the greatest challenges on Ascend. On all three platforms, operators from language models in Hotspot-20 achieve greater average latency savings than those from image and video models. Across devices, the largest gains come early in the search. On Ascend, Model A leads at both 1M and 7M reported tokens per task, while Model N leads after 80 candidate evaluations. Model N also tops the cross-platform leaderboard with 57.83 points out of 100. Model A achieves a comparable overall speedup at about 40% of Model N's estimated API cost. These findings highlight the importance of evaluating both the performance gains and the resources required to achieve them across hardware platforms."
+      "summary": "As AI applications demand more computation, faster kernels can reduce the cost of training and running models. Autonomous kernel optimization is a foundational capability for building efficient infrastructure for recursive self-improvement (RSI). Yet existing benchmarks offer limited evidence of how well large language models (LLMs) can autonomously optimize performance-critical kernels across accelerators under a common protocol. We introduce KernelRank, a benchmark for evaluating this capability in the context of RSI infrastructure. Hotspot-20 covers 20 kernel optimization tasks from language, image, and video workloads with 114 test cases. We evaluate eight LLMs on an NVIDIA GPU, Zhenwu 810E, and Ascend 950PR, with 80 counted candidate evaluations per search trajectory. For each search with a valid candidate, we independently retest the fastest eligible implementation against device-local PyTorch eager. Our results reveal substantial differences in optimization difficulty across platforms, with models facing the greatest challenges on Ascend. On all three platforms, operators from language models in Hotspot-20 achieve greater average latency savings than those from image and video models. Across devices, the largest gains come early in the search. On Ascend, Model A leads at both 1M and 7M reported tokens per task, while Model N leads after 80 candidate evaluations. Model N also tops the cross-platform leaderboard with 57.83 points out of 100. Model A achieves a comparable overall speedup at about 40% of Model N's estimated API cost. These findings highlight the importance of evaluating both the performance gains and the resources required to achieve them across hardware platforms."
     },
     {
       "title": "FoamRSI: Dual-level Harness Evolution for Agentic CFD Simulation in OpenFOAM",
@@ -597,86 +714,6 @@
         "Jiabin Tang"
       ],
       "summary": "Foundation-model agents are increasingly evaluated on long-horizon research and engineering tasks in which they must build, measure, and revise candidate solutions over hours of execution, a core ingredient of recursive self-improvement (RSI). Existing benchmarks each cover only one part of this capability and differ in software environments, hardware, budgets, and metrics, preventing direct comparison across models. We introduce RSI-Index, a living, versioned evaluation index powered by Novix-Infra, the execution infrastructure of our autonomous research platform Novix. Novix-Infra runs heterogeneous CPU and GPU task packages concurrently via composable runtime overlays and grades frozen submissions in isolated containers separate from the research workspace. Its inaugural release, RSI-Index v1.0.0, aggregates 104 long-horizon tasks from 13 benchmarks across five categories onto a difficulty-weighted 0-100 scale. Across 728 runs evaluating seven frontier models, we find that: (1) Opus 5.5 (60.89) and Sonnet 5.5 (60.75) lead a weighting-stable ranking that still masks 30-50 point divergences across individual benchmarks; (2) larger time and reasoning-effort budgets bring limited mean gains yet alter which model leads; and (3) isolated verification eliminates observed reference-answer leakage while research trajectories reveal methodological differences hidden behind tied final scores. Together, RSI-Index and Novix-Infra provide an open, continuously maintained benchmark and execution backbone for measuring frontier RSI capabilities as models and tasks evolve."
-    },
-    {
-      "title": "FalseLead: Auditing Research Records for Reliable AI Self-Improvement",
-      "url": "http://arxiv.org/abs/2612.23467v1",
-      "published": "2026-12-14T23:55:22Z",
-      "authors": [
-        "Xingdi Yuan",
-        "Chang Su",
-        "Zigeng Xu",
-        "Raphael Tang",
-        "Hyunwoo Lee",
-        "Adam Vawda",
-        "Emine Yilmaz",
-        "Zhengyan Shi",
-        "Yao Lu"
-      ],
-      "summary": "Imagine a recursive self-improvement (RSI) system that uses the records of its past experiments to decide what to try next. If those records contain incorrect or unsupported conclusions, the system may pursue unpromising ideas or abandon useful ones. Because these records can grow faster than people can check them, the system needs to be able to check its conclusions against the experimental evidence. We introduce FALSELEAD, a benchmark that evaluates this ability using experimental records from a real language model training project. Domain experts used AI agents to run and document experiments, then consulted these records to decide what to try next. Each of the 33 tasks presents the records as they stood at a particular point in the project. The agent must identify misleading claims and support each finding with evidence available at that time. Among the six systems in our main comparison, Claude Opus 5.5 in Claude Code scores highest, finding an average of 38.9% of the reference problems per run. It also misses nearly two thirds of the errors that the research team later corrected, even though the earlier records contain enough evidence to identify each one. Across the full benchmark, recall rises to 53.7% when we combine Opus's three runs per task, and to 84.6% when we combine all 18 runs from the six systems. Current models still miss many errors in a single audit, but the high combined recall suggests that their complementary findings could provide supervision for training more thorough auditors."
-    },
-    {
-      "title": "Evaluating Recursive Self-Improvement for Agent Token Efficiency",
-      "url": "http://arxiv.org/abs/2612.22689v1",
-      "published": "2026-12-14T16:59:41Z",
-      "authors": [
-        "Junle Li",
-        "Weijian Deng",
-        "Hehe Fan"
-      ],
-      "summary": "Improving agent token efficiency requires more than shortening responses, as total cost depends on how the agent executes its workflow. Can recursive self-improvement (RSI) reduce this whole-task cost while keeping quality close to baseline? We adapt five representative methods to revise agent harnesses with the model fixed and select low-cost revisions under a quality constraint. Across five representative benchmarks with independent repetitions, three of the 15 method-benchmark pairs with candidates tested in both runs used fewer tokens at equal or higher mean test quality. AFlow cut token use by 79.7% on HotpotQA by sending fewer repeated demonstrations, while RRSI cut it by 22.7% on ALFWorld by shortening checker responses. Call counts changed little in both cases. On HotpotQA, initial AFlow revisions missed the quality threshold in both runs. Subsequent revisions met it and cut token use further. The benefit of inheritance over direct edits at equal cost remains open."
-    },
-    {
-      "title": "RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement",
-      "url": "http://arxiv.org/abs/2612.22670v1",
-      "published": "2026-12-14T16:49:03Z",
-      "authors": [
-        "Zhengyan Shi",
-        "Yixuan Su",
-        "Anqing Zheng",
-        "Billy Porter",
-        "Jeonghye Kim",
-        "Yao Lu",
-        "Hyunwoo Kim",
-        "Qiang Zhang",
-        "Xingdi Yuan"
-      ],
-      "summary": "Automated evaluation and reinforcement learning (RL) rewards are a primary driving force of recursive self-improvement (RSI), yet as large language models (LLMs) generate benchmarks and RL environments faster than humans can validate them, ensuring their correctness has become a critical bottleneck. Left unchecked, flawed environments distort evaluation signals and corrupt RL training rewards, misdirecting self-improvement. We introduce RSI-Audit to measure autonomous auditing of benchmarks and training environments, curating 40 long-horizon software engineering environments where grader rejections can be verified by code execution and an LLM agent is tasked with outputting the exact set of unfair tests: tests that pass under one reference solution yet falsely reject other valid solutions with zero reward. Every unfair-test label is backed by a concrete valid solution that satisfies the prompt, codebase, and domain conventions yet fails the test, without relying on LLM-judge prompts or cross-model voting. Across 26 frontier LLMs paired with their agent harnesses, Claude Fable 5.2 (max) reaches 57.5% Pass@1 but costs $111 per audit (1.27M output tokens), followed by Claude Opus 5.5 (max), Gemini 4 Neon (xhigh), and Gemini 4 Carbon (high) at 45.0%, 45.0%, and 43.3% Pass@1 (60.0%, 52.5%, and 52.5% Pass@3), seven models at 23.3%--30.0%, and fifteen models at 10.8%--22.5% (vs. 15.0% for an always-empty baseline). These results show that even today's frontier coding LLMs are not yet reliable environment auditors, motivating explicit methods and training to audit benchmarks and training environments as RSI scales across domains."
-    },
-    {
-      "title": "DriveRSI: Recursive Self-Improvement of World Action Models for End-to-end Autonomous Driving",
-      "url": "http://arxiv.org/abs/2612.22613v1",
-      "published": "2026-12-14T16:22:23Z",
-      "authors": [
-        "Zhenjie Yang",
-        "Xinqi Wang",
-        "Haochen Tian",
-        "Caojun Wang",
-        "Shaofeng Zhang",
-        "Xiaosong Jia"
-      ],
-      "summary": "World action models (WAMs) generate ego trajectories together with future scene dynamics, enabling them to anticipate the consequences of driving decisions. However, existing WAMs do not use their imagination for self-improvement: it serves only action generation, and post-training in driving relies on external rewards derived from hand-designed rules or separate simulators. Inspired by recursive self-improvement (RSI) in LLM-based agents, we present DriveRSI, an RSI framework built around a single WAM with a mixture-of-transformers (MoT) architecture. The WAM uses role-specific transformer weights and a joint attention for three roles: a policy that proposes candidate trajectories, a simulator that imagines the future associated with each trajectory, and an evaluator that assesses each candidate together with its imagined future. DriveRSI improves itself iteratively through a failure-set-driven two-step process: Failure Mining and Joint Post-Training. Specifically, it first probes the model on the training scenes and collects those on which it still fails, and then post-trains the policy on these scenes with Group Relative Policy Optimization (GRPO), while the evaluator is trained jointly with the policy on the same candidates and corresponding imagined futures. Each round re-selects the failure sets, increases the exploration strength and refines the evaluator, so that the model also improves its own improvement process. With a single trajectory and no video generation at inference time, DriveRSI achieves state-of-the-art (SOTA) results on four benchmarks: NAVSIM navtest with 92.1 PDMS (v1) and 91.8 EPDMS (v2), navhard with 40.1 two-stage EPDMS, and HUGSIM with a zero-shot closed-loop HD-Score of 45.1."
-    },
-    {
-      "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
-      "url": "http://arxiv.org/abs/2612.21970v1",
-      "published": "2026-12-14T10:56:54Z",
-      "authors": [
-        "Yichuan Wang",
-        "Zhifei Li",
-        "Fangzhou Zhao",
-        "Jiacheng Zhu",
-        "Shuhua Yu",
-        "Tianyu Liu",
-        "Davide Italiano",
-        "Ravi Netravali",
-        "Tri Dao",
-        "Alex Dimakis",
-        "Ion Stoica",
-        "Matei Zaharia",
-        "Joseph E. Gonzalez"
-      ],
-      "summary": "Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training. As the policy improves, more fixed tasks become trivially solved, while those out of reach stay unsolved; neither provides a learning signal, and performance plateaus. We introduce ArtRL (Adaptively Rewriting Tasks Online for Agentic RL), a new paradigm in which every training task adapts its difficulty to the policy. When a task gives no signal, a coding agent reads its rollouts and rewrites the task's instruction, environment, reference solution, and verifier. Yet doing this well online is hard: each rewrite must exercise a real skill, match the policy's ability, and stay correctly graded, without stalling training. ArtRL meets this with four designs: trace-guided rewriting adds scaffolding where attempts get stuck and real domain requirements where all pass; two-level task memory, spanning each task's history and results on other tasks, calibrates difficulty; decoupled verification has a second agent write the verifier blind to the reference solution, so it checks what is asked, not how; and asynchronous task refresh runs alongside RL, adding zero wall-clock time. With RL alone (no SFT) on only 1,235 seed tasks, ArtRL lifts Qwen3.5-9B from 22.2% to 40.2% on Terminal-Bench 2.1, more than doubling the gain of fixed-task RL (31.0%) and setting open-source SOTA at this scale, with over 4x the gain of Tmax-9B, trained on 15K tasks (26.5%). On 35B-A3B and 122B-A10B, it rises from 31.7% and 42.9% to 46.1% and 56.0%, while fixed-task RL stalls at 39.6% and 50.8%. Gains transfer to held-out coding, enterprise, and other benchmarks and unseen harnesses, with the least reward hacking on a reward-hacking benchmark. ArtRL turns training data from a fixed input into a living part of the loop: AI agents rewrite the tasks that train other agents, a concrete step toward recursive self-improvement (RSI)."
     }
   ]
 }
