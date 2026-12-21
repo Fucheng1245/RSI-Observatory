@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T09:23:22.468622+00:00",
+  "generated_at": "2026-12-21T10:35:15.250862+00:00",
   "repositories": [
     {
       "full_name": "PrimeIntellect-ai/prime-agent",
@@ -7,15 +7,15 @@
       "description": "A self-improving RLM agent for coding workflows and long-running autonomous tasks.",
       "category": "Self-improving agent",
       "note": "Self-improving RLM agent for coding workflows and long-running autonomous tasks; strong adjacent/direct-candidate signal.",
-      "stars": 23222,
-      "forks": 2547,
-      "open_issues": 120,
+      "stars": 23258,
+      "forks": 2549,
+      "open_issues": 130,
       "language": "Rust",
       "created_at": "2026-05-08T01:42:41Z",
-      "updated_at": "2026-12-20T07:01:24Z",
-      "pushed_at": "2026-12-20T00:02:13Z",
+      "updated_at": "2026-12-21T10:06:29Z",
+      "pushed_at": "2026-12-21T07:20:57Z",
       "topics": [],
-      "delta_7d": 115
+      "delta_7d": 132
     },
     {
       "full_name": "SakanaAI/AI-Scientist",
@@ -23,15 +23,15 @@
       "description": "The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery \ud83e\uddd1\u200d\ud83d\udd2c",
       "category": "Automated AI R&D",
       "note": "Major open automated research system; adjacent to closed-loop AI R&D rather than strict RSI.",
-      "stars": 15157,
+      "stars": 15162,
       "forks": 2097,
       "open_issues": 124,
       "language": "Jupyter Notebook",
       "created_at": "2024-08-12T09:32:55Z",
-      "updated_at": "2026-12-19T21:29:44Z",
+      "updated_at": "2026-12-21T09:37:14Z",
       "pushed_at": "2026-12-09T09:56:06Z",
       "topics": [],
-      "delta_7d": 39
+      "delta_7d": 37
     },
     {
       "full_name": "jennyzzt/dgm",
@@ -39,15 +39,15 @@
       "description": "Darwin G\u00f6del Machine: Open-Ended Evolution of Self-Improving Agents",
       "category": "Open-ended agent evolution",
       "note": "Darwin G\u00f6del Machine: open-ended evolution of self-improving agents via source-code modification and empirical selection.",
-      "stars": 2630,
+      "stars": 2636,
       "forks": 482,
       "open_issues": 30,
       "language": "Python",
       "created_at": "2025-05-23T14:25:57Z",
-      "updated_at": "2026-12-19T06:55:07Z",
+      "updated_at": "2026-12-21T09:41:53Z",
       "pushed_at": "2025-08-13T10:40:14Z",
       "topics": [],
-      "delta_7d": 20
+      "delta_7d": 17
     },
     {
       "full_name": "FrontisAI/OpenRSI",
@@ -55,15 +55,15 @@
       "description": "Executable, measurable, and reproducible AI4AI toward recursive self-improvement. Home of OpenMLE and Frontis-MA1.",
       "category": "Core / AI4AI",
       "note": "Open full-stack AI4AI work toward recursive self-improvement, including OpenMLE and Frontis-MA1.",
-      "stars": 953,
+      "stars": 955,
       "forks": 90,
       "open_issues": 16,
       "language": "Python",
       "created_at": "2026-07-30T17:19:53Z",
-      "updated_at": "2026-12-18T16:53:00Z",
-      "pushed_at": "2026-12-19T04:37:18Z",
+      "updated_at": "2026-12-21T06:51:42Z",
+      "pushed_at": "2026-12-21T07:03:34Z",
       "topics": [],
-      "delta_7d": 5
+      "delta_7d": 6
     },
     {
       "full_name": "HITsz-TMG/KnowAct",
@@ -95,7 +95,7 @@
       "updated_at": "2026-12-16T15:36:31Z",
       "pushed_at": "2025-09-17T22:21:44Z",
       "topics": [],
-      "delta_7d": 4
+      "delta_7d": 3
     },
     {
       "full_name": "Gen-Verse/Recuris",
@@ -103,12 +103,12 @@
       "description": "Recursive Experiential\u2013Working Memory Evolution for Long-Horizon Agent Harnesses",
       "category": "Memory evolution",
       "note": "Recursive experiential-working memory evolution for long-horizon agent harnesses.",
-      "stars": 285,
+      "stars": 286,
       "forks": 33,
       "open_issues": 3,
       "language": "Python",
       "created_at": "2026-08-25T05:33:44Z",
-      "updated_at": "2026-12-17T02:32:12Z",
+      "updated_at": "2026-12-21T02:17:07Z",
       "pushed_at": "2026-08-30T11:55:00Z",
       "topics": [
         "agent-harnesses",
@@ -161,8 +161,8 @@
       "category": "Benchmark",
       "note": "Measures recursive self-improvement through long-horizon executable research.",
       "stars": 281,
-      "forks": 12,
-      "open_issues": 6,
+      "forks": 13,
+      "open_issues": 7,
       "language": "Python",
       "created_at": "2026-08-26T06:58:55Z",
       "updated_at": "2026-12-19T18:27:25Z",
@@ -171,7 +171,7 @@
         "benchmark",
         "recursive-self-improvement"
       ],
-      "delta_7d": 14
+      "delta_7d": 10
     },
     {
       "full_name": "scaleapi/rsi-benchmark",
@@ -179,12 +179,12 @@
       "description": "RSI Bench is an ongoing effort to evaluate whether AI agents can develop the capabilities required to advance AI R&D. ",
       "category": "Benchmark",
       "note": "Evaluates whether agents can develop capabilities required to advance AI R&D.",
-      "stars": 169,
+      "stars": 170,
       "forks": 72,
       "open_issues": 30,
       "language": "Python",
       "created_at": "2026-07-30T14:53:49Z",
-      "updated_at": "2026-12-18T09:09:27Z",
+      "updated_at": "2026-12-21T08:16:33Z",
       "pushed_at": "2026-12-16T19:42:25Z",
       "topics": [],
       "delta_7d": 1
@@ -230,7 +230,7 @@
       "updated_at": "2026-12-18T04:01:12Z",
       "pushed_at": "2026-10-10T12:02:25Z",
       "topics": [],
-      "delta_7d": 0
+      "delta_7d": -1
     },
     {
       "full_name": "Tencent/VideoHarness-RSI",
@@ -254,13 +254,13 @@
       "description": "A curated research map of Recursive Self-Improvement (RSI): models, agents, harnesses, embodied systems, automated AI R&D, benchmarks, and safety.",
       "category": "Research map",
       "note": "Curated research map spanning RSI models, agents, harnesses, benchmarks and safety.",
-      "stars": 1303,
+      "stars": 1316,
       "forks": 117,
-      "open_issues": 8,
+      "open_issues": 11,
       "language": null,
       "created_at": "2026-08-11T03:59:57Z",
-      "updated_at": "2026-12-20T05:17:47Z",
-      "pushed_at": "2026-12-20T09:19:59Z",
+      "updated_at": "2026-12-21T06:52:17Z",
+      "pushed_at": "2026-12-20T09:52:14Z",
       "topics": [
         "agi",
         "ai",
@@ -282,7 +282,7 @@
         "self-improving-ai",
         "self-improving-systems"
       ],
-      "delta_7d": 56
+      "delta_7d": 55
     },
     {
       "full_name": "selfimproving-agent/Awesome-Self-Improving-Agents",
@@ -290,13 +290,13 @@
       "description": "A curated list for Self-Improvement in Foundation Model Based Agentic Systems.",
       "category": "Research map",
       "note": "Broad survey-oriented collection of self-improving agent research.",
-      "stars": 689,
+      "stars": 691,
       "forks": 81,
-      "open_issues": 7,
+      "open_issues": 4,
       "language": "TeX",
       "created_at": "2025-12-28T05:29:23Z",
-      "updated_at": "2026-12-19T22:23:10Z",
-      "pushed_at": "2026-12-08T09:26:31Z",
+      "updated_at": "2026-12-21T02:59:20Z",
+      "pushed_at": "2026-12-21T02:32:55Z",
       "topics": [
         "agent",
         "agent-survey",

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T09:23:22.468622+00:00",
+  "generated_at": "2026-12-21T10:35:15.250862+00:00",
   "failures": [],
-  "papers_generated_at": "2026-12-20T09:23:22.468622+00:00",
+  "papers_generated_at": "2026-12-21T10:35:15.250862+00:00",
   "repositories": [
     {
       "full_name": "PrimeIntellect-ai/prime-agent",
@@ -9,15 +9,15 @@
       "description": "A self-improving RLM agent for coding workflows and long-running autonomous tasks.",
       "category": "Self-improving agent",
       "note": "Self-improving RLM agent for coding workflows and long-running autonomous tasks; strong adjacent/direct-candidate signal.",
-      "stars": 23222,
-      "forks": 2547,
-      "open_issues": 120,
+      "stars": 23258,
+      "forks": 2549,
+      "open_issues": 130,
       "language": "Rust",
       "created_at": "2026-05-08T01:42:41Z",
-      "updated_at": "2026-12-20T07:01:24Z",
-      "pushed_at": "2026-12-20T00:02:13Z",
+      "updated_at": "2026-12-21T10:06:29Z",
+      "pushed_at": "2026-12-21T07:20:57Z",
       "topics": [],
-      "delta_7d": 115
+      "delta_7d": 132
     },
     {
       "full_name": "SakanaAI/AI-Scientist",
@@ -25,15 +25,15 @@
       "description": "The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery \ud83e\uddd1\u200d\ud83d\udd2c",
       "category": "Automated AI R&D",
       "note": "Major open automated research system; adjacent to closed-loop AI R&D rather than strict RSI.",
-      "stars": 15157,
+      "stars": 15162,
       "forks": 2097,
       "open_issues": 124,
       "language": "Jupyter Notebook",
       "created_at": "2024-08-12T09:32:55Z",
-      "updated_at": "2026-12-19T21:29:44Z",
+      "updated_at": "2026-12-21T09:37:14Z",
       "pushed_at": "2026-12-09T09:56:06Z",
       "topics": [],
-      "delta_7d": 39
+      "delta_7d": 37
     },
     {
       "full_name": "jennyzzt/dgm",
@@ -41,15 +41,15 @@
       "description": "Darwin G\u00f6del Machine: Open-Ended Evolution of Self-Improving Agents",
       "category": "Open-ended agent evolution",
       "note": "Darwin G\u00f6del Machine: open-ended evolution of self-improving agents via source-code modification and empirical selection.",
-      "stars": 2630,
+      "stars": 2636,
       "forks": 482,
       "open_issues": 30,
       "language": "Python",
       "created_at": "2025-05-23T14:25:57Z",
-      "updated_at": "2026-12-19T06:55:07Z",
+      "updated_at": "2026-12-21T09:41:53Z",
       "pushed_at": "2025-08-13T10:40:14Z",
       "topics": [],
-      "delta_7d": 20
+      "delta_7d": 17
     },
     {
       "full_name": "FrontisAI/OpenRSI",
@@ -57,15 +57,15 @@
       "description": "Executable, measurable, and reproducible AI4AI toward recursive self-improvement. Home of OpenMLE and Frontis-MA1.",
       "category": "Core / AI4AI",
       "note": "Open full-stack AI4AI work toward recursive self-improvement, including OpenMLE and Frontis-MA1.",
-      "stars": 953,
+      "stars": 955,
       "forks": 90,
       "open_issues": 16,
       "language": "Python",
       "created_at": "2026-07-30T17:19:53Z",
-      "updated_at": "2026-12-18T16:53:00Z",
-      "pushed_at": "2026-12-19T04:37:18Z",
+      "updated_at": "2026-12-21T06:51:42Z",
+      "pushed_at": "2026-12-21T07:03:34Z",
       "topics": [],
-      "delta_7d": 5
+      "delta_7d": 6
     },
     {
       "full_name": "HITsz-TMG/KnowAct",
@@ -97,7 +97,7 @@
       "updated_at": "2026-12-16T15:36:31Z",
       "pushed_at": "2025-09-17T22:21:44Z",
       "topics": [],
-      "delta_7d": 4
+      "delta_7d": 3
     },
     {
       "full_name": "Gen-Verse/Recuris",
@@ -105,12 +105,12 @@
       "description": "Recursive Experiential\u2013Working Memory Evolution for Long-Horizon Agent Harnesses",
       "category": "Memory evolution",
       "note": "Recursive experiential-working memory evolution for long-horizon agent harnesses.",
-      "stars": 285,
+      "stars": 286,
       "forks": 33,
       "open_issues": 3,
       "language": "Python",
       "created_at": "2026-08-25T05:33:44Z",
-      "updated_at": "2026-12-17T02:32:12Z",
+      "updated_at": "2026-12-21T02:17:07Z",
       "pushed_at": "2026-08-30T11:55:00Z",
       "topics": [
         "agent-harnesses",
@@ -163,8 +163,8 @@
       "category": "Benchmark",
       "note": "Measures recursive self-improvement through long-horizon executable research.",
       "stars": 281,
-      "forks": 12,
-      "open_issues": 6,
+      "forks": 13,
+      "open_issues": 7,
       "language": "Python",
       "created_at": "2026-08-26T06:58:55Z",
       "updated_at": "2026-12-19T18:27:25Z",
@@ -173,7 +173,7 @@
         "benchmark",
         "recursive-self-improvement"
       ],
-      "delta_7d": 14
+      "delta_7d": 10
     },
     {
       "full_name": "scaleapi/rsi-benchmark",
@@ -181,12 +181,12 @@
       "description": "RSI Bench is an ongoing effort to evaluate whether AI agents can develop the capabilities required to advance AI R&D. ",
       "category": "Benchmark",
       "note": "Evaluates whether agents can develop capabilities required to advance AI R&D.",
-      "stars": 169,
+      "stars": 170,
       "forks": 72,
       "open_issues": 30,
       "language": "Python",
       "created_at": "2026-07-30T14:53:49Z",
-      "updated_at": "2026-12-18T09:09:27Z",
+      "updated_at": "2026-12-21T08:16:33Z",
       "pushed_at": "2026-12-16T19:42:25Z",
       "topics": [],
       "delta_7d": 1
@@ -232,7 +232,7 @@
       "updated_at": "2026-12-18T04:01:12Z",
       "pushed_at": "2026-10-10T12:02:25Z",
       "topics": [],
-      "delta_7d": 0
+      "delta_7d": -1
     },
     {
       "full_name": "Tencent/VideoHarness-RSI",
@@ -256,13 +256,13 @@
       "description": "A curated research map of Recursive Self-Improvement (RSI): models, agents, harnesses, embodied systems, automated AI R&D, benchmarks, and safety.",
       "category": "Research map",
       "note": "Curated research map spanning RSI models, agents, harnesses, benchmarks and safety.",
-      "stars": 1303,
+      "stars": 1316,
       "forks": 117,
-      "open_issues": 8,
+      "open_issues": 11,
       "language": null,
       "created_at": "2026-08-11T03:59:57Z",
-      "updated_at": "2026-12-20T05:17:47Z",
-      "pushed_at": "2026-12-20T09:19:59Z",
+      "updated_at": "2026-12-21T06:52:17Z",
+      "pushed_at": "2026-12-20T09:52:14Z",
       "topics": [
         "agi",
         "ai",
@@ -284,7 +284,7 @@
         "self-improving-ai",
         "self-improving-systems"
       ],
-      "delta_7d": 56
+      "delta_7d": 55
     },
     {
       "full_name": "selfimproving-agent/Awesome-Self-Improving-Agents",
@@ -292,13 +292,13 @@
       "description": "A curated list for Self-Improvement in Foundation Model Based Agentic Systems.",
       "category": "Research map",
       "note": "Broad survey-oriented collection of self-improving agent research.",
-      "stars": 689,
+      "stars": 691,
       "forks": 81,
-      "open_issues": 7,
+      "open_issues": 4,
       "language": "TeX",
       "created_at": "2025-12-28T05:29:23Z",
-      "updated_at": "2026-12-19T22:23:10Z",
-      "pushed_at": "2026-12-08T09:26:31Z",
+      "updated_at": "2026-12-21T02:59:20Z",
+      "pushed_at": "2026-12-21T02:32:55Z",
       "topics": [
         "agent",
         "agent-survey",
@@ -329,6 +329,76 @@
     }
   ],
   "papers": [
+    {
+      "title": "Learning Dynamics for Feedback-Aware Recursive Self-Improvement",
+      "url": "http://arxiv.org/abs/2612.30693v1",
+      "published": "2026-12-18T13:14:19Z",
+      "authors": [
+        "Xinrui Chen",
+        "Feihu Che",
+        "Ou Wu",
+        "Yi Du"
+      ],
+      "summary": "Language models can improve by repeatedly generating and learning from verified solutions. In this parameter-level recursive self-improvement (RSI) loop, each updated learner generates the next round's supervision. Budgeted update selection must account for feedback between learners and their material: immediate or shared material evaluation can miss it, while exhaustive evaluation duplicates training. We introduce PRELUDE, which uses learning dynamics to propagate learner and material effects along one shared reference continuation, predict future performance, and continue at most one alternative. We prove first-order ranking reversals with entirely correct solutions and derive error bounds certifying optimal selection in an explicit softmax self-training family. A cost criterion characterizes savings over exhaustive evaluation. At matched total compute budgets across seven mathematical reasoning benchmarks on Qwen3-4B-Base and OLMo-3-7B-Base, PRELUDE-RFT improves cumulative accuracy gain ($\\sum\u0394$) over Iterative RFT by $28.37$ and $21.98$ percentage points, while PRELUDE-GRPO improves $\\sum\u0394$ over GRPO by $34.99$ and $31.28$ percentage points."
+    },
+    {
+      "title": "AlphaResearch: A Self-Evolving Agentic Approach for Alpha Mining and Optimization",
+      "url": "http://arxiv.org/abs/2612.30481v1",
+      "published": "2026-12-18T10:40:28Z",
+      "authors": [
+        "Zhehao Yin",
+        "Yifei Li",
+        "Wencheng Wu",
+        "Yishuo Zhang",
+        "Jie Yan"
+      ],
+      "summary": "Automated alpha mining aims to extract predictive signals from noisy, nonstationary financial data. However, existing frameworks primarily focus on guiding factor search directions while struggling to systematically refine accumulated factor libraries or evolve the mining methodology itself. To address this limitation, we propose AlphaResearch, a self-evolving agentic apapproach that integrates automated factor discovery with feedback-guided factor refinement. The first stage constructs a parent-factor library through hypothesis generation, factor evaluation, trajectory evolution, and knowledge accumulation. The second stage employs Pairwise Factor Feedback Refinement (PFFR), which shifts the focus from factor-level selection toward modification-level feedback. By generating localized modifications of existing factors and evaluating the resulting child factors relative to their parents under a unified protocol, PFFR associates specific modifications with changes in predictive performance. Successful modification patterns and failure experiences are progressively distilled into reusable natural language refinement skills that guide subsequent factor optimization. A validation-based selection mechanism identifies the skill used for final refinement without updating the underlying language model parameters. We evaluate AlphaResearch against 16 baselines on the CSI300, CSI500, and CSI800 stock universes within the Chinese A-share market, considering both predictive quality and downstream strategy performance, where AlphaResearch achieves the best overall performance with annualized returns of 4.87%, 10.96%, and 10.21%, respectively. Ablation studies further confirm that PFFR-driven by pairwise evaluation and experience accumulation -- consistently delivers substantial improvements across all three stock universes."
+    },
+    {
+      "title": "MOFAgent: A Knowledge-Enhanced Self-Evolving Agent for Accelerated Discovery of Metal--Organic Frameworks",
+      "url": "http://arxiv.org/abs/2612.30384v1",
+      "published": "2026-12-18T09:33:41Z",
+      "authors": [
+        "Hao Wang",
+        "Kehua Feng",
+        "Jiyu Cui",
+        "Qiang Zhang",
+        "Keyan Ding",
+        "Huajun Chen"
+      ],
+      "summary": "Metal--organic frameworks (MOFs) have demonstrated strong performance in gas adsorption, storage, and separation. However, their modular construction from diverse metal nodes, organic linkers, and framework topologies gives rise to a vast combinatorial design space, making efficient inverse design challenging. Existing MOF generative models can propose candidate structures, yet they often rely heavily on training distributions, underuse explicit scientific knowledge, and follow one-shot generate-and-screen pipelines that fail to learn from unsuccessful trials. We propose MOFAgent, a knowledge-enhanced self-evolving agent framework for accelerated MOF discovery. MOFAgent integrates MOF knowledge graphs, literature-derived design rules, and historical design experience into an LLM-based planning process, enabling domain-grounded candidate proposal and validation. To improve search under limited proposal budgets, we introduce a self-evolving feedback loop that updates the agent's design strategy from validation results, failure logs, and performance trends. Across three CO$_2$ and H$_2$ adsorption settings, MOFAgent improves the quality and yield of high-performing candidates over task-aligned generative baselines. Budgeted search trajectories show particularly strong performance on the 0.5-bar CO$_2$ and H$_2$ tasks, while the low-pressure CO$_2$ task remains more competitive. Ablations demonstrate that explicit knowledge provides effective search direction, while outcome-conditioned self-evolution sustains improvement as evidence accumulates. Together, these mechanisms enable accelerated, evaluation-efficient discovery of high-performing MOF candidates."
+    },
+    {
+      "title": "CyberStudio: From GPU to PPU -- A Software and Infrastructure Architecture for Physical Intelligence",
+      "url": "http://arxiv.org/abs/2612.30179v1",
+      "published": "2026-12-18T07:03:38Z",
+      "authors": [
+        "Peng Yin",
+        "Hairong Qu",
+        "Hongyu Ma",
+        "Kai Shi",
+        "Shiqi Zhao",
+        "Xin You",
+        "Yangmao Zhang",
+        "Yongsong Yang",
+        "Zhikang Su"
+      ],
+      "summary": "CUDA gave researchers a common way to specify work on a GPU, unlocking predictable scaling laws for digital intelligence. Robotics uses that infrastructure to train models, yet deploying intelligence into factories and laboratories stalls on a deeper bottleneck: generating, verifying, and governing physical evidence. Whereas digital compute runs on uniform silicon, physical intelligence depends on three non-interchangeable sources of reality: human interaction, physics and neural simulation, and robotic execution. We define the Physical Processing Unit (PPU) as the GPU of the physical AI era and the fundamental execution unit of future physical intelligence. CyberStudio turns this abstraction into a programmable software and cluster architecture. Alongside GPU workers inside a Physical Compute Cluster, it unifies Human, Virtual, and Robotic PPUs under one typed workload contract, pairs them with the CyberPhysics measurement plane for simulator auditing and isolated hardware qualification, and grounds the stack in wearable tactile sensing via CyberGlove and tendon-driven dexterity via CyberDex. Taken together, CyberStudio delivers a full-stack closed loop for embodied AI: large-scale multimodal real-world data (egocentric stereo video, 3D body-hand trajectories, IMU, and 200 Hz bilateral tactile streams); CyberScribe for 4D digital twins with contact-grounded annotations and robot references; CyberMimic combining analytical physics and predictive world models for policy training and sim-to-real transfer; and CyberAgent for controlled-variable diagnostics and recursive self-improvement. By lowering the barrier from bespoke million-dollar labs to an open PPU stack, CyberStudio invites researchers, builders, and practitioners everywhere to engage in changing the world."
+    },
+    {
+      "title": "SOCR: Applying CPU and Cluster Scheduling Strategies to Recursive Self-Improvement Workflow",
+      "url": "http://arxiv.org/abs/2612.30126v1",
+      "published": "2026-12-18T06:20:27Z",
+      "authors": [
+        "Yanyu Ren",
+        "Xizheng Wang",
+        "Li Chen",
+        "Dan Li",
+        "Zihan Yan",
+        "Rui Yan"
+      ],
+      "summary": "Recursive self-improvement (RSI) agents improve models and harnesses through repeated rounds of serving, sampling, grading, training, and evaluation. Each round mixes CPU-bound and GPU-bound phases and reuses serving engines across iterations; on shared clusters, multiple agents compete for the same devices. We observe that many resulting scheduling problems echo classic CPU and cluster scheduling: critical-path priority, fair sharing, cache retention, and speculative execution. This report argues that these strategies apply to RSI workflows once an agent's plan is exposed to the scheduler as a graph of fine-grained steps, which we call $\u03bc$Tasks, without restricting how the agent plans or revises its workflow. We build a small demo, SOCR, that applies a few scheduling heuristics to this graph: it favors steps that unlock long chains, leases devices per phase, and tries to keep reusable engine state available. In a small discrete-event simulation of four training tenants on one eight-GPU node, SOCR reduces makespan by 9.7\\% (1.11$\\times$ speedup) and worst-tenant slowdown by 9.7\\% relative to a first-ready baseline with the same phase leases and engine caching."
+    },
     {
       "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
       "url": "http://arxiv.org/abs/2612.29132v1",
@@ -388,7 +458,7 @@
     },
     {
       "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
-      "url": "http://arxiv.org/abs/2612.27214v1",
+      "url": "http://arxiv.org/abs/2612.27214v2",
       "published": "2026-12-16T18:58:06Z",
       "authors": [
         "Mantas Mazeika",
@@ -515,6 +585,15 @@
       "summary": "When a self-evolving forecasting agent proposes a new symbolic rule, the holding-period return labels required to validate it have not yet settled. When should the rule be formally admitted, and how much may it participate during probation? We propose Martingale-CEGAR, decoupling reversible probationary weight from formal structural commitment. Candidates accumulate evidence across interleaved substreams matching the minimum causal settlement lag, latch daily, and commit at five-day decision boundaries. Absolute admission (CalAbs) tests cross-sectional ranking skill; same-stream joint admission (CalIUT) further requires paired rank gain over the parent on the same substream and step. Under explicit conditional-null assumptions on realized effective scores, we bound both online formal-promotion FDR (and time-uniform SupFDR) and the expected true-null shadow weight ratio at any pre-specified time and asset. In historical replays on CSI 300 and CSI 500 constituents, promotions occur in both pools under CalAbs, whereas all four BalancedIUT joint-gating paths record zero promotions. On CSI 500 under CalAbs, CART and LLM proposers promote 18 and 20 nodes over the full trajectory including warmup, achieving formal non-root participation in 393 and 357 of 432 evaluation epochs. The LLM proposer attains a five-day RankIC higher by 0.00092 and a full-sample Net Sharpe ratio lower by 0.0120. Across both pools and three historical windows, all six paired 95% confidence intervals for proposer Net Sharpe differences span zero, as do intervals comparing downstream deep-tail free-boundary exits against the matched no-risk baseline."
     },
     {
+      "title": "Virtual life from first principles and recursive self-improvement: eight virtual organs as case studies",
+      "url": "http://arxiv.org/abs/2612.29735v1",
+      "published": "2026-12-16T05:39:00Z",
+      "authors": [
+        "Wei Wu"
+      ],
+      "summary": "We build eight virtual organs and tissues - cardiomyocyte, hepatocyte, tumour-immune co-culture, gut epithelium, alveolar niche, pancreatic beta-cell, oocyte spindle and neural stem cell - each from a first-principles physical law and each improved by 120 generations of verifier-gated recursive self-improvement (RSI). First principles set the hypothesis space: from charge balance, mass balance, kill/birth flux, paracellular conductance, loop gain, stimulus-secretion coupling, spindle mechanics and gene-regulatory priming we derive dimensionless groups, ratios and thresholds and hand them to the search as candidate interaction genes. RSI acts on a structured twin whose genome is a weight vector plus binary architecture genes: a 5-fold cross-validated verifier on the train+development pool scores every proposal, a verifier-guided sweep tests all inactive candidates each generation, a residual scan proposes terms from fitting residuals, and a held-out paired-bootstrap gate with permutation and leakage probes decides whether an improvement counts. Across 20,000 simulated scenarios and 811 candidate genes (218 from first principles), the eight runs accept 50 gene additions, log 18 milestones and move mean held-out R^2 from 0.726 to 0.806 (0.618-0.953); all eight organs reach Tier A (permutation false-pass rate 0.0, leakage probe clear). The sweep and residual scan add most of the gain in generations 2-7; later generations refine or swap terms while cross-validated and held-out scores track closely (r = 0.996). We read every kept gene back in the language of the law it came from, and trace how fixing a sign-projection bug and moving the verifier inside the loop took the project from two Tier-B organs to eight Tier-A organs. Simulators, logs, results and live dashboard: https://ww20hust.github.io/virtual-organ-atlas/"
+    },
+    {
       "title": "Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos",
       "url": "http://arxiv.org/abs/2612.25745v1",
       "published": "2026-12-16T02:02:16Z",
@@ -614,106 +693,6 @@
         "Qi He"
       ],
       "summary": "Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering a path to automated improvement with less manual engineering. In industrial systems, this improvement must continue as user needs and operating conditions change. Providing high-quality feedback for such ongoing evolution can require costly human review or specialized evaluation infrastructure. A more natural choice is to leverage feedback that is generated through everyday user and system interactions and can reflect the evolving needs and conditions of the deployment environment. Yet these readily available signals are often noisy, e.g., incomplete, inconsistent, or incorrect. Although many RSI methods have demonstrated gains by repeatedly optimizing agents against reliable feedback on fixed task sets, applying the same process to noisy feedback can reward a modification for reproducing an error in the feedback that motivated it, even when it does not help on subsequent tasks. To tackle the challenge of continual improvement from noisy feedback, we introduce RoVeRSI in this work, a ROlling-VErified workflow for Recursive Self-Improvement. RoVeRSI proposes changes from incoming feedback and evaluates their effects on subsequent tasks that did not inform their generation or selection. Evidence accumulated across these tasks guides merging, while continued verification of merged changes supports their retention, revision, or removal. Both learning and verification use the same noisy feedback stream, without requiring a separate source of clean supervision. Experiments on an internal industrial dataset and a public continual-learning benchmark show that \\roversi can evolve incrementally as new batches of noisy feedback arrive, achieving higher held-out performance than the evaluated RSI baselines while preserving most of its clean-feedback gains."
-    },
-    {
-      "title": "BoRSI: Brain-Oriented Recursive Self-Improvement for Agents",
-      "url": "http://arxiv.org/abs/2612.24958v1",
-      "published": "2026-12-15T17:38:39Z",
-      "authors": [
-        "Yanjing Yang",
-        "Lyuye Zhang",
-        "Shi Yan",
-        "Wenbo Guo",
-        "Bohan Liu",
-        "Chenxing Zhong",
-        "Yang Liu",
-        "He Zhang"
-      ],
-      "summary": "Self-improvement enables general-purpose agents to accumulate capabilities and adapt to new tasks. Yet task-specific learning can overfit feedback and interfere with prior knowledge, limiting memory generalization. To address this problem, we design BoRSI (Brain-oriented Recursive Self-Improvement), a cognitive agent motivated by complementary learning systems and sleep-related memory consolidation. Rapid hippocampal encoding and integration into cortical knowledge motivate preserving individual evidence while consolidating shared relations. BoRSI organizes this process through episodic, long-term, and working memory. Within long-term memory, Abstraction links diagnosed episodes into generalizable experience anchors with explicit roles, relations, and applicability boundaries. Reverse Grounding binds these roles to current entities and reconstructs task-specific Chain-of-Thought Action. Independent verification updates the evidence supporting or restricting subsequent reuse. This architecture couples experience consolidation with action reconstruction throughout self-improvement. BoRSI achieves leading performance across three standard benchmarks and one long-horizon software-engineering benchmark, resolving 83.93% of held-out DeepSWE tasks and completing 94.64% of AppWorld computer-use tasks. The results support experience reuse through this brain-inspired organization of agent memory."
-    },
-    {
-      "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
-      "url": "http://arxiv.org/abs/2612.24235v1",
-      "published": "2026-12-15T11:04:56Z",
-      "authors": [
-        "Mu Huang",
-        "Yubin Hu",
-        "Liangjun Xing",
-        "Kerui Ren",
-        "Tao Lu",
-        "Bo Dai",
-        "Yinghao Xu"
-      ],
-      "summary": "Recent agentic manipulation systems pair pretrained robot policies with vision-language models (VLMs) for high-level planning and failure recovery. However, even with accurate planning, execution remains bottlenecked by imprecise action proposals causing irreversible failures beyond post-hoc intervention. In this work, we propose ARISE (Action Rehearsal with Iterative Stage-wise Evolution), in which a VLM inspects each proposed tool-center-point (TCP) trajectory before execution. Using images and on-demand 3D point queries, the VLM assesses the trajectory's expected physical consequences and decides whether to execute it unchanged or revise it. To guide rehearsal, we organize natural-language instructions into a stage-structured skill tree that shares physical stage modules across tasks, specifying what to check, how to revise proposed motions, and when each stage is complete. ARISE automatically builds and evolves this tree from logged rollouts via offline recursive self-improvement (RSI), attributing failures to their causal stages, consolidating recurring corrections into shared modules, and selectively validating revisions before retaining them. After three RSI rounds, ARISE improves frozen $\u03c0_{0.5}$ on RoboTwin 2.0 Hard to 94.2% (+17.4 pp) and InternW0-$\u0394$ on RoboDojo to 58.1% (+34.1 pp), while maintaining a skill tree with only 42% of the words in equivalent flat per-task prompts. The evolved skill tree also transfers zero-shot to unseen action sources, lifting LingBot-VLA2 to 96.0% on RoboTwin and even a frontier VLM (GPT-6.2) from 3/10 under direct control to 10/10 when rehearsing its own action proposals on a physical Franka FR3."
-    },
-    {
-      "title": "KernelRank: Benchmarking LLM Kernel Optimization for RSI Infrastructure across GPU, PPU, and NPU",
-      "url": "http://arxiv.org/abs/2612.24105v2",
-      "published": "2026-12-15T09:43:57Z",
-      "authors": [
-        "Yuheng Si",
-        "Jiacheng Lu",
-        "Lingyi Du",
-        "Linye Lyu",
-        "Haoji Liu",
-        "Yuyue Huang",
-        "Weicheng Fang",
-        "Liangyu Wang",
-        "Kun Zhan",
-        "Nanfei Ye",
-        "Yu Liu",
-        "Cheng Zhuo",
-        "Xunzhao Yin",
-        "Yu Li"
-      ],
-      "summary": "As AI applications demand more computation, faster kernels can reduce the cost of training and running models. Autonomous kernel optimization is a foundational capability for building efficient infrastructure for recursive self-improvement (RSI). Yet existing benchmarks offer limited evidence of how well large language models (LLMs) can autonomously optimize performance-critical kernels across accelerators under a common protocol. We introduce KernelRank, a benchmark for evaluating this capability in the context of RSI infrastructure. Hotspot-20 covers 20 kernel optimization tasks from language, image, and video workloads with 114 test cases. We evaluate eight LLMs on an NVIDIA GPU, Zhenwu 810E, and Ascend 950PR, with 80 counted candidate evaluations per search trajectory. For each search with a valid candidate, we independently retest the fastest eligible implementation against device-local PyTorch eager. Our results reveal substantial differences in optimization difficulty across platforms, with models facing the greatest challenges on Ascend. On all three platforms, operators from language models in Hotspot-20 achieve greater average latency savings than those from image and video models. Across devices, the largest gains come early in the search. On Ascend, Model A leads at both 1M and 7M reported tokens per task, while Model N leads after 80 candidate evaluations. Model N also tops the cross-platform leaderboard with 57.83 points out of 100. Model A achieves a comparable overall speedup at about 40% of Model N's estimated API cost. These findings highlight the importance of evaluating both the performance gains and the resources required to achieve them across hardware platforms."
-    },
-    {
-      "title": "FoamRSI: Dual-level Harness Evolution for Agentic CFD Simulation in OpenFOAM",
-      "url": "http://arxiv.org/abs/2612.23954v1",
-      "published": "2026-12-15T07:53:00Z",
-      "authors": [
-        "Haobin Li",
-        "Zhichao Huang",
-        "Liang Jiang",
-        "Zhenyu Huang",
-        "Mouxing Yang",
-        "Xi Peng"
-      ],
-      "summary": "Computational Fluid Dynamics (CFD) simulations are central to numerous industrial applications, yet involve complex workflows that demand substantial domain expertise. To lower this barrier, large language models (LLMs) equipped with general harnesses, e.g., Claude Code and Codex, have emerged as a promising paradigm. However, the lack of CFD-oriented knowledge and the complexity of CFD procedures limit the direct extension of existing general harnesses to CFD scenarios. As a remedy, we study a practical yet less-explored research problem, i.e., adapting general harnesses to CFD scenarios through recursive self-improvement (RSI), which continuously accumulates CFD-oriented knowledge from practical execution and thus facilitates resolution of CFD tasks. To this end, we reveal two core observations in CFD scenarios: i) domain and software knowledge provide complementary guidance for task success; ii) execution trajectories share recurring and error-prone operation sequences. Motivated by this, we propose a novel recursive self-improvement method, dubbed FoamRSI. Specifically, FoamRSI first distills domain and software knowledge from reference cases through hierarchical skill induction. After that, a dual-level recursive evolution mechanism exploits execution experience to simultaneously refine skills and develop reusable tools through iterative reflection and consolidation. Extensive experiments demonstrate that FoamRSI outperforms existing general-purpose and specialized harnesses across different LLMs."
-    },
-    {
-      "title": "RuleZero: Rule-First Self-Play for Visual Reasoning",
-      "url": "http://arxiv.org/abs/2612.23921v1",
-      "published": "2026-12-15T07:29:33Z",
-      "authors": [
-        "Yuan Zhang",
-        "Junwen Pan",
-        "Qizhe Zhang",
-        "Tao Huang",
-        "Jinchang Xu",
-        "Kuan Cheng",
-        "Wen Zhou",
-        "Shanghang Zhang"
-      ],
-      "summary": "Self-play has emerged as a key paradigm for large language models to achieve recursive self-improvement through self-generated reasoning tasks. However, existing self-play methods for vision-language models rely on external image collections or pseudo-labels. The reliance on pre-collected images inherently constrains the scope of generated tasks, while majority-voted pseudo-labels restrict the model's learning to collective consensus, ultimately bottlenecking its improvement potential. In this work, we present RuleZero, a Rule-first Self-Improvement framework that enables VLMs to boost their reasoning capabilities via verified labels, requiring zero pre-collected visual data or human intervention. Specifically, RuleZero employs three co-evolving roles initialized from a single base VLM: a Proposer that plans task rules, a Synthesizer that programmatically renders rule-governed visual tasks (e.g., grid transformations) with code-verified golden labels, and a Solver that resolves challenges through multimodal reasoning. Furthermore, the rule-first formulation enables Modality Mirror Views: information-equivalent textual and visual encodings of the same task. Based on these views, we introduce a Visual Bridging Reward that prioritizes instances solvable through textual descriptions but challenging when presented visually, reducing reliance on modality-specific shortcuts. Finally, the three roles are trained using Group Relative Policy Optimization, with visual bridging rewards for the Proposer and Synthesizer and correctness rewards for the Solver. Experiments show that RuleZero achieves substantial gains in spatial intelligence, mathematics, and code with absolute zero data, demonstrating generalization beyond its self-generated visual reasoning tasks."
-    },
-    {
-      "title": "RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement",
-      "url": "http://arxiv.org/abs/2612.23623v1",
-      "published": "2026-12-15T02:55:24Z",
-      "authors": [
-        "Kaizhi Xu",
-        "Xiaohan Wang",
-        "Yuliang Zhang",
-        "Yunzhe Liu",
-        "Miao Su",
-        "Jinyan Su",
-        "Guijia Zhang",
-        "Chad Shi",
-        "Jiabin Tang"
-      ],
-      "summary": "Foundation-model agents are increasingly evaluated on long-horizon research and engineering tasks in which they must build, measure, and revise candidate solutions over hours of execution, a core ingredient of recursive self-improvement (RSI). Existing benchmarks each cover only one part of this capability and differ in software environments, hardware, budgets, and metrics, preventing direct comparison across models. We introduce RSI-Index, a living, versioned evaluation index powered by Novix-Infra, the execution infrastructure of our autonomous research platform Novix. Novix-Infra runs heterogeneous CPU and GPU task packages concurrently via composable runtime overlays and grades frozen submissions in isolated containers separate from the research workspace. Its inaugural release, RSI-Index v1.0.0, aggregates 104 long-horizon tasks from 13 benchmarks across five categories onto a difficulty-weighted 0-100 scale. Across 728 runs evaluating seven frontier models, we find that: (1) Opus 5.5 (60.89) and Sonnet 5.5 (60.75) lead a weighting-stable ranking that still masks 30-50 point divergences across individual benchmarks; (2) larger time and reasoning-effort budgets bring limited mean gains yet alter which model leads; and (3) isolated verification eliminates observed reference-answer leakage while research trajectories reveal methodological differences hidden behind tied final scores. Together, RSI-Index and Novix-Infra provide an open, continuously maintained benchmark and execution backbone for measuring frontier RSI capabilities as models and tasks evolve."
     }
   ]
 }
