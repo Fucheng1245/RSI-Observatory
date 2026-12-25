@@ -136,20 +136,20 @@ Seven-day changes require a snapshot from exactly seven days earlier. A dash mea
 <!-- TRENDING_START -->
 | Repository | Category | Stars | 7d Δ | Forks | Last push |
 |---|---|---:|---:|---:|---|
-| [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) | Self-improving agent | 23306 | +154 | 2552 | 2026-12-24 |
-| [lobehub/awesome-rsi](https://github.com/lobehub/awesome-rsi) | Research map | 1349 | +67 | 119 | 2026-12-23 |
-| [SakanaAI/AI-Scientist](https://github.com/SakanaAI/AI-Scientist) | Automated AI R&D | 15173 | +26 | 2094 | 2026-12-09 |
-| [jennyzzt/dgm](https://github.com/jennyzzt/dgm) | Open-ended agent evolution | 2642 | +15 | 483 | 2025-08-13 |
-| [aiming-lab/RSI-Exam](https://github.com/aiming-lab/RSI-Exam) | Benchmark | 287 | +12 | 13 | 2026-12-09 |
-| [selfimproving-agent/Awesome-Self-Improving-Agents](https://github.com/selfimproving-agent/Awesome-Self-Improving-Agents) | Research map | 696 | +10 | 81 | 2026-12-23 |
-| [FrontisAI/OpenRSI](https://github.com/FrontisAI/OpenRSI) | Core / AI4AI | 959 | +7 | 91 | 2026-12-21 |
-| [scaleapi/rsi-benchmark](https://github.com/scaleapi/rsi-benchmark) | Benchmark | 172 | +4 | 72 | 2026-12-16 |
+| [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) | Self-improving agent | 23312 | +153 | 2555 | 2026-12-25 |
+| [lobehub/awesome-rsi](https://github.com/lobehub/awesome-rsi) | Research map | 1352 | +61 | 119 | 2026-12-24 |
+| [SakanaAI/AI-Scientist](https://github.com/SakanaAI/AI-Scientist) | Automated AI R&D | 15179 | +25 | 2096 | 2026-12-09 |
+| [jennyzzt/dgm](https://github.com/jennyzzt/dgm) | Open-ended agent evolution | 2642 | +13 | 483 | 2025-08-13 |
+| [selfimproving-agent/Awesome-Self-Improving-Agents](https://github.com/selfimproving-agent/Awesome-Self-Improving-Agents) | Research map | 699 | +12 | 81 | 2026-12-23 |
+| [aiming-lab/RSI-Exam](https://github.com/aiming-lab/RSI-Exam) | Benchmark | 289 | +11 | 13 | 2026-12-09 |
+| [FrontisAI/OpenRSI](https://github.com/FrontisAI/OpenRSI) | Core / AI4AI | 960 | +8 | 91 | 2026-12-21 |
+| [scaleapi/rsi-benchmark](https://github.com/scaleapi/rsi-benchmark) | Benchmark | 173 | +4 | 72 | 2026-12-16 |
 | [Gen-Verse/Recuris](https://github.com/Gen-Verse/Recuris) | Memory evolution | 287 | +2 | 33 | 2026-08-30 |
-| [zjunlp/LightRSI](https://github.com/zjunlp/LightRSI) | Runtime | 90 | +2 | 16 | 2026-10-03 |
-| [D2I-ai/awesome-recursive-self-improving-agents](https://github.com/D2I-ai/awesome-recursive-self-improving-agents) | Research map | 75 | +1 | 9 | 2026-10-22 |
+| [zjunlp/LightRSI](https://github.com/zjunlp/LightRSI) | Runtime | 90 | +1 | 16 | 2026-10-03 |
 | [Gen-Verse/PAST-Bench](https://github.com/Gen-Verse/PAST-Bench) | Benchmark | 42 | +1 | 8 | 2026-12-17 |
 | [Tencent/VideoHarness-RSI](https://github.com/Tencent/VideoHarness-RSI) | Harness evolution | 18 | +1 | 1 | 2026-10-28 |
 | [HITsz-TMG/KnowAct](https://github.com/HITsz-TMG/KnowAct) | Personal agent | 482 | 0 | 40 | 2026-08-26 |
+| [CosmosMind-ai/RSI-Harness](https://github.com/CosmosMind-ai/RSI-Harness) | Harness evolution | 299 | 0 | 34 | 2026-10-10 |
 | [Arvid-pku/Godel_Agent](https://github.com/Arvid-pku/Godel_Agent) | Self-modifying agent | 249 | 0 | 58 | 2025-09-17 |
 <!-- TRENDING_END -->
 
@@ -158,18 +158,18 @@ Seven-day changes require a snapshot from exactly seven days earlier. A dash mea
 Automatically discovered papers are candidates for review, not curated endorsements.
 
 <!-- PAPERS_START -->
+- **[RSIBench: Can AI Agents Improve Their Own Harnesses?](http://arxiv.org/abs/2612.41450v1)** — Yuxuan Zhang, Haoxiang Cao, Weicheng Gu et al. (2026-12-24)
+- **[RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](http://arxiv.org/abs/2612.41368v1)** — Yingxin Li, Mingqiao Liu, Kaiyu Jiang et al. (2026-12-24)
+- **[Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents](http://arxiv.org/abs/2612.41292v1)** — Suyang Xi, Songtao Hu, Shansong Wang et al. (2026-12-24)
+- **[Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections](http://arxiv.org/abs/2612.41273v1)** — Jiho Choi, Vijay Kumar BG, Sparsh Garg et al. (2026-12-24)
+- **[World2Code: Rethinking the Role of Video Diffusion in Code World Models](http://arxiv.org/abs/2612.41084v1)** — Xuechen Wang, Yangguang Zhang, Yanming Yang et al. (2026-12-24)
+- **[OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL](http://arxiv.org/abs/2612.40984v1)** — Hongyi Fu, Bin Wen, Kai Cheng et al. (2026-12-24)
+- **[A System Dynamics Model for Physical Limits on Recursive Self-Improvement in Artificial Intelligence](http://arxiv.org/abs/2612.40616v1)** — Syed Haseeb Shah (2026-12-24)
+- **[LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1](http://arxiv.org/abs/2612.40549v1)** — Jiaming Wang (2026-12-24)
+- **[RSI-Scale: Evolving Agentic Data Synthesis Systems at Scale in Minutes](http://arxiv.org/abs/2612.40527v1)** — Tingfeng Lan, Haoyu Zhao, Huaizheng Zhang et al. (2026-12-24)
+- **[Recursive Self-Improvement of Agentic Systems for Spacecraft Rendezvous Trajectory Design](http://arxiv.org/abs/2612.40340v1)** — Eleanor Brosius, Leonardo Liparulo, Daniele Gammelli et al. (2026-12-24)
+- **[STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model](http://arxiv.org/abs/2612.40330v1)** — Chang Liu, Sibo Tian, Jiuzhou Lei et al. (2026-12-24)
 - **[Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence](http://arxiv.org/abs/2612.39625v1)** —  Venus Team, Weizhi Chen, Sunhao Dai et al. (2026-12-23)
-- **[Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate](http://arxiv.org/abs/2612.39353v1)** — Guanxu Chen, Qihao Lin, Jingyi Yang et al. (2026-12-23)
-- **[Model and Harness: Execution Repairs and Policy Adaptation in Pac-M](http://arxiv.org/abs/2612.38505v1)** — Edward Wang, Xinglu Wang, Zhenan Fan et al. (2026-12-23)
-- **[Code of Conduct: Code-Only Policies for Embodied Urban Navigation](http://arxiv.org/abs/2612.38342v1)** — Alan Liang, Mengyang Li, Shengmin Song et al. (2026-12-23)
-- **[MemReVeil: Agentic Predictive Multimodal Memory with Recursive Self-Improvement for Out-of-Sight Video Generation](http://arxiv.org/abs/2612.38307v1)** — Pin-Yen Chiu, Jiang Liu, Jun-Cheng Chen (2026-12-23)
-- **[Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent](http://arxiv.org/abs/2612.37610v2)** — Geyi Fan, Yuji Wang, Yi Su et al. (2026-12-22)
-- **[RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents](http://arxiv.org/abs/2612.37516v2)** — Xingwu Zhang, Jingyi Zhang, Yuxi Wei et al. (2026-12-22)
-- **[Make Room for the Text: Self-Evolving Agentic Text-Scene Co-Design for Informative Video Generation](http://arxiv.org/abs/2612.36434v1)** — Zhenbang Du, Yang Jiao, Manan Biyani et al. (2026-12-22)
-- **[EvolveSPI: A Self-Recursive Multi-Agent Framework for Social Proactive Intelligence in Embodied Agents](http://arxiv.org/abs/2612.36417v1)** — Kuofei Fang, Xinyi Che, Zheng Lian (2026-12-22)
-- **[Scaling by Structure: The Champion Solution to the 2026 BEHAVIOR Challenge](http://arxiv.org/abs/2612.35965v1)** —  Huawei Noah EAI Team (2026-12-21)
-- **[Do LLMs Have Research Taste? An Analysis Using BoLeBench](http://arxiv.org/abs/2612.35887v1)** — Minglai Yang, Rethvick Sriram Yugendra Babu, Haris Riaz et al. (2026-12-21)
-- **[Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots](http://arxiv.org/abs/2612.35514v1)** — Runpei Dong, Xialin He, Saurabh Gupta et al. (2026-12-21)
 <!-- PAPERS_END -->
 
 The automated layer tracks GitHub metadata, daily snapshots and a fresh paper feed. Human curation stays separate from automation.
