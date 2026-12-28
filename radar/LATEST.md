@@ -1,6 +1,6 @@
-# RSI Radar — 2026-W52
+# RSI Radar — 2026-W53
 
-> Generated 2026-12-21 · Recursive Self-Improvement, self-improving agents, AI4AI and evaluation signals.
+> Generated 2026-12-28 · Recursive Self-Improvement, self-improving agents, AI4AI and evaluation signals.
 
 [← Observatory](../README.md) · [Scorecard](../SCORECARD.md) · [Trends](../TRENDS.md)
 
@@ -8,34 +8,34 @@
 
 | Project | Track | Stars | 7d Δ | Last push |
 |---|---|---:|---:|---|
-| [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) | Self-improving agent | 23,258 | +132 | 2026-12-21 |
-| [lobehub/awesome-rsi](https://github.com/lobehub/awesome-rsi) | Research map | 1,316 | +55 | 2026-12-20 |
-| [SakanaAI/AI-Scientist](https://github.com/SakanaAI/AI-Scientist) | Automated AI R&D | 15,162 | +37 | 2026-12-09 |
-| [jennyzzt/dgm](https://github.com/jennyzzt/dgm) | Open-ended agent evolution | 2,636 | +17 | 2025-08-13 |
-| [aiming-lab/RSI-Exam](https://github.com/aiming-lab/RSI-Exam) | Benchmark | 281 | +10 | 2026-12-09 |
-| [selfimproving-agent/Awesome-Self-Improving-Agents](https://github.com/selfimproving-agent/Awesome-Self-Improving-Agents) | Research map | 691 | +9 | 2026-12-21 |
-| [FrontisAI/OpenRSI](https://github.com/FrontisAI/OpenRSI) | Core / AI4AI | 955 | +6 | 2026-12-21 |
-| [Arvid-pku/Godel_Agent](https://github.com/Arvid-pku/Godel_Agent) | Self-modifying agent | 249 | +3 | 2025-09-17 |
+| [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) | Self-improving agent | 23,343 | +85 | 2026-12-28 |
+| [lobehub/awesome-rsi](https://github.com/lobehub/awesome-rsi) | Research map | 1,371 | +55 | 2026-12-27 |
+| [SakanaAI/AI-Scientist](https://github.com/SakanaAI/AI-Scientist) | Automated AI R&D | 15,187 | +25 | 2026-12-09 |
+| [jennyzzt/dgm](https://github.com/jennyzzt/dgm) | Open-ended agent evolution | 2,652 | +16 | 2025-08-13 |
+| [selfimproving-agent/Awesome-Self-Improving-Agents](https://github.com/selfimproving-agent/Awesome-Self-Improving-Agents) | Research map | 705 | +14 | 2026-12-28 |
+| [FrontisAI/OpenRSI](https://github.com/FrontisAI/OpenRSI) | Core / AI4AI | 966 | +11 | 2026-12-21 |
+| [aiming-lab/RSI-Exam](https://github.com/aiming-lab/RSI-Exam) | Benchmark | 292 | +11 | 2026-12-09 |
+| [scaleapi/rsi-benchmark](https://github.com/scaleapi/rsi-benchmark) | Benchmark | 178 | +8 | 2026-12-16 |
 
 ## Recently active
 
-- **[PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent)** — Self-improving agent · last push 2026-12-21
+- **[PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent)** — Self-improving agent · last push 2026-12-28
+- **[selfimproving-agent/Awesome-Self-Improving-Agents](https://github.com/selfimproving-agent/Awesome-Self-Improving-Agents)** — Research map · last push 2026-12-28
+- **[lobehub/awesome-rsi](https://github.com/lobehub/awesome-rsi)** — Research map · last push 2026-12-27
 - **[FrontisAI/OpenRSI](https://github.com/FrontisAI/OpenRSI)** — Core / AI4AI · last push 2026-12-21
-- **[selfimproving-agent/Awesome-Self-Improving-Agents](https://github.com/selfimproving-agent/Awesome-Self-Improving-Agents)** — Research map · last push 2026-12-21
-- **[lobehub/awesome-rsi](https://github.com/lobehub/awesome-rsi)** — Research map · last push 2026-12-20
 - **[Gen-Verse/PAST-Bench](https://github.com/Gen-Verse/PAST-Bench)** — Benchmark · last push 2026-12-17
 - **[scaleapi/rsi-benchmark](https://github.com/scaleapi/rsi-benchmark)** — Benchmark · last push 2026-12-16
 
 ## Fresh research
 
-- **[Learning Dynamics for Feedback-Aware Recursive Self-Improvement](http://arxiv.org/abs/2612.30693v1)** — Xinrui Chen, Feihu Che, Ou Wu · 2026-12-18
-- **[AlphaResearch: A Self-Evolving Agentic Approach for Alpha Mining and Optimization](http://arxiv.org/abs/2612.30481v1)** — Zhehao Yin, Yifei Li, Wencheng Wu · 2026-12-18
-- **[MOFAgent: A Knowledge-Enhanced Self-Evolving Agent for Accelerated Discovery of Metal--Organic Frameworks](http://arxiv.org/abs/2612.30384v1)** — Hao Wang, Kehua Feng, Jiyu Cui · 2026-12-18
-- **[CyberStudio: From GPU to PPU -- A Software and Infrastructure Architecture for Physical Intelligence](http://arxiv.org/abs/2612.30179v1)** — Peng Yin, Hairong Qu, Hongyu Ma · 2026-12-18
-- **[SOCR: Applying CPU and Cluster Scheduling Strategies to Recursive Self-Improvement Workflow](http://arxiv.org/abs/2612.30126v1)** — Yanyu Ren, Xizheng Wang, Li Chen · 2026-12-18
-- **[Recurva: Explicit Recursive Self-Improvement via Nested Loops](http://arxiv.org/abs/2612.29132v1)** — Yilong Xu, Zilin Wang, Hangyu Ran · 2026-12-17
-- **[SkillZip Pro Max: Bridging the Last Gap from Skill Compression to Real Billing Cost Savings for Self-Evolving Agents](http://arxiv.org/abs/2612.28833v1)** — Xiaofan Bai, Shixin Li, Chao Liu · 2026-12-17
-- **[GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?](http://arxiv.org/abs/2612.28344v1)** — Wenhui Huang, Tianyu Li, Yuman Gao · 2026-12-17
+- **[RSIBench: Can AI Agents Improve Their Own Harnesses?](http://arxiv.org/abs/2612.41450v1)** — Yuxuan Zhang, Haoxiang Cao, Weicheng Gu · 2026-12-24
+- **[RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](http://arxiv.org/abs/2612.41368v1)** — Yingxin Li, Mingqiao Liu, Kaiyu Jiang · 2026-12-24
+- **[Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents](http://arxiv.org/abs/2612.41292v1)** — Suyang Xi, Songtao Hu, Shansong Wang · 2026-12-24
+- **[Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections](http://arxiv.org/abs/2612.41273v1)** — Jiho Choi, Vijay Kumar BG, Sparsh Garg · 2026-12-24
+- **[World2Code: Rethinking the Role of Video Diffusion in Code World Models](http://arxiv.org/abs/2612.41084v1)** — Xuechen Wang, Yangguang Zhang, Yanming Yang · 2026-12-24
+- **[OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL](http://arxiv.org/abs/2612.40984v1)** — Hongyi Fu, Bin Wen, Kai Cheng · 2026-12-24
+- **[A System Dynamics Model for Physical Limits on Recursive Self-Improvement in Artificial Intelligence](http://arxiv.org/abs/2612.40616v1)** — Syed Haseeb Shah · 2026-12-24
+- **[LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1](http://arxiv.org/abs/2612.40549v1)** — Jiaming Wang · 2026-12-24
 
 ## Questions worth watching
 
