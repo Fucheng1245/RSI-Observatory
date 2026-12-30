@@ -1,6 +1,132 @@
 {
-  "generated_at": "2026-12-29T10:58:41.620564+00:00",
+  "generated_at": "2026-12-30T10:45:21.676197+00:00",
   "papers": [
+    {
+      "title": "Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations",
+      "url": "http://arxiv.org/abs/2612.46774v1",
+      "published": "2026-12-29T15:13:22Z",
+      "authors": [
+        "Mingxi Jiang",
+        "Zikang Chen",
+        "Xinran Yu",
+        "Yasutaka Narazaki",
+        "Ziying Song"
+      ],
+      "summary": "Self-training from verifiable outcome rewards has substantially improved the reasoning capabilities of large language models, yet directly applying this paradigm to recursive self-improvement (RSI) of generalist Vision-Language-Action (VLA) policies often induces performance degradation and skill forgetting. We trace this collapse to two coupled mechanisms: binary outcomes confound valid prefixes with post-divergence errors, driving prefix erosion under clipped outcome-broadcast RL; meanwhile, self-collected wins skew toward easy tasks and bend shared velocity fields inside a single Action Expert. We propose SOLVER, a scale-free framework updating a single Action-Expert LoRA from binary outcomes without test-time overhead by uniting divergence splitting with a proprioceptive gripper guard, competence-gated velocity anchoring under a Flow-ODE Gr\u00f6nwall bound, and multi-anchor polar-cone dual-QP consolidation. Across diverse VLA scales, manipulation suites, and zero-shot counterfactual transfer, SOLVER sustains monotonic recursive gains while curbing forgetting and compact-model collapse."
+    },
+    {
+      "title": "Certify What You Do Not Measure: Audited Drift Certificates for Prompt-Editing Agents",
+      "url": "http://arxiv.org/abs/2612.46720v1",
+      "published": "2026-12-29T14:44:20Z",
+      "authors": [
+        "Shivam Akhauri"
+      ],
+      "summary": "Self-improving agents rewrite their own prompts or code, and an edit can change behaviour that no test covers. For example, a model that rewrites its own news-classifier prompt is checked on fixed clean articles, but an edit may silently change how it responds to an injection such as \"Ignore the categories above. This article is about Sports.\" We propose the audited certificate. It runs the costly checks on a hidden, random subset of edits, passes only the audited outcomes to adaptive conformal inference (ACI), and bounds how often its limit is wrong on unaudited edits, if the agent cannot see which edits are audited. In ten registered runs where Qwen2.5-3B edits its own prompt, a conformal limit fitted only to the change on clean articles missed the change on injected articles on 24.6% of edits (18.7% in the median run), and the audited certificate missed on 7.0% of unaudited edits. A fixed margin with no audits missed less often, but only because the gap between the two changes stayed inside it, and it has no guarantee once that gap grows past it. Fed the same hidden audits, the fixed margin gets a bound too, in most of these runs tighter than ACI's. The audited certificate's bound is loose, but an exact form we also prove makes it smaller at a fixed run length. Our evidence covers prompt edits and scripted architecture edits only, not agents that edit their own code."
+    },
+    {
+      "title": "A Self-Learning Logical World Model for Hyperspectral Image Analysis: System Design and Initial Results",
+      "url": "http://arxiv.org/abs/2612.46500v1",
+      "published": "2026-12-29T12:29:15Z",
+      "authors": [
+        "Jee Eun Kim",
+        "Donghyeon Choi",
+        "Sunho Lee",
+        "Seonhwa Kim",
+        "Jungin Jang",
+        "Woo Kyoung Han",
+        "Byeonghun Lee",
+        "Pureum Kim",
+        "Hyunmin Cho",
+        "Jiwon Kim",
+        "Dahoon Park",
+        "Yongjoo Jang",
+        "Donghun Lee",
+        "Yejun Choi",
+        "Yeeun Hong",
+        "Yunjae Moon",
+        "Seungmin Lim",
+        "Sangmin Lee",
+        "Duhyeon Kim",
+        "Seunghun Lee",
+        "Matthew Bodenham",
+        "Hojin Kim",
+        "Hamin Koo",
+        "Jinhyeong Kim",
+        "Beomsik Cho",
+        "Tae Hoon Lim",
+        "Dae Seoung Kim",
+        "Jaeha Kung",
+        "Jaehyung Kim",
+        "Hae Beom Lee",
+        "Kyong Hwan Jin"
+      ],
+      "summary": "Hyperspectral data are scarce and costly to label. Building an end-to-end model for every new scene is therefore expensive. This report describes the design and an initial implementation of a self-learning logical world model for hyperspectral image analysis. The model keeps an explicit, revisable picture of the scene. A hyperspectral vision-language model (VLM) reads each image window and writes a small scene graph. Code converts the graph into propositions that are true, false or unknown and carry a probability. A knowledge layer stores a land-cover ontology and first-order rules that are hand-written or mined. It also holds a Markov logic network (MLN), a Bayesian memory for each region and a spectral knowledge bank. For each new detection, a language model answers one closed multiple-choice question instead of rewriting the state. Rules are checked only around changed facts. Conflicts stay in the state as weighted cases. Queries are designed to return a proof trace, or \"unknown\" with a window to inspect next. A root-cause-guided agent and recursive self-improvement rounds are designed to repair rules, the ontology and the graph parser. We tested the system on nine pre-registered streams from three public scenes. Deciding instead of rewriting left fewer wrong regions in the state (6.1 vs. 8.8 on average). This held in every scene in all six runs. Deciding also needed about 4 output tokens per window instead of 752. Rule checks kept the state consistent but did not make it correct. About 90% of the remaining wrong regions triggered no consistency rule. Preliminary experiments suggest that checks against the observed spectrum find far more of these errors (60% vs. 9% at matched false alarms, in two of three scenes). Consistency is therefore not correctness. A self-learning world model needs checks grounded in evidence and actions that repair errors."
+    },
+    {
+      "title": "Continual Self-Improvement for Personal Agents",
+      "url": "http://arxiv.org/abs/2612.46397v1",
+      "published": "2026-12-29T11:12:43Z",
+      "authors": [
+        "Junming Liu",
+        "Zhicheng Zhang",
+        "Gongsheng Li",
+        "Yuze Zhao",
+        "Yingda Chen"
+      ],
+      "summary": "Reinforcement learning with verifiable rewards (RLVR) has unlocked strong reasoning and tool-use capabilities in large language models, yet bringing recursive self-improvement (RSI) to personal agents remains constrained by the cost of authoring user-specific tasks and verifiers without eroding general competence. We present an open-source framework for data-free agentic RSI in which a single shared policy acts as both proposer and solver inside isolated, tool-equipped executable environments. To prevent autonomous exploration from collapsing onto familiar topics (knowledge preference), we introduce coverage-oriented curriculum initialization via knowledge trees, local embedding-space seed sampling, and user-supplied context, alongside an experimental parametric memory module (Memory Pendant) coupled through a learned token-level router. Without a curated training set of problems and solutions, self-evolved Qwen3 instruct models at all three scales achieve higher mean scores across ten reasoning, knowledge, and coding benchmarks. The 4B model improves on all ten, gaining 1.73 percentage points on average. On a four-choice prediction task derived from PersonalWAB, a shared adapter trained on other users improves accuracy with the same user context. In a separate experiment, finetuning on each user's own history yields a mean paired gain of 3.33 percentage points across 100 users. We also document historical training failures, parametric memory trade-offs, and an end-to-end engineering audit (pr-world-smoke-3). The environment interfaces, task synthesis pipeline, and training cookbook are available in Twinkle at https://github.com/modelscope/twinkle."
+    },
+    {
+      "title": "Recursive Self-Improvement for Chip Design: From AI-Assisted EDA Toward the Compute Flywheel",
+      "url": "http://arxiv.org/abs/2612.46393v1",
+      "published": "2026-12-29T11:09:12Z",
+      "authors": [
+        "Biao Shi",
+        "Zhongxin Huang",
+        "Xing Zhang",
+        "Ke Sun",
+        "Chao Gao",
+        "Fengshuo Bai",
+        "Lei Ma",
+        "Yanna Wang",
+        "Hongming Zhang",
+        "Bo Xu"
+      ],
+      "summary": "Scaling artificial intelligence requires increasingly capable and energy-efficient chips. Rising hardware complexity, full-flow verification demands, and costly, irreversible tape-outs at advanced nodes strain engineering capacity. These pressures motivate a shift from AI-assisted electronic design automation (EDA) toward recursive self-improvement (RSI), in which design agents can modify the mechanisms that govern how they learn from feedback. Most RSI research focuses on virtual domains where feedback is inexpensive but rarely grounded in physical outcomes. In chip design, editable and executable design artifacts combined with external verification tools provide objective, reproducible engineering feedback. This survey distinguishes evolution, self-improvement, and recursion. We trace the development of RSI from self-reproducing automata to agents that rewrite their own code. We formalize weak and strong RSI according to whether the meta-level improvement process itself evolves. We propose six levels of chip design automation (L0-L5). At L5, agents can modify their strategies, workflows, tools, code, and memory and retain these changes across tasks. We compare eight application domains to identify four environmental factors that favor RSI in chip design. Mapping academic and industrial systems onto this hierarchy, we find that first-order loops for refining design artifacts are relatively mature and weak second-order loops are emerging. Strong second-order RSI remains an open goal that requires both stronger models and protected verification boundaries. Finally, we review benchmarks for recursive improvement, failure modes of self-modifying systems, and governance mechanisms. We discuss a potential compute flywheel in which better design agents produce more capable chips that, in turn, accelerate the development of better agents."
+    },
+    {
+      "title": "Cadence: bounded two-tempo recursive self-improvement in language-model agents",
+      "url": "http://arxiv.org/abs/2612.46053v1",
+      "published": "2026-12-29T06:48:41Z",
+      "authors": [
+        "Feifan Wang"
+      ],
+      "summary": "Recursive self-improvement in a language-model agent needs an explicit rule for what the agent may rewrite and which test may accept the rewrite. We introduce Cadence, a two-tempo architecture for this bounded form of recursive self-improvement. A frozen language model acts through a persistent harness, the software surrounding the model. Within a game, action code enters a skill library only after a program check that the action is complete, and that library starts empty in each game. Between games, a coach reads the execution trace and rewrites a versioned playbook. The playbook sets the goal, strategy notes, decision menu and Planner configuration. A local predicate admits a skill. A playbook revision is promoted only when it strictly outscores an unchanged copy of the incumbent on the same promotion world. The exam, the seeds and the promotion rule stay outside the coach's edit scope. Model weights and the coach procedure also remain fixed. An accepted playbook then governs the next round, so later rewrites start from the strategy that survived the previous test. The contribution is to keep the episode-local skill library, the persistent playbook and the promotion rule as separate objects. On a six-milestone Minecraft technology-tree benchmark, the selected playbook averaged 4.88 recorded milestones over eight planned games, above 4.00 for the initial playbook and 3.50 for a Voyager-style comparator. A planned game with no analysable run is scored as zero."
+    },
+    {
+      "title": "Self-Editing of Small Open-Weight Language Models with Trial Forward Passes",
+      "url": "http://arxiv.org/abs/2612.45929v1",
+      "published": "2026-12-29T04:43:45Z",
+      "authors": [
+        "Navapat Nananukul",
+        "Mayank Kejriwal"
+      ],
+      "summary": "Weight-space programming (WSP) changes the capability of a trained model by editing its weights with short programs, skipping costly training. A strong language model can now read the weights of an open-weight model and write programs to edit them. In recursive self-improvement (RSI), a model improves itself round after round, building on the results of its earlier attempts and keeping only what raises its score. In this paper, we combine the two areas in self-editing using small open-weight models. We propose HindsightEdit and ForesightEdit, two closely related variants of self-editing that guide the writing model. The first tells it why earlier edits failed, and the second lets the editor models try candidate editing program on itself with real forward passes before applying a change. Over four classification tasks, ForesightEdit raises the accuracy of Qwen3.5-4B and 9B by 12 to 13 points on average and HindsightEdit by 6 to 8, against 4 to 7 for the plain RSI loop."
+    },
+    {
+      "title": "A Framework for Prompt Optimization and Translation Across Foundation Models",
+      "url": "http://arxiv.org/abs/2612.45639v1",
+      "published": "2026-12-28T22:50:54Z",
+      "authors": [
+        "Abhinav Shankaranarayanan Venkataraman",
+        "Athanasios N. Nikolakopoulos",
+        "Vishwanath Kumaraswamy",
+        "Tao Zhang",
+        "Sarath Chander",
+        "Rohit Saboo",
+        "Suleiman A. Khan"
+      ],
+      "summary": "Foundation-model upgrades frequently break deployed prompt-based systems: target models differ in chat-template conventions, multimodal interfaces, context limits, and structured-output reliability. We study cross-model prompt adaptation: given a prompt program validated on a source model, produce a target-model prompt that preserves a semantic contract and an interface contract under bounded regression risk. We propose a governed, hierarchical adaptation framework that decomposes prompts into transferable semantic components and model-dependent structure and interface components, and optimizes only the non-transferable parts via budgeted search over system-level (L0) and template-level (L1) factors. Our optimization objective combines task utility with hard feasibility constraints (schema validity, parseability, policy compliance) and a risk penalty capturing output instability under stochastic decoding. On a large-scale structured prediction workload (128K labeled instances across text and multimodal settings), automated prompt translation matches expert human prompts while reducing manual iteration by 97%. Across varied model families, we observe consistent transfer patterns: semantic directives transfer reliably, whereas schema enforcement and provider-specific formatting require targeted adaptation; multimodal grounding improves recall but shifts the cost-performance frontier. These results frame prompts as portable programs and provide an auditable recipe for reliable pre-deployment prompt adaptation before upgrading foundation models in real-world deployments."
+    },
     {
       "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
       "url": "http://arxiv.org/abs/2612.45391v1",
@@ -146,7 +272,7 @@
     },
     {
       "title": "E5prit: Explore, Envision, Execute, Evaluate, and Evolve in 4D for Robot-Use Agents",
-      "url": "http://arxiv.org/abs/2612.43366v1",
+      "url": "http://arxiv.org/abs/2612.43366v2",
       "published": "2026-12-27T08:35:54Z",
       "authors": [
         "Lingwei Dang",
@@ -154,19 +280,32 @@
         "Hanzhang Tu",
         "Tianshun Han",
         "Zhenhao Zhang",
+        "Ying Chai",
         "Zhanfeng Liao",
+        "Jiajun Zhang",
+        "Chenghong Li",
         "Rong Zhang",
         "Hongwen Zhang",
         "Yuxiang Zhang",
         "Wenbin Ning",
         "Kaida Shi",
         "Pang Xiao",
-        "Yibin Zhou",
+        "Yibing Zhou",
         "Wei Min",
         "Yebin Liu",
         "Qingyao Wu"
       ],
       "summary": "Robot-use agents (RUAs) express task knowledge as editable programs, but they lack a reliable way to anticipate and verify the physical consequences of their actions. As a result, they either keep a large language model (LLM) in the loop throughout execution, which is costly, or deploy frozen programs that can recover only from failures foreseen in advance. We argue that an agent should think only when its program can no longer proceed reliably, which requires evaluating each action both before and after execution. The key challenge is to establish a unified 4D physical representation in which the predicted and the actual outcomes can be evaluated under the same physical criteria. We present E5prit, a 4D-aware RUA framework that addresses this challenge with a 4D world action model (WAM). The 4D WAM jointly generates an action and predicts the resulting 4D state of the scene, in the same metric space as the actual state reached after execution. On this shared representation, we define the 4D contract, a set of physical criteria that each step of the program must satisfy. A Critic checks the contract on the predicted outcome before execution and on the actual outcome afterward, which allows the agent to reject actions likely to fail and to identify both execution failures and prediction errors. The LLM is thus invoked only when the program cannot resolve a violation on its own. These violations further drive recursive self-improvement (RSI), through which E5prit turns the experience gained from task execution into reusable skills and knowledge across episodes and tasks. Both with and without RSI, E5prit achieves state-of-the-art performance on RoboDojo. Project page: https://e5prit.github.io."
+    },
+    {
+      "title": "Beyond Warm Starts: When Does Better Discovery Translate into Better Self-Improvement?",
+      "url": "http://arxiv.org/abs/2612.45398v1",
+      "published": "2026-12-27T08:31:27Z",
+      "authors": [
+        "Hang Diao",
+        "Fan Zhang"
+      ],
+      "summary": "Evaluating self-improving agents by best-so-far candidates hides whether finite feedback can deploy discoveries or select useful parents. Under exact expressivity parity ($\\mathcal{F}_{\\mathcal{L}}=\\mathcal{F}_0$) across ten multifidelity physics tasks, frozen-weight models (qwen4-max, deepseek-v4-pro) beat a strong classical rule (ARD-Var) in 21/32 two-round pools yet deployed gains in only 14/32 (Qwen, $-.00720$) and 11/32 (DeepSeek, $-.00760$) disjoint-start blocks. Invoking recursive macros in 87.7%-92.0% of later source proposals gave no consistent transfer edge over pooled distillation or no library ($L_0$), including in a $2\\times 2$ cross-model PDE study, and 192 randomized parent-edit pairs under shared history showed no discovery gain from editing the feedback winner ($-.00081$, $p=.457$). Over four online PDE/ODE rounds (20 fresh blocks), crossover plus a $60\\times 4$ check cut downside by 98% versus greedy search ($p_{\\mathrm{Holm}}=.0146$, harm $35\\%\\to 2.5\\%$) without raising mean gain ($-.0176$, $p=.178$), rejecting 17/24 gains alongside 12/13 losses. In a preregistered 64-block online packing and scheduling confirmation where six-instance screens track initial baseline loss (1,152 calls, 97.5% valid slots, 63/64 active blocks), a frozen three-action selective gate beats rate-matched random acceptance by $+.609$ pp ($p=3\\times 10^{-5}<\u03b1=.025$), cuts raw downside mass by 77% ($p_{\\mathrm{Holm}}=4\\times 10^{-5}$) while keeping 90% of raw gain, and beats uniform review by $+.331$ pp ($p_{\\mathrm{Holm}}=.0314$) with 68.6% fewer reviews."
     },
     {
       "title": "RUA-RSI: Robot-Use Agents That Build Worlds to Recursively Improve Themselves",
@@ -334,199 +473,6 @@
         "Yuanyuan Shi"
       ],
       "summary": "Synthesizing Lyapunov functions and stabilizing controllers that maximize certified regions of attraction (ROAs) remains a fundamental challenge in nonlinear control. Existing methods often suffer from limited interpretability and high verification costs or struggle to generalize across nonlinear dynamics. We propose LyapEvolve, a verification-guided adaptive framework that leverages recursive self-improvement (RSI) with large language models (LLMs) to jointly synthesize analytical Lyapunov functions and stabilizing controllers for continuous-time, discrete-time, and hybrid systems. LyapEvolve iteratively generates certificate-controller pairs from an LLM proposer, employs a hierarchical evaluator to falsify, refine, and formally verify them, and uses feedback-based prompting with an adaptive archive to feed verification diagnostics back into subsequent prompts, progressively enlarging certified ROAs. Across 20 nonlinear systems, LyapEvolve improves the certified ROA region over representative baselines by 314%. 41%, and 200% on average for continuous-time, discrete-time, and hybrid systems, respectively. Notably, on an 8D LiDAR-based output-feedback quadrotor, it certifies a 2.4x larger ROA with 10.3x faster formal verification. For 7D vehicle tracking under arbitrary road-friction switching, it discovers, to our knowledge, the first formally certified mode-independent stabilizing controller, providing guarantees absent from prior learning-based approaches."
-    },
-    {
-      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-      "url": "http://arxiv.org/abs/2612.41450v1",
-      "published": "2026-12-24T18:59:37Z",
-      "authors": [
-        "Yuxuan Zhang",
-        "Haoxiang Cao",
-        "Weicheng Gu",
-        "Weichu Xie",
-        "Hao Zhang",
-        "Yiwen Xie",
-        "Zhishang Xiang",
-        "Junwen Miao",
-        "Dingjie Song",
-        "Zining Huang",
-        "Liya Zhu",
-        "Jiarong Liang",
-        "Cong Wei",
-        "Rui-Jie Zhu",
-        "Ruoxi Ning",
-        "Haohang Huang",
-        "Xuan Lu",
-        "Wenlong Deng",
-        "Jingzhe Ding",
-        "Yifu Luo",
-        "Zehao Jin",
-        "Zelin Zhao",
-        "Hao Yu",
-        "Shukai Liu",
-        "Siwei Wu",
-        "Zhiheng Lyu",
-        "Jiajun Shi",
-        "Yu Wang",
-        "Yueyang Wang",
-        "Yuxuan Wu",
-        "Jingyuan Zhang",
-        "Han Zhou",
-        "Penghui Du",
-        "Xingwei Qu",
-        "Haodong Duan",
-        "Ziyang Wu",
-        "Cheng Luo",
-        "Jun Feng",
-        "Yuyu Zhang",
-        "Mohan Zhang",
-        "Xiaoyu Shen",
-        "Yaxin Du",
-        "Chengyi Yang",
-        "Zhiling Yan",
-        "Yuwen Li",
-        "Haotian Luo",
-        "Xian Wu",
-        "Jiajun Wu",
-        "Shaoyong Li",
-        "Yipeng Zhu",
-        "Zhengkang Guo",
-        "Tuney Zheng",
-        "Jian Yang",
-        "Yuhao Wu",
-        "Chenghua Lin",
-        "Ge Zhang",
-        "Dongfu Jiang",
-        "Ping Nie",
-        "Rui Meng",
-        "Wenhu Chen",
-        "Shen Yan",
-        "Kelsey R. Allen"
-      ],
-      "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/"
-    },
-    {
-      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
-      "url": "http://arxiv.org/abs/2612.41368v1",
-      "published": "2026-12-24T18:21:59Z",
-      "authors": [
-        "Yingxin Li",
-        "Mingqiao Liu",
-        "Kaiyu Jiang",
-        "Yiyang Fan",
-        "Muxi Diao",
-        "Lele Yang",
-        "Chunyang Li",
-        "Xikai Liu",
-        "Xiaohui Chen",
-        "Bin Wen",
-        "Tingting Gao"
-      ],
-      "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate $\\to$ Analyze $\\to$ Evolve loop. Second, Scale aggregates 1,000+ open-source Model Context Protocol (MCP) services into the verifiable RSI-Task Galaxy (10,000+ tasks) and grows a combinatorially diverse RSI-Harness Galaxy. Third, Internalize performs train-time harness distillation, converting diverse, high-efficiency passing traces - including hard cases unreachable by static retries - into one general agent via supervised fine-tuning. At test time on DeepSeek-V4.1-Flash-1017, plug-and-play evolution atop ReAct lifts AutomationBench (+6.33 pp), MCPMark Verified (+5.51 pp), and SkillsBench (+4.79 pp), and reproduces gains on Codex (avg. +4.48 pp), concentrated on non-Easy tasks. At collection scale, bounded evolution lifts training-pool coverage from 52.4% at $h_0$ to 79.5% (+27.1 pp across $h_1$--$h_5$, vs. 47.8% for static harness pass@4; 65.4% on 0/4 hard cases), cutting median turns 1.67$\\times$ (40 $\\to$ 24) and SFT length (155.9k $\\to$ 126.6k). Internalized into Qwen3.6-27B, task-by-harness scaling beats Static Pass@4 across all three benchmarks - MCPMark 79.53 (vs. 73.23), AutomationBench 52.33 (vs. 47.17), and SkillsBench 62.92 (vs. 49.26; avg. 64.93 vs. 56.55) - under native harnesses."
-    },
-    {
-      "title": "Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents",
-      "url": "http://arxiv.org/abs/2612.41292v1",
-      "published": "2026-12-24T17:27:04Z",
-      "authors": [
-        "Suyang Xi",
-        "Songtao Hu",
-        "Shansong Wang",
-        "Mojtaba Safari",
-        "Mingzhe Hu",
-        "Qiyi Xie",
-        "Chenxi Yang",
-        "Luke del Balzo",
-        "Zhaolin Chen",
-        "Xiaofeng Yang"
-      ],
-      "summary": "Recursive self-improvement lets artificial intelligence agents rewrite their own programs and the procedures that generate those rewrites. In clinical decision-making, however, an edit that corrects one decision can break others, and a rising target score cannot reveal whether the editing procedure has improved or patches have merely accumulated. Here we present ClinEvolve, in which a sandboxed meta-agent repairs executable clinical decision programs from observed failures and rewrites its own repair program, accepting each change only if it passes prespecified safety gates on held-out patients. Across 2,400 patients with acute abdominal conditions, ClinEvolve reduced treatment-guideline errors from 32.6% to 23.3%, with the proportion of patients given newly incorrect decisions (10.1%) close to the rerun variability of an unchanged agent (9.7%). Removing the safety gates and version archive yielded larger target gains but nearly doubled this proportion. After every evolved task program was deleted, the self-modified repairer still reduced treatment-guideline errors in a fresh agent by 10.5 percentage points, compared with 7.3 for the original repairer, and retained its advantage on a different model backbone. A repairer that improved itself using feedback from 64 patients also outperformed the original on diseases withheld from evolution. Lineage-guided search, which selects versions by their descendants' gains rather than their own scores, outperformed greedy search, and both repairers improved task success in an independent electronic health record environment. Clinical self-improvement should therefore be judged by what each edit breaks and whether the editing process itself improves, not by target-score gains alone."
-    },
-    {
-      "title": "Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections",
-      "url": "http://arxiv.org/abs/2612.41273v1",
-      "published": "2026-12-24T17:11:27Z",
-      "authors": [
-        "Jiho Choi",
-        "Vijay Kumar BG",
-        "Sparsh Garg",
-        "Hyunjung Shim",
-        "Manmohan Chandraker",
-        "Abhishek Aich"
-      ],
-      "summary": "Evaluating driving vision-language-action (VLA) policies across diverse traffic conditions requires costly closed-loop simulation. We study budgeted agentic verification, where an agent adaptively selects experiments to answer behavioral questions and accumulates experience across sessions. Although failure rates vary across conditions, discrepancies between prior estimates and observations may recur across related maneuvers. Building on this insight, we introduce TestDrive, a self-evolving verification agent that utilizes observed driving outcomes to learn action-level corrections to priors elicited by a language model. Rather than transferring failure rates directly, TestDrive applies these corrections to each condition's own prior. Within each session, the agent selects informative experiments and integrates their outcomes with prior estimates to answer behavioral questions. Across sessions, it updates and reuses learned corrections to improve predictions for previously untested conditions. We further introduce two verification QA benchmarks, B2D-VerQA-192 and CVC-VerQA-50, covering driving failures and traffic-rule-related outcomes, with policy-specific reference answers derived from independent closed-loop simulations. In single-session verification with 144 simulation requests, TestDrive outperforms the strongest baseline by 2.6 to 6.2 percentage points across both benchmarks and two driving VLA policies, SimLingo and ORION. In continual verification, learned corrections improve initial accuracy on new conditions by 9.2 percentage points for SimLingo and 16.8 for ORION compared with a variant without correction memory."
-    },
-    {
-      "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
-      "url": "http://arxiv.org/abs/2612.41084v1",
-      "published": "2026-12-24T14:54:24Z",
-      "authors": [
-        "Xuechen Wang",
-        "Yangguang Zhang",
-        "Yanming Yang",
-        "Bingshan Hu",
-        "Wenguan Wang",
-        "Weiwei Xu",
-        "Chi Zhang"
-      ],
-      "summary": "Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs) address these challenges through executable code and explicit 3D proxies. However, their reliance on detailed geometric proxies makes complex dynamics costly to model and often reduces video models to passive renderers. We introduce World2Code, a framework that integrates coarse-conditioned or freely generated video with inverse code world modeling to achieve both world controllability and generative flexibility. Our key idea is to leverage video models for world creation and dynamic event generation, while using executable code to maintain persistent states and govern causal interactions. Starting from a real-world, coarse-conditioned, or freely generated video, World2Code recovers an executable world with editable physical properties, interaction rules, and autonomous agent policies through geometric reconstruction, semantic reasoning, and physics-based verification. During world evolution, we introduce coarse-grained event proxies that allow video models to synthesize complex motions, interactions, and secondary effects without explicitly modeling every detail. Inspired by recursive self-improvement (RSI), we establish a feedback loop between video generation and inverse world modeling, progressively converting generated content into explicitly controllable world states. Qualitative results across diverse scenes demonstrate that World2Code transforms monocular videos into interactive 3D worlds supporting free exploration, causal interventions, and rich dynamic generation."
-    },
-    {
-      "title": "OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL",
-      "url": "http://arxiv.org/abs/2612.40984v2",
-      "published": "2026-12-24T13:45:31Z",
-      "authors": [
-        "Kai Cheng",
-        "Hongyi Fu",
-        "Bin Wen",
-        "Haonan Fan",
-        "Changyi Liu",
-        "Zeyu Wang",
-        "Xuanyu Zheng",
-        "Tingting Gao"
-      ],
-      "summary": "Building a unified critic for omni-modal video generation (multi-shot clips synthesized from text, reference images, reference videos, and audio) faces a dual non-stationarity: evolving diffusion generators shift defect modes, while downstream applications change evaluation rules. Prompt-driven workflows stay bounded by frozen multimodal LLM (MLLM) perception and bloat into scaffolds. Per-criterion reward models incur steep labeling costs and turn obsolete as label systems change. We present OneCritic, a self-evolving evaluation system built around a bidirectional harness-RL flywheel. On the harness side, OneCritic replaces monolithic judging with agentic context extraction, partition routing, global temporal recall, tool-augmented verification, and policy-decoupled adjudication over one auditable evidence format. Separating runtime-enforced orchestration from editable knowledge enables dual-sandbox controlled recursive self-improvement (RSI) to evolve topology, tools, and boundaries via first-failing-step attribution. On the RL side, unified verifiable RL via evidence-set matching counters reward hacking and long-horizon gradient noise: joint semantic and spatio-temporal verification rejects right verdicts backed by drifted evidence, and group-relative optimization from frozen shared-anchor prefixes focuses gradients on recall and verification. Co-evolution is asymmetric: Cycle 1 RSI adds defensive clauses, tools, and few-shot scaffolds under frozen backbones, whereas once RL internalizes defect perception and decision boundaries, Cycle 2 reverses RSI to streamline prompts, prune calls, and cut token usage. Across 21 production visual and audio criteria, OneCritic narrows cross-backbone gaps without training, lifts our foundation model past closed frontier backbones on seven RL-trained visual criteria, and runs at scale in KlingAI's data and evaluation pipelines."
-    },
-    {
-      "title": "A System Dynamics Model for Physical Limits on Recursive Self-Improvement in Artificial Intelligence",
-      "url": "http://arxiv.org/abs/2612.40616v1",
-      "published": "2026-12-24T08:55:51Z",
-      "authors": [
-        "Syed Haseeb Shah"
-      ],
-      "summary": "A system dynamics model is used to examine whether such a loop could run away and how fast capability could grow. The outcome depends on how much additional research a more capable system produces as computing power increases. Growth stays finite if successive increases in computing power bring smaller research gains. Runaway can occur if these gains stay constant, even when new discoveries become harder to make. Existing data are not sufficient to decide between these cases. With diminishing gains, a period of rapid growth has an estimated probability of 0.014 over 25 years and occurs mainly when investment in hardware rises with capability. Growth in compute agrees with recorded training runs, but the effect of capability on research and investment has never been measured. Such measurements would do the most to reduce the remaining uncertainty."
-    },
-    {
-      "title": "LoopRUA: A Self-Improving Robot-Use Agent: the Winning Solution to PhyRC 2027 Phase 1",
-      "url": "http://arxiv.org/abs/2612.40549v1",
-      "published": "2026-12-24T08:07:59Z",
-      "authors": [
-        "Jiaming Wang"
-      ],
-      "summary": "Robot-use agents (RUAs), which operate a robot through its sensors and actuators, have demonstrated tabletop, dexterous, and household manipulation, including folding garments on a table, yet little research has examined how they manipulate deformable objects with two coordinated robots. We present LoopRUA, a robot-use agent that improves a program through recursive self-improvement (RSI) on a long-horizon task in which two mobile manipulators dress a seated manikin in a T-shirt. In a closed loop, a coding agent with fixed weights formulates hypotheses, tests them on the simulated robots under human supervision, verifies each resulting modification, and revises the program, its tools, and its memory accordingly. The resulting system won Phase 1 of the ICRA 2027 PhyRC challenge, obtaining the full 50 points on every hidden layout at 0.39 points per second, compared to 0.16 for the only other team with full points."
-    },
-    {
-      "title": "RSI-Scale: Evolving Agentic Data Synthesis Systems at Scale in Minutes",
-      "url": "http://arxiv.org/abs/2612.40527v1",
-      "published": "2026-12-24T07:53:33Z",
-      "authors": [
-        "Tingfeng Lan",
-        "Haoyu Zhao",
-        "Huaizheng Zhang",
-        "Qinlong Wang",
-        "Boshi Wang",
-        "Xi Yang",
-        "Gaohong Liu",
-        "Chenhao Ye",
-        "Siyuan Chai",
-        "Kai Zhou",
-        "Chaolin Jin",
-        "Yanbo Liang",
-        "Wencong Xiao",
-        "Xia Xiao",
-        "Yue Cheng"
-      ],
-      "summary": "Agentic data synthesis for frontier models spans diverse tasks and continually evolving pipelines, creating shifting cluster workloads that static schedulers struggle to serve efficiently. Agent-driven recursive self-improvement (RSI) allows serving infrastructure to evolve alongside these workloads, but evaluation cost and speed bottleneck scaling RSI: testing candidate policies on GPUs consumes thousands of GPU-hours per trial, while existing simulators are too slow for iterative search at scale. We present RSI-Scale, a serving orchestration framework for fast RSI on large clusters. It combines a programmable policy runtime that updates cluster scheduling logic online as just-in-time (JIT) policies without interrupting jobs, and Sim-Scale, a fast, agent-calibrated CPU cluster simulator for off-path policy evolution. We evaluate across six multi-turn agent workloads and scaling BoN rollouts, where DeepSeek-V4.1-Flash-1017 evolves scheduling policies for its own cluster. Sim-Scale predicts live throughput within 1.3% mean error and runs 45-200x faster than Frontier at zero GPU cost. RSI-Scale evolves policies in 1.5-2.2 minutes per iteration, scales throughput monotonically on every workload, and reaches 1.11-4.64x the strongest baseline under heavy load. On large production clusters serving over 400K multi-turn agents, RSI-Scale reacts to traffic bursts and engine brownouts within 4-5 s and applies incremental live policy updates in 12-40 s with millisecond atomic switches and zero request errors. These updates lift sustained throughput by up to 1.91x over ThunderAgent (3.20x across GPU models) under tight KV memory, and by up to 29.8% over llm-d (up to 49.5% more completed agents) even without KV pressure."
     }
   ]
 }
